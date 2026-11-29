@@ -1819,7 +1819,7 @@
      "La semaine de la création et reprise d'entreprise - ReStart"
     ],
     "organisateur": "France Travail",
-    "places_prises": 27,
+    "places_prises": 28,
     "places_total": 50,
     "publics": [
      "Tout public"
@@ -1961,7 +1961,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 11,
+    "places_prises": 12,
     "places_total": 15,
     "publics": [
      "Tout public"
@@ -2441,7 +2441,7 @@
      "La semaine de la création et reprise d'entreprise - ReStart"
     ],
     "organisateur": "France Travail",
-    "places_prises": 29,
+    "places_prises": 30,
     "places_total": 80,
     "publics": [
      "Tout public"
@@ -2533,7 +2533,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 2,
     "places_total": 60,
     "publics": [
      "Tout public"
@@ -3052,7 +3052,7 @@
     ],
     "operations": [],
     "organisateur": "Mission Locale",
-    "places_prises": 61,
+    "places_prises": 62,
     "places_total": 250,
     "publics": [
      "Tout public"
@@ -3812,7 +3812,7 @@
      "L alternance"
     ],
     "organisateur": "France Travail",
-    "places_prises": 7,
+    "places_prises": 8,
     "places_total": 15,
     "publics": [
      "Jeunes",
@@ -4089,52 +4089,6 @@
     "type": "Conférence",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/791273",
     "ville": "Wattrelos"
-   }
-  },
-  "mee:791523": {
-   "cycle": "",
-   "empreinte": "2cd1703fa8a2964c",
-   "modifie_jusqu": "2026-11-28T07:06:20+01:00",
-   "nouveau_jusqu": "2026-11-05T17:52:23+01:00",
-   "sequence": 5,
-   "snapshot": {
-    "benefices": [],
-    "code_postal": "59110",
-    "cycle": "",
-    "debut": "2026-11-21T09:00:00+01:00",
-    "deroulement": "Venez rencontrer les différents intervenant de 9h à 12h en libre accès.",
-    "description": "Le forum est organisé à l'initiative du RPE de La Madeleine, il est à l'attention des futures assistantes maternelles, des assistantes maternelles en recherche de contrat ou des parents ou futurs parents n'ayant pas de mode de garde pour leurs enfants en bas âge. (secteur de : la Madeleine / Saint André / Marquette lez lille / Wambrechies / Marcq-en-Baoreul) Ce forum a divers objectif : renforcer l'attractivité du métier d'assistant.e. maternel.le et permettre aux demandeurs d'emploi de bénéficier d'un contact avec les assistant.e.s merternel.les. en recherche de contrat. Plusieurs partenaires seront présent :Le RPE, le Département, la CAF, l'IRCEM, France Travail et des assistantes maternelles en poste.",
-    "etablissement": "Agence LA MADELEINE",
-    "fin": "2026-11-21T12:00:00+01:00",
-    "id_source": "791523",
-    "intervenants": [],
-    "latitude": 50.655174255371094,
-    "longitude": 3.0746519565582275,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": true,
-    "nouveau": false,
-    "objectifs": [
-     "Découverte secteur / métier"
-    ],
-    "operations": [],
-    "organisateur": "France Travail",
-    "places_prises": 27,
-    "places_total": 100,
-    "publics": [
-     "Tout public",
-     "Débutant(e) accepté(e)",
-     "Hommes – mixité professionnelle"
-    ],
-    "raisons": [],
-    "sequence": 5,
-    "source": "mee",
-    "statut_tri": "retenu",
-    "titre": "forum assistante maternelle",
-    "type": "Forum",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/791523",
-    "ville": "La Madeleine"
    }
   },
   "mee:791841": {
@@ -4866,15 +4820,15 @@
   },
   "mee:796927": {
    "cycle": "",
-   "empreinte": "fa16a947e1b58f3e",
-   "modifie_jusqu": "2026-12-03T07:09:06+01:00",
+   "empreinte": "1b6dfefcc7746114",
+   "modifie_jusqu": "2026-12-06T07:09:31+01:00",
    "nouveau_jusqu": "2026-11-05T17:52:23+01:00",
-   "sequence": 7,
+   "sequence": 8,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
-     "Temps complet",
      "Opportunité d'emploi",
+     "Temps complet",
      "CDI"
     ],
     "code_postal": "59000",
@@ -4900,13 +4854,13 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 30,
+    "places_prises": 29,
     "places_total": 35,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 7,
+    "sequence": 8,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "ERA Immobilier recrute des Conseillers Immobilier",
@@ -5438,7 +5392,7 @@
      "La semaine de la création et reprise d'entreprise - ReStart"
     ],
     "organisateur": "France Travail",
-    "places_prises": 81,
+    "places_prises": 82,
     "places_total": 83,
     "publics": [
      "Tout public"
@@ -5530,7 +5484,7 @@
      "Parcours d intégration"
     ],
     "organisateur": "France Travail",
-    "places_prises": 31,
+    "places_prises": 30,
     "places_total": 31,
     "publics": [
      "Bénéficiaires RSA",
@@ -5580,7 +5534,7 @@
      "La semaine de la création et reprise d'entreprise - ReStart"
     ],
     "organisateur": "France Travail",
-    "places_prises": 336,
+    "places_prises": 338,
     "places_total": 350,
     "publics": [
      "Tout public"
@@ -6006,7 +5960,7 @@
      "Métiers du Prendre soin"
     ],
     "organisateur": "France Travail",
-    "places_prises": 45,
+    "places_prises": 44,
     "places_total": 45,
     "publics": [
      "Tout public"
@@ -6807,7 +6761,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 1,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -6912,7 +6866,7 @@
      "Métiers du Bois - Papier - Carton"
     ],
     "organisateur": "France Travail",
-    "places_prises": 67,
+    "places_prises": 71,
     "places_total": 100,
     "publics": [
      "Tout public"
@@ -7083,16 +7037,16 @@
   },
   "mee:803599": {
    "cycle": "",
-   "empreinte": "4852adfc08930087",
-   "modifie_jusqu": "2026-12-05T07:12:23+01:00",
+   "empreinte": "0196b8ab12d39f80",
+   "modifie_jusqu": "2026-12-06T07:09:31+01:00",
    "nouveau_jusqu": "2026-11-20T07:12:46+01:00",
-   "sequence": 8,
+   "sequence": 9,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
      "CDD",
-     "Opportunité d'emploi",
      "Temps complet",
+     "Opportunité d'emploi",
      "CDI",
      "Temps partiel"
     ],
@@ -7120,14 +7074,14 @@
      "Métiers de l Hôtellerie Restauration"
     ],
     "organisateur": "France Travail",
-    "places_prises": 43,
+    "places_prises": 45,
     "places_total": 100,
     "publics": [
      "Résidents en quartier prioritaire de la ville",
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 8,
+    "sequence": 9,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Job dating HRT : rencontrez des employeurs et décrochez un emploi dès l'après-midi !",
@@ -8260,7 +8214,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 9,
+    "places_prises": 10,
     "places_total": 12,
     "publics": [
      "Tout public"
@@ -8833,7 +8787,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 5,
     "places_total": 15,
     "publics": [
      "Tout public"
@@ -9037,7 +8991,7 @@
      "L alternance"
     ],
     "organisateur": "La Halle de l'emploi",
-    "places_prises": 49,
+    "places_prises": 51,
     "places_total": 150,
     "publics": [
      "Jeunes"
@@ -9183,7 +9137,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 12,
+    "places_prises": 13,
     "places_total": 20,
     "publics": [
      "Bénéficiaires RSA",
@@ -10714,7 +10668,7 @@
     ],
     "operations": [],
     "organisateur": "Mission Locale",
-    "places_prises": 7,
+    "places_prises": 8,
     "places_total": 150,
     "publics": [
      "Tout public"
@@ -11347,7 +11301,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 14,
+    "places_prises": 15,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -11885,7 +11839,7 @@
      "Métiers du numérique et informatique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 14,
+    "places_prises": 17,
     "places_total": 50,
     "publics": [
      "Tout public"
@@ -11904,15 +11858,15 @@
   },
   "mee:813874": {
    "cycle": "",
-   "empreinte": "5de8a02b5f0fb20c",
-   "modifie_jusqu": "2026-12-05T07:12:23+01:00",
+   "empreinte": "97ecc2fbcde666b1",
+   "modifie_jusqu": "2026-12-06T07:09:31+01:00",
    "nouveau_jusqu": "2026-12-03T07:09:06+01:00",
-   "sequence": 2,
+   "sequence": 3,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
-     "Temps complet",
      "Opportunité d'emploi",
+     "Temps complet",
      "CDI",
      "Temps partiel"
     ],
@@ -11950,7 +11904,7 @@
      "Débutant(e) accepté(e)"
     ],
     "raisons": [],
-    "sequence": 2,
+    "sequence": 3,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Boulangerie Louise recrute des boulangers H/F et vendeurs H/F à Villeneuve d'Ascq.",
@@ -12092,7 +12046,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 21,
+    "places_prises": 24,
     "places_total": 35,
     "publics": [
      "Professionnels du spectacle"
@@ -12138,7 +12092,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 14,
+    "places_prises": 16,
     "places_total": 35,
     "publics": [
      "Professionnels du spectacle"
@@ -12613,7 +12567,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 6,
+    "places_prises": 8,
     "places_total": 23,
     "publics": [
      "Tout public"
@@ -12709,7 +12663,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 31,
+    "places_prises": 37,
     "places_total": 100,
     "publics": [
      "Tout public"
@@ -12775,10 +12729,10 @@
   },
   "mee:815595": {
    "cycle": "",
-   "empreinte": "021dffb6c660b986",
-   "modifie_jusqu": "2026-11-28T07:12:23+01:00",
+   "empreinte": "068fa9860f6fd8fc",
+   "modifie_jusqu": "2026-12-06T07:09:31+01:00",
    "nouveau_jusqu": "2026-12-05T07:12:23+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
@@ -12801,24 +12755,24 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": true,
     "objectifs": [
      "Recrutement"
     ],
     "operations": [
-     "#TousMobilisés",
      "Vos futurs collaborateurs",
+     "#TousMobilisés",
      "1 jour, 1 formation"
     ],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 2,
     "places_total": 20,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 0,
+    "sequence": 1,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "ADEQUAT LOGISTIQUE RECRUTE DES Manutentionnaire H/F",
@@ -12859,7 +12813,7 @@
      "Méthode de Recrutement par Simulation"
     ],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 2,
     "places_total": 15,
     "publics": [
      "Tout public",
@@ -12912,7 +12866,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 9,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -13026,6 +12980,52 @@
     "type": "Job dating",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/815939",
     "ville": "Villeneuve-d'Ascq"
+   }
+  },
+  "mee:816054": {
+   "cycle": "",
+   "empreinte": "2d82c6442df6e9f2",
+   "modifie_jusqu": "2026-11-29T07:09:31+01:00",
+   "nouveau_jusqu": "2026-12-06T07:09:31+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Formation financée"
+    ],
+    "code_postal": "59100",
+    "cycle": "",
+    "debut": "2026-12-17T14:30:00+01:00",
+    "deroulement": "Merci de vous rendre dans les locaux des DesCodeuses à Roubaix, le 17 décembre à 14H30. Les locaux se situe derrière MC ARTHUR, en partant de l'enseigne MC PIE sur la gauche après les grilles (un peu plus haut sur l'enseigne l'impératrice)",
+    "description": "Vous êtes une femme et souhaitez découvrir la formation \"Administration Systèmes, Réseaux, Cloud & Cybersécurité\", venez rencontrer les DesCodeuses afin d'intégrer une formation Administratrice systèmes et réseaux en janvier dans le secteur du numérique, qui vous permettra d'avoir un BAC 3. Cette formation est totalement prise en charge. L'administratrice des systèmes et des réseaux est garante du maintien en condition opérationnelle d'un système d'information. Elle assure la maintenance des équipements, la fiabilité du réseau informatique, et la gestion des systèmes et des applications. Elle prend en charge tous les aspects de la sécurité du système d'information, tant du point de vue technologique que du point de vue réglementaire. Elle est la référente Cybersécurité de l'organisation",
+    "etablissement": "Agence ROUBAIX LES PRES",
+    "fin": "2026-12-17T17:00:00+01:00",
+    "id_source": "816054",
+    "intervenants": [],
+    "latitude": 50.68280029296875,
+    "longitude": 3.191926956176758,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Découverte formation"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 20,
+    "publics": [
+     "Femmes – mixité professionnelle"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Formation Administratrice système et réseau, pour les femmes",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/816054",
+    "ville": "Roubaix"
    }
   }
  },
