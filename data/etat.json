@@ -1928,10 +1928,10 @@
   },
   "mee:769174": {
    "cycle": "",
-   "empreinte": "50d55158a4172180",
-   "modifie_jusqu": "2026-11-05T17:52:23+01:00",
+   "empreinte": "a423910e54754e16",
+   "modifie_jusqu": "2026-12-07T07:32:45+01:00",
    "nouveau_jusqu": "2026-11-05T17:52:23+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -1954,20 +1954,20 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": false,
     "objectifs": [
      "Recrutement"
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 12,
-    "places_total": 15,
+    "places_prises": 13,
+    "places_total": 20,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 0,
+    "sequence": 1,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Vitalliance recrute des auxiliaires de vie et des aides à domicile (h/f)",
@@ -3052,7 +3052,7 @@
     ],
     "operations": [],
     "organisateur": "Mission Locale",
-    "places_prises": 62,
+    "places_prises": 64,
     "places_total": 250,
     "publics": [
      "Tout public"
@@ -3761,7 +3761,7 @@
      "La semaine de la création et reprise d'entreprise - ReStart"
     ],
     "organisateur": "France Travail",
-    "places_prises": 66,
+    "places_prises": 67,
     "places_total": 90,
     "publics": [
      "Tout public"
@@ -4266,7 +4266,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 25,
+    "places_prises": 29,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -4601,7 +4601,7 @@
     ],
     "operations": [],
     "organisateur": "La Halle de l'emploi",
-    "places_prises": 8,
+    "places_prises": 7,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -4820,15 +4820,15 @@
   },
   "mee:796927": {
    "cycle": "",
-   "empreinte": "1b6dfefcc7746114",
-   "modifie_jusqu": "2026-12-06T07:09:31+01:00",
+   "empreinte": "fa16a947e1b58f3e",
+   "modifie_jusqu": "2026-12-07T07:32:45+01:00",
    "nouveau_jusqu": "2026-11-05T17:52:23+01:00",
-   "sequence": 8,
+   "sequence": 9,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
-     "Opportunité d'emploi",
      "Temps complet",
+     "Opportunité d'emploi",
      "CDI"
     ],
     "code_postal": "59000",
@@ -4854,13 +4854,13 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 29,
+    "places_prises": 27,
     "places_total": 35,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 8,
+    "sequence": 9,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "ERA Immobilier recrute des Conseillers Immobilier",
@@ -5392,7 +5392,7 @@
      "La semaine de la création et reprise d'entreprise - ReStart"
     ],
     "organisateur": "France Travail",
-    "places_prises": 82,
+    "places_prises": 79,
     "places_total": 83,
     "publics": [
      "Tout public"
@@ -5438,7 +5438,7 @@
      "La semaine de la création et reprise d'entreprise - ReStart"
     ],
     "organisateur": "France Travail",
-    "places_prises": 82,
+    "places_prises": 77,
     "places_total": 82,
     "publics": [
      "Tout public"
@@ -5534,7 +5534,7 @@
      "La semaine de la création et reprise d'entreprise - ReStart"
     ],
     "organisateur": "France Travail",
-    "places_prises": 338,
+    "places_prises": 347,
     "places_total": 350,
     "publics": [
      "Tout public"
@@ -5726,7 +5726,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 3,
+    "places_prises": 4,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -5960,7 +5960,7 @@
      "Métiers du Prendre soin"
     ],
     "organisateur": "France Travail",
-    "places_prises": 44,
+    "places_prises": 42,
     "places_total": 45,
     "publics": [
      "Tout public"
@@ -6407,7 +6407,7 @@
      "#TousEnImmersion"
     ],
     "organisateur": "France Travail",
-    "places_prises": 12,
+    "places_prises": 11,
     "places_total": 12,
     "publics": [
      "Tout public"
@@ -6866,7 +6866,7 @@
      "Métiers du Bois - Papier - Carton"
     ],
     "organisateur": "France Travail",
-    "places_prises": 71,
+    "places_prises": 68,
     "places_total": 100,
     "publics": [
      "Tout public"
@@ -7288,7 +7288,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 14,
+    "places_prises": 12,
     "places_total": 23,
     "publics": [
      "Tout public"
@@ -8214,7 +8214,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 10,
+    "places_prises": 11,
     "places_total": 12,
     "publics": [
      "Tout public"
@@ -8410,7 +8410,7 @@
      "La semaine de la création et reprise d'entreprise - ReStart"
     ],
     "organisateur": "France Travail",
-    "places_prises": 12,
+    "places_prises": 14,
     "places_total": 35,
     "publics": [
      "Tout public"
@@ -8551,7 +8551,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 2,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -8741,7 +8741,7 @@
      "Mobilisation 50 ans et plus"
     ],
     "organisateur": "France Travail",
-    "places_prises": 31,
+    "places_prises": 30,
     "places_total": 90,
     "publics": [
      "Séniors"
@@ -8787,7 +8787,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 5,
+    "places_prises": 6,
     "places_total": 15,
     "publics": [
      "Tout public"
@@ -11104,7 +11104,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 5,
     "places_total": 12,
     "publics": [
      "Jeunes",
@@ -11574,7 +11574,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 2,
+    "places_prises": 4,
     "places_total": 24,
     "publics": [
      "Tout public"
@@ -11839,7 +11839,7 @@
      "Métiers du numérique et informatique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 17,
+    "places_prises": 20,
     "places_total": 50,
     "publics": [
      "Tout public"
@@ -11858,15 +11858,15 @@
   },
   "mee:813874": {
    "cycle": "",
-   "empreinte": "97ecc2fbcde666b1",
-   "modifie_jusqu": "2026-12-06T07:09:31+01:00",
+   "empreinte": "5de8a02b5f0fb20c",
+   "modifie_jusqu": "2026-12-07T07:32:45+01:00",
    "nouveau_jusqu": "2026-12-03T07:09:06+01:00",
-   "sequence": 3,
+   "sequence": 4,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
-     "Opportunité d'emploi",
      "Temps complet",
+     "Opportunité d'emploi",
      "CDI",
      "Temps partiel"
     ],
@@ -11904,7 +11904,7 @@
      "Débutant(e) accepté(e)"
     ],
     "raisons": [],
-    "sequence": 3,
+    "sequence": 4,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Boulangerie Louise recrute des boulangers H/F et vendeurs H/F à Villeneuve d'Ascq.",
@@ -12046,7 +12046,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 24,
+    "places_prises": 26,
     "places_total": 35,
     "publics": [
      "Professionnels du spectacle"
@@ -12255,10 +12255,10 @@
   },
   "mee:814700": {
    "cycle": "",
-   "empreinte": "ddd0bec06ec3982d",
-   "modifie_jusqu": "2026-12-05T07:12:23+01:00",
+   "empreinte": "45b07bd72d4bfadf",
+   "modifie_jusqu": "2026-12-07T07:32:45+01:00",
    "nouveau_jusqu": "2026-12-04T07:15:01+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [
      "Candidater sans se déplacer"
@@ -12280,8 +12280,8 @@
     "modifie": true,
     "nouveau": true,
     "objectifs": [
-     "Découverte secteur / métier",
      "International",
+     "Découverte secteur / métier",
      "Découverte formation",
      "Se préparer",
      "S'informer"
@@ -12290,7 +12290,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 20,
+    "places_prises": 21,
     "places_total": 50,
     "publics": [
      "Tout public"
@@ -12298,7 +12298,7 @@
     "raisons": [
      "à distance uniquement"
     ],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "ecarte",
     "titre": "Erasmus EFP / EDA : pour les candidats de la région HAUTS DE FRANCE \"Effectuer une immersion professionnelle et linguistique en Europe\"",
@@ -12567,7 +12567,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 8,
+    "places_prises": 10,
     "places_total": 23,
     "publics": [
      "Tout public"
@@ -12663,7 +12663,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 37,
+    "places_prises": 41,
     "places_total": 100,
     "publics": [
      "Tout public"
@@ -12729,15 +12729,15 @@
   },
   "mee:815595": {
    "cycle": "",
-   "empreinte": "068fa9860f6fd8fc",
-   "modifie_jusqu": "2026-12-06T07:09:31+01:00",
+   "empreinte": "506674a547389701",
+   "modifie_jusqu": "2026-12-07T07:32:45+01:00",
    "nouveau_jusqu": "2026-12-05T07:12:23+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
-     "Temps complet",
-     "Opportunité d'emploi"
+     "Opportunité d'emploi",
+     "Temps complet"
     ],
     "code_postal": "59150",
     "cycle": "",
@@ -12766,13 +12766,13 @@
      "1 jour, 1 formation"
     ],
     "organisateur": "France Travail",
-    "places_prises": 2,
+    "places_prises": 3,
     "places_total": 20,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "ADEQUAT LOGISTIQUE RECRUTE DES Manutentionnaire H/F",
@@ -12831,16 +12831,16 @@
   },
   "mee:815823": {
    "cycle": "",
-   "empreinte": "657f839007cb7cfd",
-   "modifie_jusqu": "2026-11-28T07:12:23+01:00",
+   "empreinte": "61bf6baf24370dda",
+   "modifie_jusqu": "2026-12-07T07:32:45+01:00",
    "nouveau_jusqu": "2026-12-05T07:12:23+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [
      "Formation assurée",
      "Développement de compétences",
-     "Opportunité d'emploi",
      "Temps complet",
+     "Opportunité d'emploi",
      "CDI"
     ],
     "code_postal": "59650",
@@ -12859,20 +12859,20 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": true,
     "objectifs": [
      "Recrutement"
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 9,
+    "places_prises": 12,
     "places_total": 30,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 0,
+    "sequence": 1,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "RECRUTEMENT OUVERTURE RESTAURANT LA CÔTE & L'ARÊTE LESQUIN",
@@ -12913,7 +12913,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 1,
     "places_total": 200,
     "publics": [
      "Tout public"
