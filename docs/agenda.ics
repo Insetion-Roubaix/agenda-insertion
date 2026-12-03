@@ -8,230 +8,29 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mee-807506@agenda-insertion
-DTSTAMP:20261202T073304Z
-DTSTART:20261202T080000Z
-DTEND:20261202T110000Z
-SEQUENCE:12
-SUMMARY:[ANNULÉ ?] RECRUTEMENT D'AGENTS D'ENTRETIEN ET DE GARDIENS POUR LA
-  SOCIETE CLEAN OFFICE
-DESCRIPTION:⚠ Évènement retiré de la source : probablement annulé.\nT
- ype : Job dating\nModalité : en physique\nOrganisé par : France Travail 
- – Agence LOMME\nPublics : Bénéficiaires RSA\, Résidents en quartier p
- rioritaire de la ville\, Séniors\, Jeunes\, Tout public\, Personnes en si
- tuation de handicap\, Pas de diplôme exigé\, Débutant(e) accepté(e)\, 
- Etrangers Primo Arrivants\nObjectifs : Recrutement\nBénéfices : Rencontr
- e recruteur\, CDD\, Temps complet\, Opportunité d'emploi\, Temps partiel\
- nIntervenants : CLEAN OFFICE\nCOMPLET\n\nLa société Clean Office recrute
-  des agents d'entretien pour travailler en collaboration avec des bailleur
- s. Les missions sont les suivantes : Nettoyage des halls d'entrée et des 
- parties communes\, Nettoyage des vitres des portes d'entrée\, Entretien d
- es boîtes aux lettres. Nettoyage des escaliers et des paliers\, Dépoussi
- érage et enlèvement des toiles d'araignées. Lavage manuel des surfaces.
-  Désinfection des points de contact. Assurer la sortie et la rentrée des
-  containers selon les jours de collecte. Horaire de travail aléatoire sui
- vant secteur : plage horaire entre 6h et 20h. Possibilité d'organiser son
-  travail en fonction de certaines contraintes personnelles. Possible de fa
- ire le nettoyage des parties communes pour les personnes déposant leurs e
- nfants à l'école entre deux.Les secteurs d'intervention : Villeneuve d'A
- scq\, Wambrechies\, Comines\, Faches-Thumesnil\, Lille\, Lomme Hallennes-l
- ez-Haubourdin\, Lys-lez-Lannoy\, La madeleine\, Saint-André-Lez-Lille\, R
- onchin\,Roncq\n\nDéroulement :\nA 9h00\, l'employeur présentera sa soci
- été ainsi que ses projets de recrutement. Remplacement de gardiens\, ou 
- remplacement d'agents d'entretien en congés. Pour débuter ce sera systé
- matiquement un CDD avec période d'essai. Contrat en cdd période de 15 jo
- urs environ renouvelable sur 15h/semaine selon les missions. Expérience s
- ouhaitée ou pas. A voir la motivation. Le recruteur recherche également 
- du personnel pour gérer des containers. Possibilité d'une ouverture de p
- oste. Pour ce dernier emploi\, le permis est exigé. Il s'agira d'un contr
- at à raison de 35 heures par semaine : cdd dans un premier temps suivant 
- réorganisation en interne. Vers 10h00\, l'employeur recevra les candidats
-  dans le cadre d'un entretien individuel. Veuillez s'il vous plaît vous p
- résenter avec votre cv actualisé.\n\nDétail et inscription : https://me
- sevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/807506
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-LOCATION:Lille (59160)
-GEO:50.645069;2.997557
-URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
- ement/807506
-CATEGORIES:Job dating
-END:VEVENT
-BEGIN:VEVENT
-UID:mee-809421@agenda-insertion
-DTSTAMP:20261202T073304Z
-DTSTART:20261202T083000Z
-DTEND:20261202T110000Z
-SEQUENCE:2
-SUMMARY:[ANNULÉ ?] Réunion d'Information formation Auxiliaire d'entretien
-  du cadre de vie (AECV)
-DESCRIPTION:⚠ Évènement retiré de la source : probablement annulé.\nT
- ype : Réunion d'information\nModalité : en physique\nOrganisé par : Fra
- nce Travail – Agence CROIX\nPublics : Bénéficiaires RSA\, Tout public\
- , Débutant(e) accepté(e)\, Etrangers Primo Arrivants\nObjectifs : Recrut
- ement\, Découverte formation\, Se préparer\nBénéfices : Formation assu
- rée\, Se diplômer\, Formation financée\nPlaces restantes : 5 / 20\n\nL'
- Auxiliaire d'Entretien du Cadre de Vie (AECV) a la charge de l'entretien d
- u domicile\, de l'entretien du linge du particulier employeur (tout partic
- ulier ayant besoin d'une prestation à domicile\, personne âgée ou perso
- nne en situation de handicap).\n\nDéroulement :\nVous souhaitez exercer u
- n métier du domicile\, vous formez et mettre l'humain au coeur de votre m
- étier ? Cette formation est faite pour vous. Iperia\, acteur de la format
- ion professionnelle\, finance la formation AECV\, dispensée par le centre
-  CREAFI. Contenu de la formation : - Gérer son activité professionnelle 
- - Entretien du domicile - Entretien du linge - Stage   Date de la format
- ion : du 7 décembre 2026 (coupure du 21 au 31 décembre) au 22 février 2
- 027 Lieu de la formation : CREAFI - 146 rue Nationale 59000 Lille\n\nDéta
- il et inscription : https://mesevenementsemploi.francetravail.fr/mes-evene
- ments-emploi/evenement/809421
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-LOCATION:Lille (59800)
-GEO:50.633514;3.053995
-URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
- ement/809421
-CATEGORIES:Réunion d'information
-END:VEVENT
-BEGIN:VEVENT
-UID:mee-789328@agenda-insertion
-DTSTAMP:20261202T073304Z
-DTSTART:20261202T123000Z
-DTEND:20261202T133000Z
-SEQUENCE:0
-SUMMARY:Alternance : construisez votre avenir avec l'Institut de Genech
-DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
- é par : France Travail – Agence VILLENEUVE D'ASCQ\nPublics : Jeunes\, D
- ébutant(e) accepté(e)\nObjectifs : Découverte formation\nBénéfices : 
- Rencontre recruteur\, Opportunité d'emploi\, Contrat en alternance\nPlace
- s restantes : 4 / 15\n\nPlongez au coeur des secteurs suivants par par la 
- voie de l'apprentissage. - Agriculture et Élevage - Commerce\, Gestion\, 
- Management et Conseil - Biodiversité\, Paysage et Forêt - Métiers du ch
- eval - Services aux personnes\, Santé et Social - Métiers de la fleur - 
- Végétal et Horticulture Lors de cette rencontre exclusive avec le centre
-  de formation de l'Institut de Genech ! Cet événement est spécialement 
- conçu pour les jeunes passionnés par la nature et le vivant\, souhaitant
-  explorer les nombreuses opportunités de formation et de recrutement dans
-  ce secteur dynamique. Rencontrez des formateurs expérimentés\, échange
- z sur les différentes formations disponibles et découvrez comment vous p
- ouvez transformer votre passion en une carrière épanouissante. Ne manque
- z pas cette occasion unique de poser vos questions et de trouver la format
- ion qui vous correspond.\n\nDétail et inscription : https://mesevenements
- emploi.francetravail.fr/mes-evenements-emploi/evenement/789328
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-LOCATION:Villeneuve-d'Ascq (59650)
-GEO:50.616356;3.136453
-URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
- ement/789328
-CATEGORIES:Réunion d'information
-END:VEVENT
-BEGIN:VEVENT
-UID:mee-713119@agenda-insertion
-DTSTAMP:20261202T073304Z
-DTSTART:20261202T130000Z
-DTEND:20261202T150000Z
-SEQUENCE:3
-SUMMARY:[?] Action "ALLEZ VERS" avec la BGE - réservé au public de HEM QP
- V
-DESCRIPTION:À vérifier : à regarder : reserve au\nType : Réunion d'info
- rmation\nModalité : en physique\nOrganisé par : France Travail – Agenc
- e HEM\nPublics : Résidents en quartier prioritaire de la ville\, Tout pub
- lic\nObjectifs : Création d'entreprise\, S'informer\, Insertion\nInterven
- ants : BGE HAUTS DE FRANCE\nPlaces restantes : 4 / 10\n\nAccueillir et sen
- sibiliser : informer et détecter les porteurs de projets Accompagner à l
- a création/reprise : structurer l'idée\, élaborer le business plan\, s
- écuriser le parcours. Former : proposer des modules adaptés aux créateu
- rs/repreneurs. Tester son activité : via la couveuse d'entreprises Incuba
- test\, permettant de tester un projet en grandeur réelle avant de créer 
- son entreprise. Soutenir après la création : suivi et conseils dans les 
- premières années d'activité\n\nDéroulement :\nPermanence pour présent
- er l'action "ALLEZ VERS "\n\nDétail et inscription : https://mesevenement
- semploi.francetravail.fr/mes-evenements-emploi/evenement/713119
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-LOCATION:Hem (59510)
-GEO:50.663506;3.190415
-URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
- ement/713119
-CATEGORIES:Réunion d'information
-END:VEVENT
-BEGIN:VEVENT
-UID:mee-810489@agenda-insertion
-DTSTAMP:20261202T073304Z
-DTSTART:20261202T130000Z
-DTEND:20261202T150000Z
-SEQUENCE:0
-SUMMARY:MES SERVICES A LA CARTE
-DESCRIPTION:Type : Atelier\nModalité : en physique\nOrganisé par : France
-  Travail – Agence LILLE GRAND SUD\nPublics : Tout public\nObjectifs : Le
- s outils du numérique\nPlaces restantes : 12 / 40\n\nUne présentation de
- s ateliers conseils ainsi qu'une visite de l'emploi store et de métier sc
- ope.\n\nDétail et inscription : https://mesevenementsemploi.francetravail
- .fr/mes-evenements-emploi/evenement/810489
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-LOCATION:Lille (59000)
-GEO:50.614880;3.039066
-URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
- ement/810489
-CATEGORIES:Atelier
-END:VEVENT
-BEGIN:VEVENT
-UID:mee-808181@agenda-insertion
-DTSTAMP:20261202T073304Z
-DTSTART:20261203T080000Z
-DTEND:20261203T100000Z
-SEQUENCE:0
-SUMMARY:Découvrez les opportunités de formation de l'AREP FRESC
-DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
- é par : France Travail – Agence ROUBAIX CENTRE\nPublics : Tout public\n
- Objectifs : Découverte secteur / métier\, Découverte formation\, S'info
- rmer\nPlaces restantes : 22 / 30\n\nParticipez à notre réunion d'informa
- tion au sein des locaux de l'AREP FRESC. L'objectif de cette rencontre est
-  de vous présenter notre offre de formation et de lancer les recrutements
-  pour les prochaines sessions. Lors de cette rencontre\, vous pourrez en a
- pprendre davantage sur nos formations accessibles dans le cadre du SFER\, 
- en financement privé et en contrat de professionnalisation. Nos équipes 
- seront également présentes pour répondre à vos questions et vous accom
- pagner dans votre projet professionnel. Cette réunion est ouverte à tout
- e personne sans prérequis. Ne tardez pas à vous inscrire : les prochaine
- s formations débuteront dès le 7 septembre ! Nous vous attendons nombreu
- x.\n\nDéroulement :\nL'évènement aura lieu au 103 Boulevard de Metz à 
- Roubaix (à l'angle de la rue Voltaire). Le centre est accessible en bus v
- ia la L8 et le CIT5 Merci de vous présenter avec : - une pièce d'identit
- é \; - un CV à jour.\n\nDétail et inscription : https://mesevenementsem
- ploi.francetravail.fr/mes-evenements-emploi/evenement/808181
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-LOCATION:Roubaix (59100)
-GEO:50.704510;3.180339
-URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
- ement/808181
-CATEGORIES:Réunion d'information
-END:VEVENT
-BEGIN:VEVENT
 UID:mee-782189@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261203T080000Z
 DTEND:20261203T093000Z
-SEQUENCE:11
-SUMMARY:LIVE
-DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
- é par : France Travail – Agence CROIX\nPublics : Bénéficiaires RSA\, 
- Résidents en quartier prioritaire de la ville\, Séniors\, Pas de diplôm
- e exigé\, Personnes en situation de handicap\, Cadres\, Public insertion 
- par activité économique\nObjectifs : Marché du travail\, Aides à l'emp
- loi\, Se préparer\, Insertion\nPlaces restantes : 8 / 25\n\nPrésentation
-  du dispositif LIVE . Live accompagne des personnes dans la construction d
- u projet professionnel - les compétences générales - les compétences s
- ociales - les compétences sociétales. Un objectif : Trouver sa vocation 
- Un accompagnement destiné aux personnes de plus de 25 ans\, sans emploi\,
-  déterminées à construire un projet professionnel pour : Intégrer un e
- mploi Se former à un métier Développer sa vocation entrepreneuriale.\n\
- nDéroulement :\nRéunion d'informations collective Jeudi 03 décembre 202
- 6 de 9 h 00 à 10 h 30.\n\nDétail et inscription : https://mesevenementse
- mploi.francetravail.fr/mes-evenements-emploi/evenement/782189
-STATUS:CONFIRMED
+SEQUENCE:12
+SUMMARY:[ANNULÉ ?] LIVE
+DESCRIPTION:⚠ Évènement retiré de la source : probablement annulé.\nT
+ ype : Réunion d'information\nModalité : en physique\nOrganisé par : Fra
+ nce Travail – Agence CROIX\nPublics : Bénéficiaires RSA\, Résidents e
+ n quartier prioritaire de la ville\, Séniors\, Pas de diplôme exigé\, P
+ ersonnes en situation de handicap\, Cadres\, Public insertion par activit
+ é économique\nObjectifs : Marché du travail\, Aides à l'emploi\, Se pr
+ éparer\, Insertion\nPlaces restantes : 8 / 25\n\nPrésentation du disposi
+ tif LIVE . Live accompagne des personnes dans la construction du projet pr
+ ofessionnel - les compétences générales - les compétences sociales - l
+ es compétences sociétales. Un objectif : Trouver sa vocation Un accompag
+ nement destiné aux personnes de plus de 25 ans\, sans emploi\, détermin
+ ées à construire un projet professionnel pour : Intégrer un emploi Se f
+ ormer à un métier Développer sa vocation entrepreneuriale.\n\nDéroulem
+ ent :\nRéunion d'informations collective Jeudi 03 décembre 2026 de 9 h 0
+ 0 à 10 h 30.\n\nDétail et inscription : https://mesevenementsemploi.fran
+ cetravail.fr/mes-evenements-emploi/evenement/782189
+STATUS:CANCELLED
 TRANSP:TRANSPARENT
 LOCATION:Croix (59170)
 GEO:50.678444;3.139163
@@ -240,8 +39,43 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
+UID:mee-808181@agenda-insertion
+DTSTAMP:20261203T073647Z
+DTSTART:20261203T080000Z
+DTEND:20261203T100000Z
+SEQUENCE:1
+SUMMARY:[ANNULÉ ?] Découvrez les opportunités de formation de l'AREP FRE
+ SC
+DESCRIPTION:⚠ Évènement retiré de la source : probablement annulé.\nT
+ ype : Réunion d'information\nModalité : en physique\nOrganisé par : Fra
+ nce Travail – Agence ROUBAIX CENTRE\nPublics : Tout public\nObjectifs : 
+ Découverte secteur / métier\, Découverte formation\, S'informer\nPlaces
+  restantes : 22 / 30\n\nParticipez à notre réunion d'information au sein
+  des locaux de l'AREP FRESC. L'objectif de cette rencontre est de vous pr
+ ésenter notre offre de formation et de lancer les recrutements pour les p
+ rochaines sessions. Lors de cette rencontre\, vous pourrez en apprendre da
+ vantage sur nos formations accessibles dans le cadre du SFER\, en financem
+ ent privé et en contrat de professionnalisation. Nos équipes seront éga
+ lement présentes pour répondre à vos questions et vous accompagner dans
+  votre projet professionnel. Cette réunion est ouverte à toute personne 
+ sans prérequis. Ne tardez pas à vous inscrire : les prochaines formation
+ s débuteront dès le 7 septembre ! Nous vous attendons nombreux.\n\nDéro
+ ulement :\nL'évènement aura lieu au 103 Boulevard de Metz à Roubaix (à
+  l'angle de la rue Voltaire). Le centre est accessible en bus via la L8 et
+  le CIT5 Merci de vous présenter avec : - une pièce d'identité \; - un 
+ CV à jour.\n\nDétail et inscription : https://mesevenementsemploi.france
+ travail.fr/mes-evenements-emploi/evenement/808181
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+LOCATION:Roubaix (59100)
+GEO:50.704510;3.180339
+URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
+ ement/808181
+CATEGORIES:Réunion d'information
+END:VEVENT
+BEGIN:VEVENT
 UID:mee-810596@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261203T081500Z
 DTEND:20261203T101500Z
 SEQUENCE:1
@@ -288,32 +122,33 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-814719@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261203T083000Z
 DTEND:20261203T100000Z
-SEQUENCE:1
-SUMMARY:Recrutement : Mannequins Cabine 95D - Lingerie Femme V2D Lingerie C
- réation
-DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : Fra
- nce Travail – Agence WATTRELOS\nPublics : Femmes – mixité professionn
- elle\, Tout public\nObjectifs : Recrutement\, Recrutement sans CV\, March
- é du travail\nBénéfices : Rencontre recruteur\, CDD\, Opportunité d'em
- ploi\, Temps partiel\nIntervenants : V2D CREATION\nPlaces restantes : 7 / 
- 15\n\nDétail de l'offre Mannequin cabine d'essayage - LINGERIE FEMME : V2
- D Wattrelos\, entreprise spécialisée dans la création et la distributio
- n de lingerie\, recherche des mannequins cabine d'essayage pour collaborer
-  avec les modélistes dans la mise au point des modèles. Femmes & LADIES 
- \, sans expérience requise\, juste une taille de bonnet et un tour de tai
- lle . Taille recherchée : Bonnet - Taille 95D Conditions du poste : Duré
- e des séances d'essayage : de 1 à 4 heures hebdomadaires Disponibilité 
- requise : jusqu'à une demi-journée en semaine Rémunération : prime de 
- 13\,5 par déplacement Type de contrat : CDD pour chaque séance d'essayag
- e\n\nDéroulement :\nRendez-vous en entreprise chez V2D CREATION Adresse: 
- V2D CREATION \, 1 RUE DES LAINIERS\, 59150 WATTRELOS Prise de mensurations
-  / taille Entretien individuel et présentation du poste / contrat En Bus:
-  ligne 35 / arrêt Pole emploi\n\nDétail et inscription : https://meseven
- ementsemploi.francetravail.fr/mes-evenements-emploi/evenement/814719
-STATUS:CONFIRMED
+SEQUENCE:2
+SUMMARY:[ANNULÉ ?] Recrutement : Mannequins Cabine 95D - Lingerie Femme V2
+ D Lingerie Création
+DESCRIPTION:⚠ Évènement retiré de la source : probablement annulé.\nT
+ ype : Job dating\nModalité : en physique\nOrganisé par : France Travail 
+ – Agence WATTRELOS\nPublics : Femmes – mixité professionnelle\, Tout 
+ public\nObjectifs : Recrutement\, Recrutement sans CV\, Marché du travail
+ \nBénéfices : Rencontre recruteur\, CDD\, Opportunité d'emploi\, Temps 
+ partiel\nIntervenants : V2D CREATION\nPlaces restantes : 7 / 15\n\nDétail
+  de l'offre Mannequin cabine d'essayage - LINGERIE FEMME : V2D Wattrelos\,
+  entreprise spécialisée dans la création et la distribution de lingerie
+ \, recherche des mannequins cabine d'essayage pour collaborer avec les mod
+ élistes dans la mise au point des modèles. Femmes & LADIES \, sans expé
+ rience requise\, juste une taille de bonnet et un tour de taille . Taille 
+ recherchée : Bonnet - Taille 95D Conditions du poste : Durée des séance
+ s d'essayage : de 1 à 4 heures hebdomadaires Disponibilité requise : jus
+ qu'à une demi-journée en semaine Rémunération : prime de 13\,5 par dé
+ placement Type de contrat : CDD pour chaque séance d'essayage\n\nDéroule
+ ment :\nRendez-vous en entreprise chez V2D CREATION Adresse: V2D CREATION 
+ \, 1 RUE DES LAINIERS\, 59150 WATTRELOS Prise de mensurations / taille Ent
+ retien individuel et présentation du poste / contrat En Bus: ligne 35 / a
+ rrêt Pole emploi\n\nDétail et inscription : https://mesevenementsemploi.
+ francetravail.fr/mes-evenements-emploi/evenement/814719
+STATUS:CANCELLED
 TRANSP:TRANSPARENT
 LOCATION:Wattrelos (59150)
 GEO:50.694416;3.231747
@@ -323,17 +158,17 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-782201@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261203T093000Z
 DTEND:20261203T110000Z
-SEQUENCE:5
+SEQUENCE:6
 SUMMARY:LIVE
 DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
  é par : France Travail – Agence CROIX\nPublics : Bénéficiaires RSA\, 
- Séniors\, Résidents en quartier prioritaire de la ville\, Pas de diplôm
- e exigé\, Personnes en situation de handicap\, Cadres\, Public insertion 
- par activité économique\nObjectifs : Marché du travail\, Aides à l'emp
- loi\, Se préparer\, Insertion\nPlaces restantes : 20 / 25\n\nPrésentatio
+ Résidents en quartier prioritaire de la ville\, Séniors\, Pas de diplôm
+ e exigé\, Personnes en situation de handicap\, Public insertion par activ
+ ité économique\, Cadres\nObjectifs : Marché du travail\, Aides à l'emp
+ loi\, Se préparer\, Insertion\nPlaces restantes : 19 / 25\n\nPrésentatio
  n du dispositif LIVE . Live accompagne des personnes dans la construction 
  du projet professionnel - les compétences générales - les compétences 
  sociales - les compétences sociétales. Un objectif : Trouver sa vocation
@@ -353,7 +188,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-805346@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261203T120000Z
 DTEND:20261203T180000Z
 SEQUENCE:8
@@ -396,7 +231,7 @@ CATEGORIES:Forum
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-810410@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261203T123000Z
 DTEND:20261203T144500Z
 SEQUENCE:0
@@ -422,7 +257,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-756256@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261203T123000Z
 DTEND:20261203T143000Z
 SEQUENCE:0
@@ -458,7 +293,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-789216@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261203T123000Z
 DTEND:20261203T144500Z
 SEQUENCE:2
@@ -496,7 +331,7 @@ CATEGORIES:Forum
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-816044@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261203T123000Z
 DTEND:20261203T140000Z
 SEQUENCE:0
@@ -505,7 +340,7 @@ DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
  é par : France Travail – Agence LILLE GRAND SUD\nPublics : Bénéficiai
  res RSA\, Résidents en quartier prioritaire de la ville\, Personnes en si
  tuation de handicap\, Débutant(e) accepté(e)\nObjectifs : Recrutement\nB
- énéfices : Opportunité d'emploi\nPlaces restantes : 47 / 50\n\nCette r
+ énéfices : Opportunité d'emploi\nPlaces restantes : 26 / 50\n\nCette r
  éunion d'information a pour objectif de vous présenter l'événement du 
  17 décembre dédié aux métiers de la propreté\, organisé par France T
  ravail Lille Grand Sud et ses partenaires. Au cours de cette rencontre\, v
@@ -532,14 +367,14 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-797424@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261203T123000Z
 DTEND:20261203T153000Z
 SEQUENCE:4
 SUMMARY:Forum financement de projet - semaine ReStart
 DESCRIPTION:Type : Forum\nModalité : en physique\nOrganisé par : France T
  ravail – Agence VILLENEUVE D'ASCQ\nPublics : Tout public\nObjectifs : Cr
- éation d'entreprise\nPlaces restantes : 9 / 120\n\nVous avez un projet de
+ éation d'entreprise\nPlaces restantes : 5 / 120\n\nVous avez un projet de
   création d'entreprise ? Découvrez les solutions de financement et les a
  ccompagnements pour concrétiser votre ambition ! Lors de cet évènement\
  , venez rencontrer : -la BGE -la CCI -Adélie (les Carrefours de l'entrepr
@@ -563,7 +398,7 @@ CATEGORIES:Forum
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-812405@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261203T123000Z
 DTEND:20261203T143000Z
 SEQUENCE:1
@@ -588,7 +423,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-810457@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261203T130000Z
 DTEND:20261203T150000Z
 SEQUENCE:0
@@ -597,7 +432,7 @@ SUMMARY:Formation métallier : un métier d'avenir\, une formation pour vou
 DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
  é par : France Travail – Agence VILLENEUVE D'ASCQ\nPublics : Tout publi
  c\nObjectifs : Découverte formation\nBénéfices : Formation assurée\, F
- ormation financée\nPlaces restantes : 19 / 26\n\nVous souhaitez vous form
+ ormation financée\nPlaces restantes : 18 / 26\n\nVous souhaitez vous form
  er aux métiers de la métallerie ? Ce événement est fait pour vous ! Ve
  nez découvrir le titre professionnel métallier\, une formation reconnue 
  qui ouvre les portes de nombreux secteurs industriels. en reconversion ou 
@@ -615,71 +450,33 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
-UID:mee-767918@agenda-insertion
-DTSTAMP:20261202T073304Z
+UID:mee-808195@agenda-insertion
+DTSTAMP:20261203T073647Z
 DTSTART:20261203T130000Z
 DTEND:20261203T150000Z
-SEQUENCE:2
-SUMMARY:Création ou reprise d'entreprise : découvrir la formation CCI fin
- ancée par la Région.
-DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
- é par : France Travail – Agence ROUBAIX CENTRE\nPublics : Tout public\n
- Objectifs : Création d'entreprise\nPlaces restantes : 6 / 35\n\nRéunion 
- de présentation de la formation "Créer\, reprendre et gérer une entrepr
- ise"\, avec la Chambre de Commerce et d'Industrie (CCI)\, financée par la
-  Région\, animée par la CCI elle-même. Cette action de formation permet
-  de bénéficier de prestations allant de l'aide au montage du projet à l
- 'appui pour le démarrage\, le développement et la pérennisation d'une e
- ntreprise. CCI Grand Lille accompagne les porteurs de projet dans leur cr
- éation ou reprise d'entreprise sur le territoire des Hauts-de-France et t
- out au long de la vie de l'entreprise (formalités administratives\, déve
- loppement de l'entreprise\, networking\, club d'entreprise\, préparation 
- à la transmission ) Elle informe\, conseille et forme les futurs entrepre
- neurs à chaque étape de leur parcours : de l'idée au lancement du proje
- t.\n\nDéroulement :\nRencontre de 14h00 à 16h00. Sur inscription ici "Me
- s Événements Emplois".\n\nDétail et inscription : https://mesevenements
- emploi.francetravail.fr/mes-evenements-emploi/evenement/767918
+SEQUENCE:1
+SUMMARY:Mes évènements emploi\, mes opportunités
+DESCRIPTION:Type : Atelier\nModalité : en physique\nOrganisé par : France
+  Travail – Agence LILLE GRAND SUD\nPublics : Tout public\nObjectifs : Le
+ s outils du numérique\, Marché du travail\, S'informer\nBénéfices : Ca
+ ndidater sans se déplacer\, Opportunité d'emploi\nPlaces restantes : 21 
+ / 40\n\nAtelier de présentation des différents sites outils de France Tr
+ avail. Venez découvrir la plateforme Mes Évènements Emploi\, pour reste
+ r informés sur les opportunités\, les recrutements\, les job dating à p
+ roximité directe ou sur le territoire national.\n\nDéroulement :\nDémon
+ stration et appropriation de l'outil\n\nDétail et inscription : https://m
+ esevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/808195
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-LOCATION:Roubaix (59100)
-GEO:50.692677;3.180093
+LOCATION:Lille (59000)
+GEO:50.613377;3.038984
 URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
- ement/767918
-CATEGORIES:Réunion d'information
-END:VEVENT
-BEGIN:VEVENT
-UID:mee-801590@agenda-insertion
-DTSTAMP:20261202T073304Z
-DTSTART:20261203T130000Z
-DTEND:20261203T150000Z
-SEQUENCE:0
-SUMMARY:ReStart 2026- La CCI GRAND LILLE- Boostez votre projet entrepreneur
- ial
-DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
- é par : France Travail – Agence LOMME\nPublics : Tout public\nObjectifs
-  : Création d'entreprise\nBénéfices : Formation financée\nPlaces resta
- ntes : 20 / 25\n\nLors de cette réunion collective\, la conseillère de l
- a CCI Grand Lille\, vous présentera les étapes clés pour concrétiser v
- otre projet. Vous bénéficierez d'informations sur la formation du créat
- eur/repreneur d'entreprise\, les dispositifs d'accompagnement et les resso
- urces disponibles pour vous lancer sereinement. Un moment idéal pour êtr
- e informé.\n\nDéroulement :\nCet Atelier sera présenté par Florine ROG
- EZ Conseillère Création-Reprise / Suivi de la jeune entreprise à la CCI
-  Grand Lille. Vous pourrez lui poser vos questions et prendre rendez vous 
- si vous le souhaitez pour démarrer l'accompagnement.\n\nDétail et inscri
- ption : https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi
- /evenement/801590
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-LOCATION:Lille (59160)
-GEO:50.645069;2.997557
-URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
- ement/801590
-CATEGORIES:Réunion d'information
+ ement/808195
+CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-780532@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261203T130000Z
 DTEND:20261203T143000Z
 SEQUENCE:1
@@ -687,7 +484,7 @@ SUMMARY:ReStart 2026 - Comprendre l'indemnisation des créateurs/repreneurs
   d'entreprise
 DESCRIPTION:Type : Réunion d'information\nModalité : à distance\, en phy
  sique\nOrganisé par : France Travail – Agence LA MADELEINE\nPublics : T
- out public\nObjectifs : Création d'entreprise\nPlaces restantes : 41 / 80
+ out public\nObjectifs : Création d'entreprise\nPlaces restantes : 38 / 80
  \n\nComprendre les essentiels de l'actualisation et l'indemnisation des cr
  éateurs/repreneurs d'entreprise : - Comment déclarer son changement de s
  ituation lorsqu'on créé son entreprise ? - Comment évolue l'accompagnem
@@ -714,33 +511,71 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
-UID:mee-808195@agenda-insertion
-DTSTAMP:20261202T073304Z
+UID:mee-801590@agenda-insertion
+DTSTAMP:20261203T073647Z
 DTSTART:20261203T130000Z
 DTEND:20261203T150000Z
-SEQUENCE:1
-SUMMARY:Mes évènements emploi\, mes opportunités
-DESCRIPTION:Type : Atelier\nModalité : en physique\nOrganisé par : France
-  Travail – Agence LILLE GRAND SUD\nPublics : Tout public\nObjectifs : Le
- s outils du numérique\, Marché du travail\, S'informer\nBénéfices : Ca
- ndidater sans se déplacer\, Opportunité d'emploi\nPlaces restantes : 20 
- / 40\n\nAtelier de présentation des différents sites outils de France Tr
- avail. Venez découvrir la plateforme Mes Évènements Emploi\, pour reste
- r informés sur les opportunités\, les recrutements\, les job dating à p
- roximité directe ou sur le territoire national.\n\nDéroulement :\nDémon
- stration et appropriation de l'outil\n\nDétail et inscription : https://m
- esevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/808195
+SEQUENCE:0
+SUMMARY:ReStart 2026- La CCI GRAND LILLE- Boostez votre projet entrepreneur
+ ial
+DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
+ é par : France Travail – Agence LOMME\nPublics : Tout public\nObjectifs
+  : Création d'entreprise\nBénéfices : Formation financée\nPlaces resta
+ ntes : 21 / 25\n\nLors de cette réunion collective\, la conseillère de l
+ a CCI Grand Lille\, vous présentera les étapes clés pour concrétiser v
+ otre projet. Vous bénéficierez d'informations sur la formation du créat
+ eur/repreneur d'entreprise\, les dispositifs d'accompagnement et les resso
+ urces disponibles pour vous lancer sereinement. Un moment idéal pour êtr
+ e informé.\n\nDéroulement :\nCet Atelier sera présenté par Florine ROG
+ EZ Conseillère Création-Reprise / Suivi de la jeune entreprise à la CCI
+  Grand Lille. Vous pourrez lui poser vos questions et prendre rendez vous 
+ si vous le souhaitez pour démarrer l'accompagnement.\n\nDétail et inscri
+ ption : https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi
+ /evenement/801590
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-LOCATION:Lille (59000)
-GEO:50.613377;3.038984
+LOCATION:Lille (59160)
+GEO:50.645069;2.997557
 URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
- ement/808195
-CATEGORIES:Atelier
+ ement/801590
+CATEGORIES:Réunion d'information
+END:VEVENT
+BEGIN:VEVENT
+UID:mee-767918@agenda-insertion
+DTSTAMP:20261203T073647Z
+DTSTART:20261203T130000Z
+DTEND:20261203T150000Z
+SEQUENCE:2
+SUMMARY:Création ou reprise d'entreprise : découvrir la formation CCI fin
+ ancée par la Région.
+DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
+ é par : France Travail – Agence ROUBAIX CENTRE\nPublics : Tout public\n
+ Objectifs : Création d'entreprise\nPlaces restantes : 9 / 35\n\nRéunion 
+ de présentation de la formation "Créer\, reprendre et gérer une entrepr
+ ise"\, avec la Chambre de Commerce et d'Industrie (CCI)\, financée par la
+  Région\, animée par la CCI elle-même. Cette action de formation permet
+  de bénéficier de prestations allant de l'aide au montage du projet à l
+ 'appui pour le démarrage\, le développement et la pérennisation d'une e
+ ntreprise. CCI Grand Lille accompagne les porteurs de projet dans leur cr
+ éation ou reprise d'entreprise sur le territoire des Hauts-de-France et t
+ out au long de la vie de l'entreprise (formalités administratives\, déve
+ loppement de l'entreprise\, networking\, club d'entreprise\, préparation 
+ à la transmission ) Elle informe\, conseille et forme les futurs entrepre
+ neurs à chaque étape de leur parcours : de l'idée au lancement du proje
+ t.\n\nDéroulement :\nRencontre de 14h00 à 16h00. Sur inscription ici "Me
+ s Événements Emplois".\n\nDétail et inscription : https://mesevenements
+ emploi.francetravail.fr/mes-evenements-emploi/evenement/767918
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Roubaix (59100)
+GEO:50.692677;3.180093
+URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
+ ement/767918
+CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-815643@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261203T133000Z
 DTEND:20261203T141500Z
 SEQUENCE:0
@@ -749,7 +584,7 @@ SUMMARY:Découvrir la méthode de recrutement par simulation (MRS) pour él
 DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
  é par : France Travail – Agence La Halle Lille Métropole\nPublics : To
  ut public\, Pas de diplôme exigé\nObjectifs : Recrutement sans CV\, S'in
- former\nPlaces restantes : 7 / 15\n\nDéveloppée par France Travail\, la 
+ former\nPlaces restantes : 3 / 15\n\nDéveloppée par France Travail\, la 
  Méthode de recrutement par simulation (MRS) propose d'aborder le recrutem
  ent de façon innovante\, sans tenir compte de l'expérience et du niveau 
  de diplôme du candidat. - La MRS donne sa chance à tout le monde - Élar
@@ -775,7 +610,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-807976@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261204T080000Z
 DTEND:20261204T110000Z
 SEQUENCE:0
@@ -801,21 +636,22 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-799091@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261204T080000Z
 DTEND:20261204T093000Z
 SEQUENCE:3
 SUMMARY:Présentation de la modalité d'accompagnement GLOBAL
 DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
  é par : France Travail – Agence ROUBAIX CENTRE\nPublics : Bénéficiair
- es RSA\, Tout public\nObjectifs : S'informer\nCOMPLET\n\nVous êtes actuel
- lement inscrit à France Travail. Des freins sociaux peuvent entraver vos 
- démarches professionnelles (emploi\, formation..)\, un accompagnement ada
- pté à votre situation est plus pertinent. De ce fait\, nous vous présen
- terons la modalité d'accompagnement global (parcours socio-professionnel)
- .\n\nDéroulement :\nPrésentation de la modalité d'accompagnement global
-  (parcours socio-professionnel)\n\nDétail et inscription : https://meseve
- nementsemploi.francetravail.fr/mes-evenements-emploi/evenement/799091
+ es RSA\, Tout public\nObjectifs : S'informer\nPlaces restantes : 1 / 30\n\
+ nVous êtes actuellement inscrit à France Travail. Des freins sociaux peu
+ vent entraver vos démarches professionnelles (emploi\, formation..)\, un 
+ accompagnement adapté à votre situation est plus pertinent. De ce fait\,
+  nous vous présenterons la modalité d'accompagnement global (parcours so
+ cio-professionnel).\n\nDéroulement :\nPrésentation de la modalité d'acc
+ ompagnement global (parcours socio-professionnel)\n\nDétail et inscriptio
+ n : https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/eve
+ nement/799091
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 LOCATION:Roubaix (59100)
@@ -826,7 +662,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-792146@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261204T080000Z
 DTEND:20261204T110000Z
 SEQUENCE:1
@@ -835,7 +671,7 @@ SUMMARY:La création pour tous ! - Rencontrez les acteurs clés pour concr
 DESCRIPTION:Type : Forum\nModalité : en physique\nOrganisé par : France T
  ravail – Agence TOURCOING\nPublics : Bénéficiaires RSA\, Séniors\, Je
  unes\, Tout public\, Personnes en situation de handicap\, Cadres\nObjectif
- s : Création d'entreprise\nPlaces restantes : 145 / 180\n\nUn forum pour 
+ s : Création d'entreprise\nPlaces restantes : 139 / 180\n\nUn forum pour 
  déconstruire les idées reçues sur la création d'entreprise ! Vous rêv
  ez de créer votre entreprise mais vous pensez que c'est trop complexe\, t
  rop risqué ou réservé à une élite ? Rejoignez le forum "La Création 
@@ -868,7 +704,7 @@ CATEGORIES:Forum
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-767922@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261204T081500Z
 DTEND:20261204T110000Z
 SEQUENCE:2
@@ -901,7 +737,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-747154@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261204T083000Z
 DTEND:20261204T110000Z
 SEQUENCE:0
@@ -909,7 +745,7 @@ SUMMARY:Semaine RESTART : Atelier Se lancer dans l'entrepreneuriat : mythes
  \, réalités et étapes clés avec Cité Lab
 DESCRIPTION:Type : Atelier\nModalité : en physique\nOrganisé par : France
   Travail – Agence ROUBAIX LES PRES\nPublics : Tout public\nObjectifs : C
- réation d'entreprise\nPlaces restantes : 3 / 10\n\nEnvie de vous lancer d
+ réation d'entreprise\nPlaces restantes : 2 / 10\n\nEnvie de vous lancer d
  ans l'entrepreneuriat ? Participez à cet atelier participatif animé par 
  le Dispositif CitésLab et venez déconstruire les idées reçues sur l'en
  trepreneuriat ! Au programme : un tour d'horizon des étapes clés de la c
@@ -930,7 +766,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-793699@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261204T130000Z
 DTEND:20261204T153000Z
 SEQUENCE:0
@@ -938,7 +774,7 @@ SUMMARY:Expériences Sans Frontières - Réunion de présentation
 DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
  é par : France Travail – Agence LILLE PORT FLUVIAL\nPublics : Tout publ
  ic\, Etrangers Primo Arrivants\nObjectifs : International\, Aides à l'emp
- loi\, Insertion\nBénéfices : Se diplômer\nPlaces restantes : 5 / 12\n\n
+ loi\, Insertion\nBénéfices : Se diplômer\nPlaces restantes : 3 / 12\n\n
  Présentation du dispositif Expériences Sans Frontières\, par Caroline V
  ERHOLLEMAN de ViaPro Académie de Lille. Faciliter l'insertion professionn
  elle durable des publics issus de l'immigration en France. A destination d
@@ -967,7 +803,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-797833@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261207T080000Z
 DTEND:20261207T110000Z
 SEQUENCE:1
@@ -996,10 +832,10 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-796196@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261207T080000Z
 DTEND:20261207T110000Z
-SEQUENCE:1
+SEQUENCE:2
 SUMMARY:Vous avez 50 ans et plus et votre entreprise ne décolle pas? Déco
  uvrez comment rebondir et réussir !
 DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
@@ -1025,7 +861,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-803683@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261207T080000Z
 DTEND:20261207T150000Z
 SEQUENCE:0
@@ -1033,19 +869,19 @@ SUMMARY:Prépa compétences Industrie
 DESCRIPTION:Type : Atelier\nModalité : en physique\nOrganisé par : France
   Travail – Agence ROUBAIX LES PRES\nPublics : Tout public\nObjectifs : D
  écouverte secteur / métier\, Découverte formation\, Aides à l'emploi\n
- Bénéfices : Développement de compétences\nPlaces restantes : 15 / 25\n
- \nAvec Prépa compétences spécifique secteur de l'Industrie\, vous profi
- tez : d'un accompagnement personnalisé et d'ateliers en groupes\, pour vo
- us aider à construire votre projet de formation\, valoriser vos compéten
- ces et gagner en confiance en vous. d'une présentation sur le domaine de 
- l'industrie et les métiers qui recrutent afin de confirmer votre choix. d
- e visites et immersions en centres de formation (vous testez des métiers 
- en découvrant les gestes professionnels avec des formateurs) pour découv
- rir concrètement les métiers. L'objectif de cette prestation est de conc
- rétiser votre projet professionnel\n\nDéroulement :\nPrévoir d'être di
- sponible la journée de démarrage et les 3 jours suivants. La prestation 
- se déroule sur 2 semaines\n\nDétail et inscription : https://mesevenemen
- tsemploi.francetravail.fr/mes-evenements-emploi/evenement/803683
+ Bénéfices : Développement de compétences\nPlaces restantes : 5 / 25\n\
+ nAvec Prépa compétences spécifique secteur de l'Industrie\, vous profit
+ ez : d'un accompagnement personnalisé et d'ateliers en groupes\, pour vou
+ s aider à construire votre projet de formation\, valoriser vos compétenc
+ es et gagner en confiance en vous. d'une présentation sur le domaine de l
+ 'industrie et les métiers qui recrutent afin de confirmer votre choix. de
+  visites et immersions en centres de formation (vous testez des métiers e
+ n découvrant les gestes professionnels avec des formateurs) pour découvr
+ ir concrètement les métiers. L'objectif de cette prestation est de concr
+ étiser votre projet professionnel\n\nDéroulement :\nPrévoir d'être dis
+ ponible la journée de démarrage et les 3 jours suivants. La prestation s
+ e déroule sur 2 semaines\n\nDétail et inscription : https://mesevenement
+ semploi.francetravail.fr/mes-evenements-emploi/evenement/803683
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 LOCATION:Roubaix (59100)
@@ -1056,7 +892,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-810628@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261207T081500Z
 DTEND:20261207T103000Z
 SEQUENCE:1
@@ -1096,7 +932,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-808923@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261207T083000Z
 DTEND:20261207T110000Z
 SEQUENCE:5
@@ -1106,7 +942,7 @@ DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : Fra
  nce Travail – Agence LILLE GRAND SUD\nPublics : Débutant(e) accepté(e)
  \, Public insertion par activité économique\nObjectifs : Recrutement\, I
  nsertion\nBénéfices : Rencontre recruteur\, Opportunité d'emploi\nInter
- venants : ACCOMPAGNEMENT DES PROJETS PROFESSIONNEL\nPlaces restantes : 2 /
+ venants : ACCOMPAGNEMENT DES PROJETS PROFESSIONNEL\nPlaces restantes : 3 /
   26\n\nL'entreprise APPC "comme à la maison" recrute des candidats motiv
  és pour occuper des postes de commis de cuisine dans le cadre d'un parcou
  rs en insertion économique. Cet événement s'adresse en priorité aux pe
@@ -1127,7 +963,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-777954@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261207T090000Z
 DTEND:20261207T110000Z
 SEQUENCE:0
@@ -1159,7 +995,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-815595@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261207T123000Z
 DTEND:20261207T140000Z
 SEQUENCE:4
@@ -1185,7 +1021,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-789212@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261207T123000Z
 DTEND:20261207T150000Z
 SEQUENCE:9
@@ -1229,7 +1065,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-780529@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261207T130000Z
 DTEND:20261207T140000Z
 SEQUENCE:0
@@ -1259,7 +1095,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-816217@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261207T130000Z
 DTEND:20261207T150000Z
 SEQUENCE:0
@@ -1267,7 +1103,7 @@ SUMMARY:Recrutement auxiliaire de vie pour O2( MEL ) en CDI
 DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : Fra
  nce Travail – Agence LILLE PORT FLUVIAL\nPublics : Tout public\nObjectif
  s : Recrutement\nBénéfices : CDD\, CDI\nIntervenants : O2 LILLE EST\nPla
- ces restantes : 32 / 40\n\nVous souhaitez exercer un métier qui a du sens
+ ces restantes : 30 / 40\n\nVous souhaitez exercer un métier qui a du sens
   et contribuer au bien-être des personnes fragilisées ? Venez découvrir
   les opportunités proposées par O2 et rejoindre une équipe engagée et 
  bienveillante ! En tant qu'auxiliaire de vie\, vous accompagnez les person
@@ -1297,31 +1133,8 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
-UID:mee-783989@agenda-insertion
-DTSTAMP:20261202T073304Z
-DTSTART:20261208T080000Z
-DTEND:20261208T120000Z
-SEQUENCE:0
-SUMMARY:Forum Cyber et Tech
-DESCRIPTION:Type : Forum\nModalité : en physique\nOrganisé par : Mission 
- Locale – Agence ROUBAIX LES PRES\nPublics : Tout public\nObjectifs : Rec
- rutement\nPlaces restantes : 182 / 250\n\nForum FUTUR CONNECT - Partez à 
- la rencontre d'entreprises\, de formateurs & d'incubateurs de la tech\, de
-  l'I.A et de la cybersécurité Merci de venir avec un CV à jour\n\nDéro
- ulement :\nMardi 8 décembre\, de 9h à 13H\, à l'Avant Poste de Roubaix\
- n\nDétail et inscription : https://mesevenementsemploi.francetravail.fr/m
- es-evenements-emploi/evenement/783989
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-LOCATION:Roubaix (59100)
-GEO:50.689796;3.177074
-URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
- ement/783989
-CATEGORIES:Forum
-END:VEVENT
-BEGIN:VEVENT
 UID:mee-817124@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261208T080000Z
 DTEND:20261208T110000Z
 SEQUENCE:0
@@ -1329,7 +1142,7 @@ SUMMARY:Mardis de l'intérim avec CRIT
 DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : Fra
  nce Travail – Agence TOURCOING\nPublics : Tout public\nObjectifs : Recru
  tement\, Marché du travail\nBénéfices : Opportunité d'emploi\nPlaces r
- estantes : 8 / 20\n\nL'agence intérim CRIT ( Tourcoing) recrute dans diff
+ estantes : 1 / 20\n\nL'agence intérim CRIT ( Tourcoing) recrute dans diff
  érents secteurs : industrie\, logistique\, transport... Différents Poste
  s à pourvoir : conducteurs de ligne\, cariste\, mécanicien\, opérateur 
  de production\, préparateurs de commandes\, électricien\, technicien de 
@@ -1347,8 +1160,31 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
+UID:mee-783989@agenda-insertion
+DTSTAMP:20261203T073647Z
+DTSTART:20261208T080000Z
+DTEND:20261208T120000Z
+SEQUENCE:0
+SUMMARY:Forum Cyber et Tech
+DESCRIPTION:Type : Forum\nModalité : en physique\nOrganisé par : Mission 
+ Locale – Agence ROUBAIX LES PRES\nPublics : Tout public\nObjectifs : Rec
+ rutement\nPlaces restantes : 166 / 250\n\nForum FUTUR CONNECT - Partez à 
+ la rencontre d'entreprises\, de formateurs & d'incubateurs de la tech\, de
+  l'I.A et de la cybersécurité Merci de venir avec un CV à jour\n\nDéro
+ ulement :\nMardi 8 décembre\, de 9h à 13H\, à l'Avant Poste de Roubaix\
+ n\nDétail et inscription : https://mesevenementsemploi.francetravail.fr/m
+ es-evenements-emploi/evenement/783989
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Roubaix (59100)
+GEO:50.689796;3.177074
+URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
+ ement/783989
+CATEGORIES:Forum
+END:VEVENT
+BEGIN:VEVENT
 UID:mee-815113@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261208T085000Z
 DTEND:20261208T110000Z
 SEQUENCE:2
@@ -1381,7 +1217,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-811436@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261208T090000Z
 DTEND:20261208T110000Z
 SEQUENCE:0
@@ -1408,10 +1244,10 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-799440@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261208T090000Z
 DTEND:20261208T110000Z
-SEQUENCE:1
+SEQUENCE:2
 SUMMARY:Mon Passeport Digital : Maîtrisez votre nouveau parcours vers l'em
  ploi !
 DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
@@ -1445,7 +1281,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-813453@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261208T122000Z
 DTEND:20261208T144500Z
 SEQUENCE:1
@@ -1472,7 +1308,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-780902@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261208T130000Z
 DTEND:20261208T150000Z
 SEQUENCE:2
@@ -1500,7 +1336,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-803599@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261208T130000Z
 DTEND:20261208T160000Z
 SEQUENCE:10
@@ -1509,7 +1345,7 @@ DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : Fra
  nce Travail – Agence TOURCOING\nPublics : Résidents en quartier priorit
  aire de la ville\, Tout public\nObjectifs : Recrutement\nBénéfices : Ren
  contre recruteur\, CDD\, Temps complet\, Opportunité d'emploi\, CDI\, Tem
- ps partiel\nPlaces restantes : 36 / 100\n\nDécouvrez le job dating HRT (H
+ ps partiel\nPlaces restantes : 26 / 100\n\nDécouvrez le job dating HRT (H
  ôtellerie\, Restauration\, Tourisme) spécialement conçu pour les sortan
  ts de formation et les profils expérimentés ou autodidactes ! Cet évén
  ement unique vous offre l'opportunité de rencontrer directement des emplo
@@ -1538,45 +1374,8 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
-UID:mee-809976@agenda-insertion
-DTSTAMP:20261202T073304Z
-DTSTART:20261209T080000Z
-DTEND:20261209T110000Z
-SEQUENCE:3
-SUMMARY:100% métiers HRT : Job Dating Hôtellerie Restauration Tourisme
-DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : La 
- Halle de l'emploi – Agence LILLE PORT FLUVIAL\nPublics : Tout public\nOb
- jectifs : Recrutement\nBénéfices : Rencontre recruteur\, Opportunité d'
- emploi\nIntervenants : SAS JOMNILA\, LVDH HAUTS DE FRANCE 2\, INTERACTION 
- THEDRA OUEST\, RESO FRANCE\nPlaces restantes : 115 / 150\n\nVous sortez d'
- une formation hôtellerie-restauration-tourisme ? Vous êtes à la recherc
- he d'un emploi dans la restauration ? Ne manquez pas cet événement 100% 
- dédié aux métiers de l'hôtellerie-restauration (HRT) ! Plusieurs resta
- urants et entreprises de restauration collective seront présents pour vou
- s proposer des postes variés adaptés à vos compétences ( CDI\, CDD ou 
- intérim) Les postes proposés - Service : - Serveur / Serveuse en restaur
- ation traditionnelle - Chef / Cheffe de partie en restauration traditionne
- lle - Equipier polyvalent de restauration en restauration rapide Les poste
- s proposés - Cuisine : - Cuisinier - Cuisinière / commis de cuisine en r
- estauration traditionnelle - Cuisinier - Cuisinière / commis de cuisine e
- n restauration collective - Cuisinier / Cuisinière en restauration indien
- ne - Aide pâtissier - pâtissière / Meringuer - Plongeur / Plongeuse Ce 
- forum est une belle opportunité de rencontrer en direct des recruteurs da
- ns votre secteur !\n\nDéroulement :\nForum - plusieurs stands. Apportez v
- otre CV à jour pour maximiser vos opportunités lors de cet événement !
- \n\nDétail et inscription : https://mesevenementsemploi.francetravail.fr/
- mes-evenements-emploi/evenement/809976
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-LOCATION:Lille (59800)
-GEO:50.633106;3.059703
-URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
- ement/809976
-CATEGORIES:Job dating
-END:VEVENT
-BEGIN:VEVENT
 UID:mee-816912@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261209T080000Z
 DTEND:20261209T110000Z
 SEQUENCE:0
@@ -1609,8 +1408,45 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
+UID:mee-809976@agenda-insertion
+DTSTAMP:20261203T073647Z
+DTSTART:20261209T080000Z
+DTEND:20261209T110000Z
+SEQUENCE:3
+SUMMARY:100% métiers HRT : Job Dating Hôtellerie Restauration Tourisme
+DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : La 
+ Halle de l'emploi – Agence LILLE PORT FLUVIAL\nPublics : Tout public\nOb
+ jectifs : Recrutement\nBénéfices : Rencontre recruteur\, Opportunité d'
+ emploi\nIntervenants : SAS JOMNILA\, LVDH HAUTS DE FRANCE 2\, INTERACTION 
+ THEDRA OUEST\, RESO FRANCE\nPlaces restantes : 72 / 150\n\nVous sortez d'u
+ ne formation hôtellerie-restauration-tourisme ? Vous êtes à la recherch
+ e d'un emploi dans la restauration ? Ne manquez pas cet événement 100% d
+ édié aux métiers de l'hôtellerie-restauration (HRT) ! Plusieurs restau
+ rants et entreprises de restauration collective seront présents pour vous
+  proposer des postes variés adaptés à vos compétences ( CDI\, CDD ou i
+ ntérim) Les postes proposés - Service : - Serveur / Serveuse en restaura
+ tion traditionnelle - Chef / Cheffe de partie en restauration traditionnel
+ le - Equipier polyvalent de restauration en restauration rapide Les postes
+  proposés - Cuisine : - Cuisinier - Cuisinière / commis de cuisine en re
+ stauration traditionnelle - Cuisinier - Cuisinière / commis de cuisine en
+  restauration collective - Cuisinier / Cuisinière en restauration indienn
+ e - Aide pâtissier - pâtissière / Meringuer - Plongeur / Plongeuse Ce f
+ orum est une belle opportunité de rencontrer en direct des recruteurs dan
+ s votre secteur !\n\nDéroulement :\nForum - plusieurs stands. Apportez vo
+ tre CV à jour pour maximiser vos opportunités lors de cet événement !\
+ n\nDétail et inscription : https://mesevenementsemploi.francetravail.fr/m
+ es-evenements-emploi/evenement/809976
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Lille (59800)
+GEO:50.633106;3.059703
+URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
+ ement/809976
+CATEGORIES:Job dating
+END:VEVENT
+BEGIN:VEVENT
 UID:mee-802760@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261209T083000Z
 DTEND:20261209T110000Z
 SEQUENCE:0
@@ -1638,8 +1474,32 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
+UID:mee-818505@agenda-insertion
+DTSTAMP:20261203T073647Z
+DTSTART:20261209T090000Z
+DTEND:20261209T110000Z
+SEQUENCE:0
+SUMMARY:Formation POEC : Métiers de l'imprimerie.
+DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
+ é par : France Travail – Agence VILLENEUVE D'ASCQ\nPublics : Tout publi
+ c\nObjectifs : Découverte secteur / métier\, Découverte formation\nBén
+ éfices : Formation assurée\, Formation financée\nIntervenants : A M I G
+  R A F\nPlaces restantes : 13 / 30\n\nDans le cadre de la réunion d'infor
+ mation collective nous vous présenterons la formation\, les compétences 
+ que vous pourrez acquérir et les perspectives de travail. Merci de vous m
+ unir de votre cv.\n\nDétail et inscription : https://mesevenementsemploi.
+ francetravail.fr/mes-evenements-emploi/evenement/818505
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Villeneuve-d'Ascq (59650)
+GEO:50.618385;3.141720
+URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
+ ement/818505
+CATEGORIES:Réunion d'information
+END:VEVENT
+BEGIN:VEVENT
 UID:mee-799432@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261209T130000Z
 DTEND:20261209T151500Z
 SEQUENCE:0
@@ -1668,34 +1528,34 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-816216@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261209T130000Z
 DTEND:20261209T143000Z
-SEQUENCE:1
+SEQUENCE:2
 SUMMARY:Atelier IMMERSION FACILITEE
 DESCRIPTION:Type : Atelier\nModalité : en physique\nOrganisé par : France
   Travail – Agence LILLE GRAND SUD\nPublics : Bénéficiaires RSA\, Tout 
  public\, Pas de diplôme exigé\, Débutant(e) accepté(e)\nObjectifs : D
  écouverte secteur / métier\, Découverte formation\, Aides à l'emploi\,
-  Stratégie et techniques de recherches d'emploi\, S'informer\nBénéfices
-  : Développement de compétences\nPlaces restantes : 10 / 90\n\nDécouvre
- z l'immersion professionnelle : un véritable atout pour votre parcours ! 
- Vous souhaitez découvrir un métier\, explorer un nouveau secteur d'activ
- ité ou confirmer votre projet professionnel ? Participez à cet événeme
- nt pour découvrir comment trouver une période d'immersion professionnell
- e\, identifier les opportunités et connaître les démarches pour la mett
- re en place. Ce temps d'échange sera également l'occasion de réfléchir
-  aux nombreux bénéfices de l'immersion : développer de nouvelles compé
- tences\, découvrir la réalité d'un métier\, gagner en expérience\, é
- largir son réseau professionnel et affiner son projet. Un moment pour s'i
- nformer\, échanger et envisager l'immersion comme un véritable tremplin 
- vers votre avenir professionnel !\n\nDéroulement :\nPrésentation des dis
- positifs et des outils permettant de rechercher et de mettre en place une 
- période d'immersion en entreprise. Échanges autour des expériences et d
- es opportunités offertes par l'immersion pour mieux définir son projet p
- rofessionnel et faciliter son insertion sur le marché du travail.\n\nDét
- ail et inscription : https://mesevenementsemploi.francetravail.fr/mes-even
- ements-emploi/evenement/816216
+  S'informer\, Stratégie et techniques de recherches d'emploi\nBénéfices
+  : Développement de compétences\nPlaces restantes : 9 / 90\n\nDécouvrez
+  l'immersion professionnelle : un véritable atout pour votre parcours ! V
+ ous souhaitez découvrir un métier\, explorer un nouveau secteur d'activi
+ té ou confirmer votre projet professionnel ? Participez à cet événemen
+ t pour découvrir comment trouver une période d'immersion professionnelle
+ \, identifier les opportunités et connaître les démarches pour la mettr
+ e en place. Ce temps d'échange sera également l'occasion de réfléchir 
+ aux nombreux bénéfices de l'immersion : développer de nouvelles compét
+ ences\, découvrir la réalité d'un métier\, gagner en expérience\, él
+ argir son réseau professionnel et affiner son projet. Un moment pour s'in
+ former\, échanger et envisager l'immersion comme un véritable tremplin v
+ ers votre avenir professionnel !\n\nDéroulement :\nPrésentation des disp
+ ositifs et des outils permettant de rechercher et de mettre en place une p
+ ériode d'immersion en entreprise. Échanges autour des expériences et de
+ s opportunités offertes par l'immersion pour mieux définir son projet pr
+ ofessionnel et faciliter son insertion sur le marché du travail.\n\nDéta
+ il et inscription : https://mesevenementsemploi.francetravail.fr/mes-evene
+ ments-emploi/evenement/816216
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 LOCATION:Lille (59000)
@@ -1706,7 +1566,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-808190@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261210T080000Z
 DTEND:20261210T100000Z
 SEQUENCE:0
@@ -1739,7 +1599,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-808572@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261210T080000Z
 DTEND:20261210T150000Z
 SEQUENCE:2
@@ -1766,7 +1626,7 @@ CATEGORIES:Forum
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-814723@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261210T083000Z
 DTEND:20261210T103000Z
 SEQUENCE:0
@@ -1801,7 +1661,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-804946@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261210T083000Z
 DTEND:20261210T110000Z
 SEQUENCE:1
@@ -1809,20 +1669,20 @@ SUMMARY:Vitalliance Recrute : Auxiliaire de vie à domicile
 DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : Fra
  nce Travail – Agence TOURCOING\nPublics : Tout public\nObjectifs : Recru
  tement\nBénéfices : Opportunité d'emploi\nIntervenants : VITALLIANCE\nP
- laces restantes : 9 / 30\n\nVitalliance recherche des Auxiliaires de Vie p
- our accompagner les personnes âgées ou en situation de handicap au quoti
- dien à leur domicile. Ce rôle essentiel contribue au bien-être et à l'
- autonomie des bénéficiaires. Vitalliance propose des postes en CDD\, CDI
-  et en alternance\, avec des opportunités de formation pour des gestes te
- chniques spécifiques. En tant qu'Auxiliaire de Vie chez Vitalliance\, vou
- s serez amené à : Aider à la toilette et aux soins personnels Préparer
-  les repas et assurer l'aide au lever et au coucher Adapter votre communic
- ation en fonction des interlocuteurs (famille\, clients\, soignants) Respe
- cter la confidentialité et faire preuve d'empathie\, de bienveillance et 
- d'autonomie\n\nDéroulement :\nDurée : 2 heures 30 Présentation de l'ent
- reprise et du poste Entretien individuel Apporter un CV à jour\n\nDétail
-  et inscription : https://mesevenementsemploi.francetravail.fr/mes-eveneme
- nts-emploi/evenement/804946
+ laces restantes : 10 / 30\n\nVitalliance recherche des Auxiliaires de Vie 
+ pour accompagner les personnes âgées ou en situation de handicap au quot
+ idien à leur domicile. Ce rôle essentiel contribue au bien-être et à l
+ 'autonomie des bénéficiaires. Vitalliance propose des postes en CDD\, CD
+ I et en alternance\, avec des opportunités de formation pour des gestes t
+ echniques spécifiques. En tant qu'Auxiliaire de Vie chez Vitalliance\, vo
+ us serez amené à : Aider à la toilette et aux soins personnels Prépare
+ r les repas et assurer l'aide au lever et au coucher Adapter votre communi
+ cation en fonction des interlocuteurs (famille\, clients\, soignants) Resp
+ ecter la confidentialité et faire preuve d'empathie\, de bienveillance et
+  d'autonomie\n\nDéroulement :\nDurée : 2 heures 30 Présentation de l'en
+ treprise et du poste Entretien individuel Apporter un CV à jour\n\nDétai
+ l et inscription : https://mesevenementsemploi.francetravail.fr/mes-evenem
+ ents-emploi/evenement/804946
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 LOCATION:Tourcoing (59200)
@@ -1833,7 +1693,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-817093@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261210T083000Z
 DTEND:20261210T110000Z
 SEQUENCE:0
@@ -1841,7 +1701,7 @@ SUMMARY:Le Tremplin ( Bénéficiaires du RSA)
 DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : Fra
  nce Travail – Agence TOURCOING\nPublics : Bénéficiaires RSA\nObjectifs
   : Recrutement\nBénéfices : Rencontre recruteur\, Opportunité d'emploi\
- nPlaces restantes : 2 / 16\n\nJOB DATING - VENEZ RENCONTRER NOS RECRUTEURS
+ nPlaces restantes : 1 / 16\n\nJOB DATING - VENEZ RENCONTRER NOS RECRUTEURS
   ! Vous recherchez un emploi ou une nouvelle opportunité ? Participez à 
  notre Job Dating et venez échanger directement avec le Tremplin dans une 
  ambiance conviviale. Postes proposés : Agent d'entretien / propreté (H/F
@@ -1862,18 +1722,18 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-813544@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261210T090000Z
 DTEND:20261210T110000Z
-SEQUENCE:0
+SEQUENCE:1
 SUMMARY:PRESENCE DU CFA GENERATION RH à la place des opportunités
 DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
  é par : France Travail – Agence VILLENEUVE D'ASCQ\nPublics : Tout publi
  c\, Pas de diplôme exigé\, Débutant(e) accepté(e)\nObjectifs : Découv
- erte secteur / métier\, Marché du travail\, Découverte formation\, S'in
+ erte secteur / métier\, Découverte formation\, Marché du travail\, S'in
  former\nBénéfices : Formation assurée\, Opportunité d'emploi\, Se dipl
  ômer\, Formation financée\nIntervenants : GENERATION R.H.\nPlaces restan
- tes : 27 / 30\n\nprésentation des formation du cfa génération rh de vil
+ tes : 28 / 30\n\nprésentation des formation du cfa génération rh de vil
  leneuve d'asq formation VENIR AVEC UN CV Pour faciliter l'accès à la for
  mation des personnes ayant besoin de renforcer leur maîtrise du français
  \, nous proposons également des cours de français langue étrangère (FL
@@ -1910,7 +1770,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-810417@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261210T123000Z
 DTEND:20261210T144500Z
 SEQUENCE:0
@@ -1936,7 +1796,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-770943@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261210T130000Z
 DTEND:20261210T150000Z
 SEQUENCE:0
@@ -1961,7 +1821,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-769174@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261210T130000Z
 DTEND:20261210T150000Z
 SEQUENCE:1
@@ -1996,7 +1856,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-799435@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261210T130000Z
 DTEND:20261210T150000Z
 SEQUENCE:0
@@ -2027,7 +1887,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-795160@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261210T130000Z
 DTEND:20261210T153000Z
 SEQUENCE:0
@@ -2060,7 +1920,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-791841@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261210T130000Z
 DTEND:20261210T150000Z
 SEQUENCE:1
@@ -2088,8 +1948,34 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
+UID:mee-818988@agenda-insertion
+DTSTAMP:20261203T073647Z
+DTSTART:20261210T140000Z
+DTEND:20261210T150000Z
+SEQUENCE:0
+SUMMARY:SIAE Le Tremplin postes manutention
+DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
+ é par : France Travail – Agence VILLENEUVE D'ASCQ\nPublics : Public ins
+ ertion par activité économique\nObjectifs : Recrutement\nBénéfices : O
+ pportunité d'emploi\nPlaces restantes : 30 / 30\n\nLa SIAE Le Tremplin de
+  Villeneuve d'Ascq recherche des manutentionnaires notamment pour le porta
+ ge de courses sur le secteur de Ronchin. Poste à pourvoir dès janvier 20
+ 27. Jusqu'à 30H par semaine. Eligibilité IAE obligatoire.\n\nDéroulemen
+ t :\nLe Tremplin vient présenter ses postes sous forme de réunion d'info
+ rmation collective à l'agence de Villeneuve d'Ascq le jeudi 10 décembre 
+ de 15 à 16H.\n\nDétail et inscription : https://mesevenementsemploi.fran
+ cetravail.fr/mes-evenements-emploi/evenement/818988
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Villeneuve-d'Ascq (59650)
+GEO:50.616356;3.136453
+URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
+ ement/818988
+CATEGORIES:Réunion d'information
+END:VEVENT
+BEGIN:VEVENT
 UID:mee-814761@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261211T080000Z
 DTEND:20261211T110000Z
 SEQUENCE:1
@@ -2127,7 +2013,7 @@ CATEGORIES:Visites d'entreprise
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-807179@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261211T083000Z
 DTEND:20261211T103000Z
 SEQUENCE:3
@@ -2158,7 +2044,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-808202@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261214T123000Z
 DTEND:20261214T150000Z
 SEQUENCE:1
@@ -2185,7 +2071,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-806783@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261214T130000Z
 DTEND:20261214T150000Z
 SEQUENCE:0
@@ -2208,8 +2094,33 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
+UID:mee-818801@agenda-insertion
+DTSTAMP:20261203T073647Z
+DTSTART:20261214T130000Z
+DTEND:20261214T153000Z
+SEQUENCE:0
+SUMMARY:recrutement Tremplin
+DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : Fra
+ nce Travail – Agence LILLE GRAND SUD\nPublics : Public insertion par act
+ ivité économique\nObjectifs : Recrutement\nBénéfices : Rencontre recru
+ teur\, CDD\, Temps partiel\nPlaces restantes : 30 / 30\n\nMissions (H/F) P
+ ortage de courses à Ronchin - début janvier 2027 (20h/sem) : dans les im
+ meubles dont l'ascenseur est en panne Agent d'entretien des locaux et autr
+ es missions... ETTI vérifiez votre éligibilité a l'IAE auprès de votre
+  conseiller\n\nDéroulement :\nDescription des postes en collectif\, puis 
+ entretien individuel\n\nDétail et inscription : https://mesevenementsempl
+ oi.francetravail.fr/mes-evenements-emploi/evenement/818801
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Lille (59000)
+GEO:50.614880;3.039066
+URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
+ ement/818801
+CATEGORIES:Job dating
+END:VEVENT
+BEGIN:VEVENT
 UID:mee-815453@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261215T080000Z
 DTEND:20261215T110000Z
 SEQUENCE:0
@@ -2218,7 +2129,7 @@ SUMMARY:RECRUTEMENT GAZ SERVICE VILLENEUVE D ASCQ DÉPANNEUR CHAUDIÈRES DO
 DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : Fra
  nce Travail – Agence VILLENEUVE D'ASCQ\nPublics : Tout public\nObjectifs
   : Recrutement\nBénéfices : Temps complet\, CDI\nIntervenants : GAZ SERV
- ICE\nPlaces restantes : 16 / 25\n\nREUNION D INFORMATION COLLECTIVE DÉPAN
+ ICE\nPlaces restantes : 15 / 25\n\nREUNION D INFORMATION COLLECTIVE DÉPAN
  NEUR CHAUDIÈRES DOMESTIQUES (H/F) ET/OU PLOMBIER / PLOMBIÈRE CHAUFFAGIST
  E (H/F) FORMATION OU EXPERIENCE OBLIGATOIRE PERMIS B OBLIGATOIRE Entretien
   individuel à la suite *VENIR AVEC UN CV\n\nDéroulement :\nREUNION D INF
@@ -2237,7 +2148,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-815337@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261215T080000Z
 DTEND:20261215T103000Z
 SEQUENCE:1
@@ -2245,7 +2156,7 @@ SUMMARY:Matinée de l'emploi : Logistique\, Hôtellerie restauration\, Serv
  ice à la personne
 DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : Fra
  nce Travail – Agence LILLE PORT FLUVIAL\nPublics : Tout public\nObjectif
- s : Recrutement\nPlaces restantes : 38 / 100\n\nQue vous soyez en reconver
+ s : Recrutement\nPlaces restantes : 25 / 100\n\nQue vous soyez en reconver
  sion\, à la recherche d'un premier emploi ou simplement curieux de décou
  vrir de nouveaux horizons\, des postes vous attendent dans les secteurs de
   la Logistique\, Hôtellerie restauration\, Service à la personne. * Agen
@@ -2270,7 +2181,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-812680@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261215T090000Z
 DTEND:20261215T103000Z
 SEQUENCE:0
@@ -2299,7 +2210,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-810402@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261215T123000Z
 DTEND:20261215T144500Z
 SEQUENCE:0
@@ -2321,7 +2232,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-804005@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261215T123000Z
 DTEND:20261215T150000Z
 SEQUENCE:0
@@ -2356,8 +2267,37 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
+UID:mee-818896@agenda-insertion
+DTSTAMP:20261203T073647Z
+DTSTART:20261215T123000Z
+DTEND:20261215T143000Z
+SEQUENCE:0
+SUMMARY:ADOMO SERVICES RECRUTE DES AIDES MENAGER A DOMICILE H/F
+DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : Fra
+ nce Travail – Agence LILLE VAUCANSON\nPublics : Tout public\nObjectifs :
+  Recrutement\nBénéfices : CDI\, Temps partiel\nIntervenants : ADOMO SERV
+ ICES\nPlaces restantes : 25 / 25\n\nADOMO SERVICES organise un Job Dating 
+ pour renforcer ses équipes d'Aides ménager(ère)s à domicile sur le sec
+ teur de Lomme Lambersart. CDI - 24h/semaine Pourquoi rejoindre Adomo Servi
+ ces ? Un métier de contact et d'entraide. Un cadre de travail stimulant. 
+ Une entreprise qui valorise votre savoir-faire Avantages : -Prime de salis
+ sure et formation interne sur le terrain au domicile des particuliers. -Vo
+ tre temps de travail est modulable.\n\nDéroulement :\nLe processus est si
+ mple et transparent : une réunion d'information pour vous présenter l'en
+ treprise et le poste\, suivie d'entretiens individuels pour faire connaiss
+ ance.\n\nDétail et inscription : https://mesevenementsemploi.francetravai
+ l.fr/mes-evenements-emploi/evenement/818896
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Lille (59160)
+GEO:50.645069;2.997557
+URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
+ ement/818896
+CATEGORIES:Job dating
+END:VEVENT
+BEGIN:VEVENT
 UID:mee-797842@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261215T130000Z
 DTEND:20261215T153000Z
 SEQUENCE:1
@@ -2386,7 +2326,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-791845@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261215T130000Z
 DTEND:20261215T150000Z
 SEQUENCE:0
@@ -2420,7 +2360,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-812156@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261215T130000Z
 DTEND:20261215T153000Z
 SEQUENCE:1
@@ -2457,101 +2397,8 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
-UID:mee-814805@agenda-insertion
-DTSTAMP:20261202T073304Z
-DTSTART:20261215T130000Z
-DTEND:20261215T150000Z
-SEQUENCE:0
-SUMMARY:[?] Réunion d'information dispositif IOD
-DESCRIPTION:À vérifier : à regarder : habitants\nType : Réunion d'infor
- mation\nModalité : en physique\nOrganisé par : France Travail – Agence
-  LILLE GRAND SUD\nPublics : Bénéficiaires RSA\nObjectifs : Recrutement s
- ans CV\nBénéfices : Rencontre recruteur\, CDD\, Opportunité d'emploi\, 
- CDI\nIntervenants : LSI LIFESCIENCES LILLE\, IMPULSIONS METROPOLE SUD\nPla
- ces restantes : 21 / 25\n\nParticipez à la réunion d'information collect
- ive de présentation du dispositif IOD accompagnement personnalisé de 6 m
- ois avec Impulsions métropole Sud. Médiation directe vers et dans l'empl
- oi. Recrutement sans CV. Critères : - Bénéficiaires RSA réel et payabl
- e - Habitants : RONCHIN\, FACHES THUMESNIL\, TEMPLEMARS\, WATTIGNIES\, LIL
- LE MOULIN\, LILLE FIVES\, SAINT MAURICE PELLEVOISIN\, LILLE CENTRE\, VIEUX
-  LILLE\, LEZENNES\, LESQUIN\, LILLE SUD. - Niveau Bac et infra\n\nDéroule
- ment :\nRéunion d'information collective\n\nDétail et inscription : http
- s://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/8
- 14805
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-LOCATION:Lille (59000)
-GEO:50.613377;3.038984
-URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
- ement/814805
-CATEGORIES:Réunion d'information
-END:VEVENT
-BEGIN:VEVENT
-UID:mee-753673@agenda-insertion
-DTSTAMP:20261202T073304Z
-DTSTART:20261215T130000Z
-DTEND:20261215T143000Z
-SEQUENCE:0
-SUMMARY:[?] Trouver et préparer son immersion professionnelle (réservé a
- ux demandeurs inscrits à l'agence de La Madeleine)
-DESCRIPTION:À vérifier : à regarder : reserve aux\nType : Atelier\nModal
- ité : en physique\nOrganisé par : France Travail – Agence LA MADELEINE
- \nPublics : Tout public\nObjectifs : Découverte secteur / métier\, Se pr
- éparer\, S'informer\nCOMPLET\n\nL'immersion professionnelle\, la meilleur
- e façon de découvrir de nouveaux métiers ! Cet atelier animé dans votr
- e agence France Travail La Madeleine\, vous permettra de préparer et de t
- rouver votre immersion professionnelle pour : Découvrir un secteur d'acti
- vité inconnu \; Valider ou confirmer un projet professionnel \; Concréti
- ser un projet de recrutement.\n\nDéroulement :\n- Il s'agit d'un groupe d
- e travail participatif et convivial \; - Vous pouvez prendre votre propre 
- PC/TABLETTE ou smartphone pour pouvoir prendre en main la plateforme en li
- gne.\n\nDétail et inscription : https://mesevenementsemploi.francetravail
- .fr/mes-evenements-emploi/evenement/753673
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-LOCATION:La Madeleine (59110)
-GEO:50.644913;3.072130
-URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
- ement/753673
-CATEGORIES:Atelier
-END:VEVENT
-BEGIN:VEVENT
-UID:mee-811623@agenda-insertion
-DTSTAMP:20261202T073304Z
-DTSTART:20261215T130000Z
-DTEND:20261215T150000Z
-SEQUENCE:4
-SUMMARY:Mes services à la carte
-DESCRIPTION:Type : Atelier\nModalité : en physique\nOrganisé par : France
-  Travail – Agence LILLE GRAND SUD\nPublics : Tout public\nObjectifs : D
- écouverte secteur / métier\, Création d'entreprise\, Découverte format
- ion\, Marché du travail\, Coaching\, Aides à l'emploi\, Se préparer\, S
- 'informer\, Insertion\nBénéfices : Développement de compétences\nPlace
- s restantes : 38 / 45\n\nVous êtes convié(e) à une présentation des di
- fférents ateliers organisés par France Travail afin de vous accompagner 
- dans votre projet professionnel. Que vous ayez un projet de formation\, de
-  retour à l'emploi ou encore de création ou de reprise d'entreprise\, vo
- us allez pouvoir découvrir comment gagner du temps et solliciter les bons
-  interlocuteurs. Cet atelier est ouvert à l'échange et au dialogue: n'h
- ésitez pas à revenir vers nous si vous désirez vous positionner sur un 
- atelier précis\, ou si vous souhaitez approfondir certains aspects. La du
- rée de l'évènement sera d'environ 1h30.\n\nDéroulement :\nL'objectif d
- e cet atelier étant de vous présenter les différentes possibilités au 
- sein de France Travail. Cet atelier a une visée participative\, n'hésite
- z pas à intervenir et faire partager vos impressions afin que ça puisse 
- faire profiter au groupe. a p\n\nDétail et inscription : https://mesevene
- mentsemploi.francetravail.fr/mes-evenements-emploi/evenement/811623
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-LOCATION:Lille (59000)
-GEO:50.614880;3.039066
-URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
- ement/811623
-CATEGORIES:Atelier
-END:VEVENT
-BEGIN:VEVENT
 UID:mee-800171@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261215T130000Z
 DTEND:20261215T150000Z
 SEQUENCE:0
@@ -2561,7 +2408,7 @@ DESCRIPTION:À vérifier : à regarder : uniquement\, personnes inscrites\n
  Type : Réunion d'information\nModalité : en physique\nOrganisé par : Fr
  ance Travail – Agence LILLE PORT FLUVIAL\nPublics : Tout public\nObjecti
  fs : S'informer\nBénéfices : Opportunité d'emploi\nPlaces restantes : 1
- 8 / 25\n\nVenez rencontrer le PLIE (Plan Local pour l'Insertion et l'Emplo
+ 7 / 25\n\nVenez rencontrer le PLIE (Plan Local pour l'Insertion et l'Emplo
  i) et découvrez leur accompagnement et les possibilités qui s'offre à v
  ous. Uniquement pour les personnes inscrites à l'Agence de France Travail
   de Lille Port fluvial et non bénéficiaire du RSA.\n\nDétail et inscrip
@@ -2577,16 +2424,16 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-816544@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261215T130000Z
 DTEND:20261215T150000Z
-SEQUENCE:1
-SUMMARY:Boulangerie Louise recrute des boulangers H/F à Villeneuve d'Ascq 
+SEQUENCE:2
+SUMMARY:Boulangerie Louise recrute des BOULANGERS H/F à Villeneuve d'Ascq 
  ou Wambrechies
 DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : Fra
  nce Travail – Agence VILLENEUVE D'ASCQ\nPublics : Tout public\, Pas de d
  iplôme exigé\, Débutant(e) accepté(e)\nObjectifs : Recrutement\nBéné
- fices : Rencontre recruteur\, Opportunité d'emploi\, Temps complet\, CDI\
+ fices : Rencontre recruteur\, Temps complet\, Opportunité d'emploi\, CDI\
  , Temps partiel\nPlaces restantes : 10 / 10\n\nRECRUTEMENT : Boulangerie L
  ouise à Villeneuve d'Ascq ou Mouvaux ! Vous cherchez un métier passionna
  nt avec un rythme respectueux de votre vie personnelle ? Rejoignez une ens
@@ -2614,17 +2461,76 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
-UID:mee-813874@agenda-insertion
-DTSTAMP:20261202T073304Z
+UID:mee-814805@agenda-insertion
+DTSTAMP:20261203T073647Z
 DTSTART:20261215T130000Z
 DTEND:20261215T150000Z
-SEQUENCE:5
+SEQUENCE:0
+SUMMARY:[?] Réunion d'information dispositif IOD
+DESCRIPTION:À vérifier : à regarder : habitants\nType : Réunion d'infor
+ mation\nModalité : en physique\nOrganisé par : France Travail – Agence
+  LILLE GRAND SUD\nPublics : Bénéficiaires RSA\nObjectifs : Recrutement s
+ ans CV\nBénéfices : Rencontre recruteur\, CDD\, Opportunité d'emploi\, 
+ CDI\nIntervenants : LSI LIFESCIENCES LILLE\, IMPULSIONS METROPOLE SUD\nPla
+ ces restantes : 19 / 25\n\nParticipez à la réunion d'information collect
+ ive de présentation du dispositif IOD accompagnement personnalisé de 6 m
+ ois avec Impulsions métropole Sud. Médiation directe vers et dans l'empl
+ oi. Recrutement sans CV. Critères : - Bénéficiaires RSA réel et payabl
+ e - Habitants : RONCHIN\, FACHES THUMESNIL\, TEMPLEMARS\, WATTIGNIES\, LIL
+ LE MOULIN\, LILLE FIVES\, SAINT MAURICE PELLEVOISIN\, LILLE CENTRE\, VIEUX
+  LILLE\, LEZENNES\, LESQUIN\, LILLE SUD. - Niveau Bac et infra\n\nDéroule
+ ment :\nRéunion d'information collective\n\nDétail et inscription : http
+ s://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/8
+ 14805
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Lille (59000)
+GEO:50.613377;3.038984
+URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
+ ement/814805
+CATEGORIES:Réunion d'information
+END:VEVENT
+BEGIN:VEVENT
+UID:mee-753673@agenda-insertion
+DTSTAMP:20261203T073647Z
+DTSTART:20261215T130000Z
+DTEND:20261215T143000Z
+SEQUENCE:0
+SUMMARY:[?] Trouver et préparer son immersion professionnelle (réservé a
+ ux demandeurs inscrits à l'agence de La Madeleine)
+DESCRIPTION:À vérifier : à regarder : reserve aux\nType : Atelier\nModal
+ ité : en physique\nOrganisé par : France Travail – Agence LA MADELEINE
+ \nPublics : Tout public\nObjectifs : Découverte secteur / métier\, Se pr
+ éparer\, S'informer\nCOMPLET\n\nL'immersion professionnelle\, la meilleur
+ e façon de découvrir de nouveaux métiers ! Cet atelier animé dans votr
+ e agence France Travail La Madeleine\, vous permettra de préparer et de t
+ rouver votre immersion professionnelle pour : Découvrir un secteur d'acti
+ vité inconnu \; Valider ou confirmer un projet professionnel \; Concréti
+ ser un projet de recrutement.\n\nDéroulement :\n- Il s'agit d'un groupe d
+ e travail participatif et convivial \; - Vous pouvez prendre votre propre 
+ PC/TABLETTE ou smartphone pour pouvoir prendre en main la plateforme en li
+ gne.\n\nDétail et inscription : https://mesevenementsemploi.francetravail
+ .fr/mes-evenements-emploi/evenement/753673
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:La Madeleine (59110)
+GEO:50.644913;3.072130
+URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
+ ement/753673
+CATEGORIES:Atelier
+END:VEVENT
+BEGIN:VEVENT
+UID:mee-813874@agenda-insertion
+DTSTAMP:20261203T073647Z
+DTSTART:20261215T130000Z
+DTEND:20261215T150000Z
+SEQUENCE:6
 SUMMARY:Boulangerie Louise recrute vendeurs H/F à Villeneuve d'Ascq.
 DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : Fra
  nce Travail – Agence VILLENEUVE D'ASCQ\nPublics : Tout public\, Débutan
  t(e) accepté(e)\nObjectifs : Recrutement\, Marché du travail\, S'informe
- r\nBénéfices : Rencontre recruteur\, Opportunité d'emploi\, Temps compl
- et\, CDI\, Temps partiel\nIntervenants : BOULANGERIE LOUISE LA PILATERIE\n
+ r\nBénéfices : Rencontre recruteur\, Temps complet\, Opportunité d'empl
+ oi\, CDI\, Temps partiel\nIntervenants : BOULANGERIE LOUISE LA PILATERIE\n
  COMPLET\n\nRECRUTEMENT : Boulangerie Louise à Villeneuve d'Ascq ! Vous ch
  erchez un métier passionnant avec un rythme respectueux de votre vie pers
  onnelle ? Rejoignez une enseigne qui valorise le vrai savoir-faire artisan
@@ -2653,7 +2559,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-795229@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261215T130000Z
 DTEND:20261215T155000Z
 SEQUENCE:1
@@ -2680,8 +2586,43 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
+UID:mee-811623@agenda-insertion
+DTSTAMP:20261203T073647Z
+DTSTART:20261215T130000Z
+DTEND:20261215T150000Z
+SEQUENCE:5
+SUMMARY:[ANNULÉ ?] Mes services à la carte
+DESCRIPTION:⚠ Évènement retiré de la source : probablement annulé.\nT
+ ype : Atelier\nModalité : en physique\nOrganisé par : France Travail –
+  Agence LILLE GRAND SUD\nPublics : Tout public\nObjectifs : Découverte se
+ cteur / métier\, Création d'entreprise\, Découverte formation\, Marché
+  du travail\, Coaching\, Aides à l'emploi\, Se préparer\, S'informer\, I
+ nsertion\nBénéfices : Développement de compétences\nPlaces restantes :
+  38 / 45\n\nVous êtes convié(e) à une présentation des différents ate
+ liers organisés par France Travail afin de vous accompagner dans votre pr
+ ojet professionnel. Que vous ayez un projet de formation\, de retour à l'
+ emploi ou encore de création ou de reprise d'entreprise\, vous allez pouv
+ oir découvrir comment gagner du temps et solliciter les bons interlocuteu
+ rs. Cet atelier est ouvert à l'échange et au dialogue: n'hésitez pas à
+  revenir vers nous si vous désirez vous positionner sur un atelier préci
+ s\, ou si vous souhaitez approfondir certains aspects. La durée de l'év
+ ènement sera d'environ 1h30.\n\nDéroulement :\nL'objectif de cet atelier
+  étant de vous présenter les différentes possibilités au sein de Franc
+ e Travail. Cet atelier a une visée participative\, n'hésitez pas à inte
+ rvenir et faire partager vos impressions afin que ça puisse faire profite
+ r au groupe. a p\n\nDétail et inscription : https://mesevenementsemploi.f
+ rancetravail.fr/mes-evenements-emploi/evenement/811623
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+LOCATION:Lille (59000)
+GEO:50.614880;3.039066
+URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
+ ement/811623
+CATEGORIES:Atelier
+END:VEVENT
+BEGIN:VEVENT
 UID:mee-805273@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261215T133000Z
 DTEND:20261215T143000Z
 SEQUENCE:0
@@ -2708,7 +2649,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-817950@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261216T093000Z
 DTEND:20261216T113000Z
 SEQUENCE:0
@@ -2718,7 +2659,7 @@ DESCRIPTION:À vérifier : à regarder : reserve aux\nType : Job dating\nMo
  dalité : en physique\nOrganisé par : Cap Emploi – Agence SECLIN\nPubli
  cs : Personnes en situation de handicap\nObjectifs : Recrutement\nBénéfi
  ces : Rencontre recruteur\, CDD\, Opportunité d'emploi\, Temps partiel\nI
- ntervenants : ASS POUR ADULTES & JEUNES HANDICAPES\nPlaces restantes : 15 
+ ntervenants : ASS POUR ADULTES & JEUNES HANDICAPES\nPlaces restantes : 14 
  / 15\n\nPour ses futurs besoins\, l'Entreprise Adaptée Le Sextant (APAJH)
   recherche des agents de nettoyage des Locaux ! Venez rencontrer votre fut
  ur employeur directement dans ses locaux. Descriptif du poste et missions.
@@ -2746,8 +2687,31 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
+UID:mee-818697@agenda-insertion
+DTSTAMP:20261203T073647Z
+DTSTART:20261216T123000Z
+DTEND:20261216T150000Z
+SEQUENCE:0
+SUMMARY:Keolis forme et recrute des conducteurs de bus
+DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
+ é par : France Travail – Agence SECLIN\nPublics : Tout public\nObjectif
+ s : Découverte formation\nBénéfices : Formation assurée\, Rencontre re
+ cruteur\nIntervenants : KEOLIS NORD\nPlaces restantes : 10 / 10\n\nRéunio
+ n d'information sur le poste de conducteur de bus et la formation pour acc
+ éder au poste.\n\nDéroulement :\nRéunion d'information\n\nDétail et in
+ scription : https://mesevenementsemploi.francetravail.fr/mes-evenements-em
+ ploi/evenement/818697
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Fretin (59273)
+GEO:50.576218;3.136226
+URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
+ ement/818697
+CATEGORIES:Réunion d'information
+END:VEVENT
+BEGIN:VEVENT
 UID:mee-797528@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261216T123000Z
 DTEND:20261216T153000Z
 SEQUENCE:1
@@ -2777,7 +2741,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-713127@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261216T130000Z
 DTEND:20261216T150000Z
 SEQUENCE:0
@@ -2807,7 +2771,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-805238@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261217T073000Z
 DTEND:20261217T083000Z
 SEQUENCE:0
@@ -2815,31 +2779,31 @@ SUMMARY:Bénéficiaires du RSA : boostez votre recherche d'emploi avec l'ac
  compagnement global (Département du Nord et France travail)
 DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
  é par : France Travail – Agence WATTRELOS\nPublics : Bénéficiaires RS
- A\nObjectifs : Coaching\, Aides à l'emploi\, Insertion\nPlaces restantes 
- : 2 / 25\n\nInscrit à France Travail et bénéficiaire du RSA\, vous alle
- z bénéficier de l'accompagnement GLOBAL\, soutenu par le département du
-  Nord\, France Travail et le Fonds Social Européen. Vous rencontrez des d
- ifficultés sociales dans votre recherche d'emploi ? L'accompagnement GLOB
- AL vous aide à les surmonter grâce à un double suivi personnalisé et c
- onfidentiel\, assuré par un coach France Travail et un travailleur social
- . Participez à notre réunion d'information collective pour découvrir ce
-  dispositif et démarrer votre accompagnement. Signature du contrat d'enga
- gement dynamique conformément à la loi plein emploi.\n\nDéroulement :\n
- Durée totale : 1h 1) Accueil (10 minutes) 2) Présentation de l'équipe (
- conseillers France Travail et travailleurs sociaux) Tour de table rapide d
- es participants (prénom et attentes) Présentation de l'accompagnement GL
- OBAL (20 minutes) 3) Objectifs et principes du dispositif Critères d'éli
- gibilité Rôle du conseiller France Travail et du travailleur social Exem
- ples concrets de parcours d'accompagnement Témoignages (5 minutes - optio
- nnel) 4) Temps d'échange et questions/réponses Modalités pratiques (5 m
- inutes) Déroulement type d'un accompagnement GLOBAL Fréquence et nature 
- des rendez-vous Confidentialité et articulation entre les acteurs Droits 
- et devoirs des bénéficiaires 5) Questions/réponses (10 minutes) Temps d
- 'échange libre avec les participants 6) Conclusion et prochaines étapes 
- (10 minutes) Rappel des objectifs et bénéfices de l'accompagnement Modal
- ités d'inscription et de compléter - signature du contrat d'engagement d
- ynamique.\n\nDétail et inscription : https://mesevenementsemploi.francetr
- avail.fr/mes-evenements-emploi/evenement/805238
+ A\nObjectifs : Coaching\, Aides à l'emploi\, Insertion\nCOMPLET\n\nInscri
+ t à France Travail et bénéficiaire du RSA\, vous allez bénéficier de 
+ l'accompagnement GLOBAL\, soutenu par le département du Nord\, France Tra
+ vail et le Fonds Social Européen. Vous rencontrez des difficultés social
+ es dans votre recherche d'emploi ? L'accompagnement GLOBAL vous aide à le
+ s surmonter grâce à un double suivi personnalisé et confidentiel\, assu
+ ré par un coach France Travail et un travailleur social. Participez à no
+ tre réunion d'information collective pour découvrir ce dispositif et dé
+ marrer votre accompagnement. Signature du contrat d'engagement dynamique c
+ onformément à la loi plein emploi.\n\nDéroulement :\nDurée totale : 1h
+  1) Accueil (10 minutes) 2) Présentation de l'équipe (conseillers France
+  Travail et travailleurs sociaux) Tour de table rapide des participants (p
+ rénom et attentes) Présentation de l'accompagnement GLOBAL (20 minutes) 
+ 3) Objectifs et principes du dispositif Critères d'éligibilité Rôle du
+  conseiller France Travail et du travailleur social Exemples concrets de p
+ arcours d'accompagnement Témoignages (5 minutes - optionnel) 4) Temps d'
+ échange et questions/réponses Modalités pratiques (5 minutes) Déroulem
+ ent type d'un accompagnement GLOBAL Fréquence et nature des rendez-vous C
+ onfidentialité et articulation entre les acteurs Droits et devoirs des b
+ énéficiaires 5) Questions/réponses (10 minutes) Temps d'échange libre 
+ avec les participants 6) Conclusion et prochaines étapes (10 minutes) Rap
+ pel des objectifs et bénéfices de l'accompagnement Modalités d'inscript
+ ion et de compléter - signature du contrat d'engagement dynamique.\n\nDé
+ tail et inscription : https://mesevenementsemploi.francetravail.fr/mes-eve
+ nements-emploi/evenement/805238
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 LOCATION:Wattrelos (59150)
@@ -2850,7 +2814,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-814553@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261217T080000Z
 DTEND:20261217T110000Z
 SEQUENCE:0
@@ -2884,7 +2848,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-814537@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261217T080000Z
 DTEND:20261217T110000Z
 SEQUENCE:0
@@ -2918,7 +2882,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-808196@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261217T080000Z
 DTEND:20261217T100000Z
 SEQUENCE:0
@@ -2951,7 +2915,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-816918@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261217T080000Z
 DTEND:20261217T110000Z
 SEQUENCE:0
@@ -2984,8 +2948,45 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
+UID:mee-815823@agenda-insertion
+DTSTAMP:20261203T073647Z
+DTSTART:20261217T080000Z
+DTEND:20261217T100000Z
+SEQUENCE:4
+SUMMARY:RECRUTEMENT OUVERTURE RESTAURANT LA CÔTE & L'ARÊTE LESQUIN
+DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : Fra
+ nce Travail – Agence VILLENEUVE D'ASCQ\nPublics : Tout public\nObjectifs
+  : Recrutement\nBénéfices : Formation assurée\, Développement de comp
+ étences\, Opportunité d'emploi\, Temps complet\, CDI\nIntervenants : LCA
+ L\nPlaces restantes : 2 / 35\n\nREUNION D INFORMATION COLLECTIVE présenta
+ tion de l'enseigne LA CÔTE & L'ARÊTE dans le cadre de son ouverture sur 
+ LESQUIN\, des postes à pourvoir et du parcours POEI préparation opérati
+ onnelle à l'emploi individuel pour profils débutant H/F Entretien indivi
+ duel à la suite *VENIR AVEC UN CV Liste des postes à pourvoir en cdi tem
+ ps plein Commis / Commise de cuisine Employé polyvalent / Employée polyv
+ alente de restauration Chef / Cheffe de partie Second / Seconde de cuisine
+  Barman / Barmaid Commis / Commise de salle runner Serveur / Serveuse de r
+ estaurant\n\nDéroulement :\nREUNION D INFORMATION COLLECTIVE présentatio
+ n de l'enseigne LA CÔTE & L'ARÊTE dans le cadre de son ouverture sur LES
+ QUIN\, des postes à pourvoir et du parcours POEI préparation opérationn
+ elle à l'emploi individuel pour profils débutant H/F Entretien individue
+ l à la suite *VENIR AVEC UN CV Liste des postes à pourvoir en cdi temps 
+ plein Commis / Commise de cuisine Employé polyvalent / Employée polyvale
+ nte de restauration Chef / Cheffe de partie Second / Seconde de cuisine Ba
+ rman / Barmaid Commis / Commise de salle runner Serveur / Serveuse de rest
+ aurant\n\nDétail et inscription : https://mesevenementsemploi.francetrava
+ il.fr/mes-evenements-emploi/evenement/815823
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Villeneuve-d'Ascq (59650)
+GEO:50.616356;3.136453
+URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
+ ement/815823
+CATEGORIES:Job dating
+END:VEVENT
+BEGIN:VEVENT
 UID:mee-814544@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261217T080000Z
 DTEND:20261217T110000Z
 SEQUENCE:0
@@ -3019,76 +3020,78 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
-UID:mee-815823@agenda-insertion
-DTSTAMP:20261202T073304Z
+UID:mee-814494@agenda-insertion
+DTSTAMP:20261203T073647Z
 DTSTART:20261217T080000Z
-DTEND:20261217T100000Z
-SEQUENCE:3
-SUMMARY:RECRUTEMENT OUVERTURE RESTAURANT LA CÔTE & L'ARÊTE LESQUIN
+DTEND:20261217T110000Z
+SEQUENCE:1
+SUMMARY:VPSitex recrute ses futur(e)s Technicien(ne)s d'Installation de mat
+ ériel de sécurité !
 DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : Fra
- nce Travail – Agence VILLENEUVE D'ASCQ\nPublics : Tout public\nObjectifs
-  : Recrutement\nBénéfices : Formation assurée\, Développement de comp
- étences\, Temps complet\, Opportunité d'emploi\, CDI\nIntervenants : LCA
- L\nPlaces restantes : 6 / 35\n\nREUNION D INFORMATION COLLECTIVE présenta
- tion de l'enseigne LA CÔTE & L'ARÊTE dans le cadre de son ouverture sur 
- LESQUIN\, des postes à pourvoir et du parcours POEI préparation opérati
- onnelle à l'emploi individuel pour profils débutant H/F Entretien indivi
- duel à la suite *VENIR AVEC UN CV Liste des postes à pourvoir en cdi tem
- ps plein Commis / Commise de cuisine Employé polyvalent / Employée polyv
- alente de restauration Chef / Cheffe de partie Second / Seconde de cuisine
-  Barman / Barmaid Commis / Commise de salle runner Serveur / Serveuse de r
- estaurant\n\nDéroulement :\nREUNION D INFORMATION COLLECTIVE présentatio
- n de l'enseigne LA CÔTE & L'ARÊTE dans le cadre de son ouverture sur LES
- QUIN\, des postes à pourvoir et du parcours POEI préparation opérationn
- elle à l'emploi individuel pour profils débutant H/F Entretien individue
- l à la suite *VENIR AVEC UN CV Liste des postes à pourvoir en cdi temps 
- plein Commis / Commise de cuisine Employé polyvalent / Employée polyvale
- nte de restauration Chef / Cheffe de partie Second / Seconde de cuisine Ba
- rman / Barmaid Commis / Commise de salle runner Serveur / Serveuse de rest
- aurant\n\nDétail et inscription : https://mesevenementsemploi.francetrava
- il.fr/mes-evenements-emploi/evenement/815823
+ nce Travail – Agence VILLENEUVE D'ASCQ\nPublics : Tout public\, Pas de d
+ iplôme exigé\, Débutant(e) accepté(e)\nObjectifs : Découverte secteur
+  / métier\, Recrutement\nBénéfices : CDD\, Temps complet\, CDI\nInterve
+ nants : VPSITEX\nPlaces restantes : 14 / 20\n\nVPSitex recrute ses futurs 
+ Technicien(ne)s d'Installation de matériel de sécurité ! Lieu : Secteur
+  Fretin (Départ en tournée depuis le dépôt) Missions : En binôme\, vo
+ us assurez la sécurisation de logements (pose de portes blindées\, alarm
+ es\, panneaux\, etc.). Un poste itinérant alliant autonomie et esprit d'
+ équipe. VOTRE QUOTIDIEN Travail en binôme : Missions réalisées en équ
+ ipe pour garantir solidarité et sécurité. Autonomie & Itinérance : Ges
+ tion de vos interventions en toute indépendance. Exigences : Poste physiq
+ ue (port de charges) \, permis B indispensable. RÉMUNÉRATION & AVANTAGES
+  Salaire fixe : 1 830 à 1 850 brut mensuel. Primes régulières : Assidui
+ té (70 )\, Salissure (20 )\, Objectifs trimestriels (105 ) primes annuell
+ es. Repas : Panier repas de 8\,50 / jour. Évolution : Possibilités de pr
+ omotion interne au sein de nos agences. CDD de 03 mois évolutif.\n\nDéro
+ ulement :\nVenez échanger avec les recruteurs pour décrocher votre futur
+  emploi ! Après une visite de l'entreprise\, si vous êtes intéressé pa
+ r le métier vous serez reçu en entretien individuel court. Date : Mercre
+ di 17 décembre Heure : À 09h00 Lieu : 2 rue de Berzin 59273 FRETIN Munis
+ sez-vous de votre CV et de votre motivation !\n\nDétail et inscription : 
+ https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/eveneme
+ nt/814494
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-LOCATION:Villeneuve-d'Ascq (59650)
-GEO:50.616356;3.136453
+LOCATION:Fretin (59273)
+GEO:50.578823;3.131466
 URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
- ement/815823
+ ement/814494
 CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
-UID:mee-795175@agenda-insertion
-DTSTAMP:20261202T073304Z
-DTSTART:20261217T083000Z
-DTEND:20261217T103000Z
+UID:mee-818995@agenda-insertion
+DTSTAMP:20261203T073647Z
+DTSTART:20261217T080000Z
+DTEND:20261217T093000Z
 SEQUENCE:0
-SUMMARY:Parlons VAE : Faites reconnaitre votre expérience !
-DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
- é par : La Halle de l'emploi – Agence La Halle Lille Métropole\nPublic
- s : Tout public\nObjectifs : S'informer\nPlaces restantes : 9 / 20\n\nTran
- sformez votre expérience en diplôme grâce à l'atelier "Parlons VAE" ! 
- Vous avez accumulé des compétences précieuses au fil de votre carrière
-  ? Faites-les reconnaître officiellement ! Cet atelier vous guide pas à 
- pas pour réussir votre Validation des Acquis de l'Expérience (VAE). Au p
- rogramme : - Comprendre la VAE : Découvrez comment valoriser votre parcou
- rs en obtenant un diplôme officiel. - S'orienter vers les bons organismes
-  : Identifiez les certificateurs adaptés à vos objectifs professionnels.
-  - Questions pratiques : Maîtrisez chaque étape\, de la constitution du 
- dossier à l'entretien avec le jury. Rejoignez-nous pour un moment convivi
- al et repartez avec toutes les clés en main pour lancer votre démarche e
- n toute confiance ! Ateliers en collaboration avec Ose Roubaix\n\nDétail 
- et inscription : https://mesevenementsemploi.francetravail.fr/mes-evenemen
- ts-emploi/evenement/795175
+SUMMARY:[?] Venez découvrir l'offre de services du PLIE Val de Marque\, pa
+ rtenaire de France Travail
+DESCRIPTION:À vérifier : à regarder : reserve aux\nType : Réunion d'inf
+ ormation\nModalité : en physique\nOrganisé par : France Travail – Agen
+ ce HEM\nPublics : Bénéficiaires RSA\, Tout public\nObjectifs : Marché d
+ u travail\nPlaces restantes : 25 / 25\n\nVous souhaitez construire votre p
+ arcours avec le PLIE Val de Marque (Plan Local pour l'Insertion et l'Emplo
+ i) ? Venez rencontrer le référent du PLIE et un conseiller France Travai
+ l de l'agence d'Hem Pour celles et ceux qui ont besoin d'être accompagné
+ s dans l'élaboration de leur projet en faisant le lien avec le marché du
+  travail actuel. Candidats volontaires et prêts à s'engager dans une dé
+ marche d'emploi ou de formation. Réservé aux résidents des villes suiva
+ ntes: Hem\, Toufflers\, Sailly Lez Lannoy\, Lannoy\, Forest sur Marque.\n\
+ nDéroulement :\nRéunion d'informations suivie d'entretiens individuels\n
+ \nDétail et inscription : https://mesevenementsemploi.francetravail.fr/me
+ s-evenements-emploi/evenement/818995
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-LOCATION:Lille (59800)
-GEO:50.633106;3.059703
+LOCATION:Hem (59510)
+GEO:50.663506;3.190415
 URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
- ement/795175
+ ement/818995
 CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-805648@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261217T083000Z
 DTEND:20261217T093000Z
 SEQUENCE:0
@@ -3130,48 +3133,39 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
-UID:mee-814494@agenda-insertion
-DTSTAMP:20261202T073304Z
+UID:mee-795175@agenda-insertion
+DTSTAMP:20261203T073647Z
 DTSTART:20261217T083000Z
-DTEND:20261217T110000Z
+DTEND:20261217T103000Z
 SEQUENCE:0
-SUMMARY:VPSitex recrute ses futur(e)s Technicien(ne)s d'Installation de mat
- ériel de sécurité !
-DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : Fra
- nce Travail – Agence VILLENEUVE D'ASCQ\nPublics : Tout public\, Pas de d
- iplôme exigé\, Débutant(e) accepté(e)\nObjectifs : Découverte secteur
-  / métier\, Recrutement\nBénéfices : CDD\, Temps complet\, CDI\nInterve
- nants : VPSITEX\nPlaces restantes : 18 / 20\n\nVPSitex recrute ses futurs 
- Technicien(ne)s d'Installation de matériel de sécurité ! Lieu : Secteur
-  Fretin (Départ en tournée depuis le dépôt) Missions : En binôme\, vo
- us assurez la sécurisation de logements (pose de portes blindées\, alarm
- es\, panneaux\, etc.). Un poste itinérant alliant autonomie et esprit d'
- équipe. VOTRE QUOTIDIEN Travail en binôme : Missions réalisées en équ
- ipe pour garantir solidarité et sécurité. Autonomie & Itinérance : Ges
- tion de vos interventions en toute indépendance. Exigences : Poste physiq
- ue (port de charges) \, permis B indispensable. RÉMUNÉRATION & AVANTAGES
-  Salaire fixe : 1 830 à 1 850 brut mensuel. Primes régulières : Assidui
- té (70 )\, Salissure (20 )\, Objectifs trimestriels (105 ) primes annuell
- es. Repas : Panier repas de 8\,50 / jour. Évolution : Possibilités de pr
- omotion interne au sein de nos agences. CDD de 03 mois évolutif.\n\nDéro
- ulement :\nVenez échanger avec les recruteurs pour décrocher votre futur
-  emploi ! Après une visite de l'entreprise\, si vous êtes intéressé pa
- r le métier vous serez reçu en entretien individuel court. Date : Mercre
- di 17 décembre Heure : À 09h30 Lieu : 2 rue de Berzin 59273 FRETIN Munis
- sez-vous de votre CV et de votre motivation !\n\nDétail et inscription : 
- https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/eveneme
- nt/814494
+SUMMARY:Parlons VAE : Faites reconnaitre votre expérience !
+DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
+ é par : La Halle de l'emploi – Agence La Halle Lille Métropole\nPublic
+ s : Tout public\nObjectifs : S'informer\nPlaces restantes : 8 / 20\n\nTran
+ sformez votre expérience en diplôme grâce à l'atelier "Parlons VAE" ! 
+ Vous avez accumulé des compétences précieuses au fil de votre carrière
+  ? Faites-les reconnaître officiellement ! Cet atelier vous guide pas à 
+ pas pour réussir votre Validation des Acquis de l'Expérience (VAE). Au p
+ rogramme : - Comprendre la VAE : Découvrez comment valoriser votre parcou
+ rs en obtenant un diplôme officiel. - S'orienter vers les bons organismes
+  : Identifiez les certificateurs adaptés à vos objectifs professionnels.
+  - Questions pratiques : Maîtrisez chaque étape\, de la constitution du 
+ dossier à l'entretien avec le jury. Rejoignez-nous pour un moment convivi
+ al et repartez avec toutes les clés en main pour lancer votre démarche e
+ n toute confiance ! Ateliers en collaboration avec Ose Roubaix\n\nDétail 
+ et inscription : https://mesevenementsemploi.francetravail.fr/mes-evenemen
+ ts-emploi/evenement/795175
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-LOCATION:Fretin (59273)
-GEO:50.578823;3.131466
+LOCATION:Lille (59800)
+GEO:50.633106;3.059703
 URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
- ement/814494
-CATEGORIES:Job dating
+ ement/795175
+CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-805651@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261217T093000Z
 DTEND:20261217T103000Z
 SEQUENCE:0
@@ -3214,7 +3208,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-810420@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261217T123000Z
 DTEND:20261217T144500Z
 SEQUENCE:0
@@ -3240,7 +3234,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-809924@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261217T124500Z
 DTEND:20261217T153000Z
 SEQUENCE:0
@@ -3248,7 +3242,7 @@ SUMMARY:atelier SENIOR 360
 DESCRIPTION:Type : Atelier\nModalité : en physique\nOrganisé par : France
   Travail – Agence LILLE GRAND SUD\nPublics : Séniors\nObjectifs : March
  é du travail\, Se préparer\, S'informer\nBénéfices : Opportunité d'em
- ploi\nPlaces restantes : 15 / 20\n\nEt si on changeait de regard sur l'âg
+ ploi\nPlaces restantes : 13 / 20\n\nEt si on changeait de regard sur l'âg
  e ? Cet atelier propose un espace bienveillant et dynamique pour valoriser
   les compétences des seniors\, déconstruire les préjugés liés à l'â
  ge et renforcer la confiance dans son potentiel professionnel. À travers 
@@ -3272,39 +3266,8 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
-UID:mee-794914@agenda-insertion
-DTSTAMP:20261202T073304Z
-DTSTART:20261217T130000Z
-DTEND:20261217T150000Z
-SEQUENCE:0
-SUMMARY:Atelier Senior 360
-DESCRIPTION:Type : Atelier\nModalité : en physique\nOrganisé par : France
-  Travail – Agence WATTRELOS\nPublics : Séniors\nObjectifs : Marché du 
- travail\, S'informer\nBénéfices : Opportunité d'emploi\nPlaces restante
- s : 12 / 20\n\n" Révéler les parcours et prolonger les possibles " A 50 
- ans et plus\, on a l'expérience qui sécurise les compétences\, Alors\, 
- venez découvrir nos services et construisons ensemble la suite de votre p
- arcours professionnel !\n\nDéroulement :\nLors de cet atelier à destinat
- ion des chercheurs d'emploi de 50 ans et plus : nous vous présenterons un
-  dispositif d'accompagnement spécifique et modulable en fonction de votre
-  parcours\, nous invitons à faire le point sur vos compétences\, nous vo
- us présenterons les services mobilisables et plus spécifiquement adapté
- s au 50 ans et \, notre service entreprise vous présentera également les
-  opportunités du moment\, au plus proche de chez vous ! NB : cet atelier 
- nécessite que vous soyez disponible de 14h jusque 16h.\n\nDétail et insc
- ription : https://mesevenementsemploi.francetravail.fr/mes-evenements-empl
- oi/evenement/794914
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-LOCATION:Wattrelos (59150)
-GEO:50.691586;3.232369
-URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
- ement/794914
-CATEGORIES:Atelier
-END:VEVENT
-BEGIN:VEVENT
 UID:mee-770915@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261217T130000Z
 DTEND:20261217T150000Z
 SEQUENCE:1
@@ -3328,15 +3291,46 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
+UID:mee-794914@agenda-insertion
+DTSTAMP:20261203T073647Z
+DTSTART:20261217T130000Z
+DTEND:20261217T150000Z
+SEQUENCE:0
+SUMMARY:Atelier Senior 360
+DESCRIPTION:Type : Atelier\nModalité : en physique\nOrganisé par : France
+  Travail – Agence WATTRELOS\nPublics : Séniors\nObjectifs : Marché du 
+ travail\, S'informer\nBénéfices : Opportunité d'emploi\nPlaces restante
+ s : 11 / 20\n\n" Révéler les parcours et prolonger les possibles " A 50 
+ ans et plus\, on a l'expérience qui sécurise les compétences\, Alors\, 
+ venez découvrir nos services et construisons ensemble la suite de votre p
+ arcours professionnel !\n\nDéroulement :\nLors de cet atelier à destinat
+ ion des chercheurs d'emploi de 50 ans et plus : nous vous présenterons un
+  dispositif d'accompagnement spécifique et modulable en fonction de votre
+  parcours\, nous invitons à faire le point sur vos compétences\, nous vo
+ us présenterons les services mobilisables et plus spécifiquement adapté
+ s au 50 ans et \, notre service entreprise vous présentera également les
+  opportunités du moment\, au plus proche de chez vous ! NB : cet atelier 
+ nécessite que vous soyez disponible de 14h jusque 16h.\n\nDétail et insc
+ ription : https://mesevenementsemploi.francetravail.fr/mes-evenements-empl
+ oi/evenement/794914
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Wattrelos (59150)
+GEO:50.691586;3.232369
+URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
+ ement/794914
+CATEGORIES:Atelier
+END:VEVENT
+BEGIN:VEVENT
 UID:mee-799442@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261217T130000Z
 DTEND:20261217T150000Z
 SEQUENCE:0
 SUMMARY:Atelier : Les formations financées par la Région - Mode d'emploi
 DESCRIPTION:Type : Atelier\nModalité : en physique\nOrganisé par : France
   Travail – Agence ROUBAIX CENTRE\nPublics : Tout public\nObjectifs : Dé
- couverte formation\, S'informer\nPlaces restantes : 21 / 25\n\nObjectif de
+ couverte formation\, S'informer\nPlaces restantes : 20 / 25\n\nObjectif de
   l'atelier : Présenter de manière claire et complète l'ensemble de l'of
  fre de formation financée par la Région et permettre aux participants de
   comprendre comment se positionner efficacement sur une formation. L'ateli
@@ -3364,7 +3358,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-721653@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261217T133000Z
 DTEND:20261217T143000Z
 SEQUENCE:1
@@ -3375,7 +3369,7 @@ DESCRIPTION:À vérifier : à regarder : reserve aux\nType : Réunion d'inf
  ce LILLE PORT FLUVIAL\nPublics : Bénéficiaires RSA\nObjectifs : Recrutem
  ent\, Recrutement sans CV\, Aides à l'emploi\nBénéfices : Rencontre rec
  ruteur\, CDD\, Opportunité d'emploi\, CDI\nIntervenants : IMPULSIONS METR
- OPOLE SUD\, LILLE SUD INSERTION\nPlaces restantes : 21 / 25\n\nPour les pe
+ OPOLE SUD\, LILLE SUD INSERTION\nPlaces restantes : 19 / 25\n\nPour les pe
  rsonnes bénéficiaires du RSA\, l'objectif de la Méthode IOD est de la m
  édiation directe vers et dans l'emploi: CDI\, CDD\, intérim sur 6 mois\,
   CDDI. Critères : - Bénéficiaires RSA réel et payable Présentation de
@@ -3407,7 +3401,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-816054@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261217T133000Z
 DTEND:20261217T160000Z
 SEQUENCE:0
@@ -3415,7 +3409,7 @@ SUMMARY:Formation Administratrice système et réseau\, pour les femmes
 DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
  é par : France Travail – Agence ROUBAIX LES PRES\nPublics : Femmes – 
  mixité professionnelle\nObjectifs : Découverte formation\nBénéfices : 
- Formation financée\nPlaces restantes : 19 / 20\n\nVous êtes une femme et
+ Formation financée\nPlaces restantes : 18 / 20\n\nVous êtes une femme et
   souhaitez découvrir la formation "Administration Systèmes\, Réseaux\, 
  Cloud & Cybersécurité"\, venez rencontrer les DesCodeuses afin d'intégr
  er une formation Administratrice systèmes et réseaux en janvier dans le 
@@ -3443,7 +3437,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-812983@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261218T083000Z
 DTEND:20261218T093000Z
 SEQUENCE:0
@@ -3451,7 +3445,7 @@ SUMMARY:Réussir son entrée en formation !
 DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
  é par : France Travail – Agence TOURCOING\nPublics : Tout public\nObjec
  tifs : Découverte formation\nBénéfices : Formation assurée\, Formation
-  financée\nPlaces restantes : 6 / 30\n\nCet atelier a pour objectif de vo
+  financée\nPlaces restantes : 1 / 30\n\nCet atelier a pour objectif de vo
  us présenter les éléments clés d'un projet de formation. De l'idée in
  itiale à la concrétisation\, nous détaillerons chaque étape\, ainsi qu
  e les outils et les actions à mettre en oeuvre pour sécuriser votre parc
@@ -3471,14 +3465,14 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-803801@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261221T133000Z
 DTEND:20261221T141500Z
 SEQUENCE:0
 SUMMARY:France travail mode d'emploi !
 DESCRIPTION:Type : Atelier\nModalité : en physique\nOrganisé par : France
   Travail – Agence WATTRELOS\nPublics : Tout public\nObjectifs : Aides à
-  l'emploi\nPlaces restantes : 7 / 20\n\nBienvenue chez France Travail ! Af
+  l'emploi\nPlaces restantes : 6 / 20\n\nBienvenue chez France Travail ! Af
  in de vous accompagner dans vos premiers pas et vous familiariser avec vos
   démarches d'inscription\, nous vous invitons à participer à notre atel
  ier "France Travail : Mode d'emploi". Cet atelier vous permettra de : - D
@@ -3505,7 +3499,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-791875@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261222T080000Z
 DTEND:20261222T100000Z
 SEQUENCE:1
@@ -3533,7 +3527,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-765601@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261222T083000Z
 DTEND:20261222T103000Z
 SEQUENCE:0
@@ -3564,7 +3558,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-810405@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261222T123000Z
 DTEND:20261222T144500Z
 SEQUENCE:0
@@ -3586,7 +3580,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-722793@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261222T130000Z
 DTEND:20261222T153000Z
 SEQUENCE:0
@@ -3595,7 +3589,7 @@ DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
  é par : France Travail – Agence LILLE PORT FLUVIAL\nPublics : Jeunes\, 
  Pas de diplôme exigé\, Débutant(e) accepté(e)\nObjectifs : Aides à l'
  emploi\, Insertion\nBénéfices : Opportunité d'emploi\nPlaces restantes 
- : 9 / 10\n\nVous avez entre 18 et 33 ans ? Vous êtes né ou vos parents s
+ : 8 / 10\n\nVous avez entre 18 et 33 ans ? Vous êtes né ou vos parents s
  ont nés hors de l'Union Européenne ? Rejoignez l'association Duo For a J
  ob et bénéficiez d'un programme de coaching gratuit et personnalisé. Un
   mentor vous accompagnera dans votre projet professionnel\, vous faisant p
@@ -3613,7 +3607,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-810407@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20261229T123000Z
 DTEND:20261229T144500Z
 SEQUENCE:0
@@ -3635,7 +3629,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-815939@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20270107T080000Z
 DTEND:20270107T100000Z
 SEQUENCE:0
@@ -3672,7 +3666,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-813556@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20270107T090000Z
 DTEND:20270107T110000Z
 SEQUENCE:0
@@ -3720,7 +3714,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-812265@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20270107T090000Z
 DTEND:20270107T110000Z
 SEQUENCE:0
@@ -3755,7 +3749,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-786366@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20270113T080000Z
 DTEND:20270113T110000Z
 SEQUENCE:0
@@ -3782,7 +3776,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-809896@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20270113T093000Z
 DTEND:20270113T110000Z
 SEQUENCE:0
@@ -3815,7 +3809,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-812702@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20270114T080000Z
 DTEND:20270114T153000Z
 SEQUENCE:0
@@ -3848,7 +3842,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-779681@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20270119T130000Z
 DTEND:20270119T150000Z
 SEQUENCE:0
@@ -3873,7 +3867,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-813561@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20270122T133000Z
 DTEND:20270122T143000Z
 SEQUENCE:1
@@ -3908,16 +3902,16 @@ CATEGORIES:Forum
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-810520@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20270122T133000Z
 DTEND:20270122T143000Z
-SEQUENCE:5
+SEQUENCE:6
 SUMMARY:Les talents du transport et de la Logistique - Job dating
 DESCRIPTION:Type : Forum\nModalité : en physique\nOrganisé par : France T
  ravail – Agence HEM\nPublics : Tout public\nObjectifs : Découverte sect
- eur / métier\, Recrutement\, Découverte formation\, Marché du travail\n
+ eur / métier\, Recrutement\, Marché du travail\, Découverte formation\n
  Bénéfices : Rencontre recruteur\, Opportunité d'emploi\, Se diplômer\n
- Places restantes : 40 / 50\n\nVous êtes à la recherche d'un emploi\, d'u
+ Places restantes : 38 / 50\n\nVous êtes à la recherche d'un emploi\, d'u
  ne formation ou d'une nouvelle opportunité professionnelle ? Venez décou
  vrir les métiers et les nombreuses opportunités du transport et de la lo
  gistique ! Rendez-vous le vendredi 22 janvier 2027\, au siège de la Régi
@@ -3942,52 +3936,17 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Forum
 END:VEVENT
 BEGIN:VEVENT
-UID:mee-810527@agenda-insertion
-DTSTAMP:20261202T073304Z
+UID:mee-813569@agenda-insertion
+DTSTAMP:20261203T073647Z
 DTSTART:20270122T140000Z
 DTEND:20270122T150000Z
 SEQUENCE:1
-SUMMARY:Les talents du transport et de la Logistique - Job dating
-DESCRIPTION:Type : Forum\nModalité : en physique\nOrganisé par : France T
- ravail – Agence HEM\nPublics : Tout public\nObjectifs : Découverte sect
- eur / métier\, Recrutement\, Découverte formation\, Marché du travail\n
- Bénéfices : Rencontre recruteur\, Opportunité d'emploi\, Se diplômer\n
- Places restantes : 50 / 50\n\nVous êtes à la recherche d'un emploi\, d'u
- ne formation ou d'une nouvelle opportunité professionnelle ? Venez décou
- vrir les métiers et les nombreuses opportunités du transport et de la lo
- gistique ! Rendez-vous le vendredi 22 janvier 2027\, au siège de la Régi
- on Hauts-de-France\, pour un événement dédié à votre avenir professio
- nnel. Au programme : un job dating avec plus de 20 entreprises du secteur 
- qui recrutent\, des rencontres privilégiées avec des recruteurs et la po
- ssibilité d'échanger avec des organismes de formation pour découvrir le
- s parcours permettant d'accéder à ces métiers. Que vous soyez expérime
- nté\, en reconversion professionnelle ou simplement curieux de découvrir
-  ce secteur dynamique\, cet événement est fait pour vous ! Venez avec vo
- tre CV\, votre motivation et saisissez l'opportunité de donner un nouvel 
- élan à votre carrière !\n\nDéroulement :\nRencontres avec les organism
- es de formation et les entreprises en fonction du besoin identifié.\n\nD
- étail et inscription : https://mesevenementsemploi.francetravail.fr/mes-e
- venements-emploi/evenement/810527
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-LOCATION:Lille (59000)
-GEO:50.630009;3.078181
-URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
- ement/810527
-CATEGORIES:Forum
-END:VEVENT
-BEGIN:VEVENT
-UID:mee-813569@agenda-insertion
-DTSTAMP:20261202T073304Z
-DTSTART:20270122T140000Z
-DTEND:20270122T150000Z
-SEQUENCE:0
 SUMMARY:Les talents du transport et de la Logistique - Formation
 DESCRIPTION:Type : Forum\nModalité : en physique\nOrganisé par : France T
  ravail – Agence HEM\nPublics : Tout public\nObjectifs : Découverte sect
- eur / métier\, Recrutement\, Découverte formation\, Marché du travail\n
+ eur / métier\, Recrutement\, Marché du travail\, Découverte formation\n
  Bénéfices : Rencontre recruteur\, Opportunité d'emploi\, Se diplômer\n
- Places restantes : 30 / 31\n\nVous êtes à la recherche d'un emploi\, d'u
+ Places restantes : 29 / 31\n\nVous êtes à la recherche d'un emploi\, d'u
  ne formation ou d'une nouvelle opportunité professionnelle ? Venez décou
  vrir les métiers et les nombreuses opportunités du transport et de la lo
  gistique ! Rendez-vous le vendredi 22 janvier 2027\, au siège de la Régi
@@ -4012,8 +3971,43 @@ URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
 CATEGORIES:Forum
 END:VEVENT
 BEGIN:VEVENT
+UID:mee-810527@agenda-insertion
+DTSTAMP:20261203T073647Z
+DTSTART:20270122T140000Z
+DTEND:20270122T150000Z
+SEQUENCE:2
+SUMMARY:Les talents du transport et de la Logistique - Job dating
+DESCRIPTION:Type : Forum\nModalité : en physique\nOrganisé par : France T
+ ravail – Agence HEM\nPublics : Tout public\nObjectifs : Découverte sect
+ eur / métier\, Recrutement\, Marché du travail\, Découverte formation\n
+ Bénéfices : Rencontre recruteur\, Opportunité d'emploi\, Se diplômer\n
+ Places restantes : 49 / 50\n\nVous êtes à la recherche d'un emploi\, d'u
+ ne formation ou d'une nouvelle opportunité professionnelle ? Venez décou
+ vrir les métiers et les nombreuses opportunités du transport et de la lo
+ gistique ! Rendez-vous le vendredi 22 janvier 2027\, au siège de la Régi
+ on Hauts-de-France\, pour un événement dédié à votre avenir professio
+ nnel. Au programme : un job dating avec plus de 20 entreprises du secteur 
+ qui recrutent\, des rencontres privilégiées avec des recruteurs et la po
+ ssibilité d'échanger avec des organismes de formation pour découvrir le
+ s parcours permettant d'accéder à ces métiers. Que vous soyez expérime
+ nté\, en reconversion professionnelle ou simplement curieux de découvrir
+  ce secteur dynamique\, cet événement est fait pour vous ! Venez avec vo
+ tre CV\, votre motivation et saisissez l'opportunité de donner un nouvel 
+ élan à votre carrière !\n\nDéroulement :\nRencontres avec les organism
+ es de formation et les entreprises en fonction du besoin identifié.\n\nD
+ étail et inscription : https://mesevenementsemploi.francetravail.fr/mes-e
+ venements-emploi/evenement/810527
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Lille (59000)
+GEO:50.630009;3.078181
+URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
+ ement/810527
+CATEGORIES:Forum
+END:VEVENT
+BEGIN:VEVENT
 UID:mee-810531@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20270122T143000Z
 DTEND:20270122T153000Z
 SEQUENCE:1
@@ -4048,7 +4042,7 @@ CATEGORIES:Forum
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-813577@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20270122T143000Z
 DTEND:20270122T153000Z
 SEQUENCE:0
@@ -4083,19 +4077,19 @@ CATEGORIES:Forum
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-809695@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20270125T123000Z
 DTEND:20270125T153000Z
-SEQUENCE:3
+SEQUENCE:4
 SUMMARY:Recrutement Bâtiment\, manutention et nettoyage spécial clauses s
  ociales
 DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : Fra
  nce Travail – Agence ROUBAIX CENTRE\nPublics : Public placé sous Main d
- e justice\, Bénéficiaires RSA\, Séniors\, Résidents en quartier priori
- taire de la ville\, Jeunes\, Tout public\, Personnes en situation de handi
+ e justice\, Bénéficiaires RSA\, Résidents en quartier prioritaire de la
+  ville\, Séniors\, Jeunes\, Tout public\, Personnes en situation de handi
  cap\, Public insertion par activité économique\nObjectifs : Marché du t
  ravail\, Aides à l'emploi\, Insertion\nBénéfices : CDD\, Opportunité d
- 'emploi\, CDI\nPlaces restantes : 60 / 75\n\nOse Roubaix (clauses sociales
+ 'emploi\, CDI\nPlaces restantes : 57 / 75\n\nOse Roubaix (clauses sociales
  ) viennent à la rencontre des chercheurs d'emploi de notre territoire dan
  s le but de recruter des profils dans le domaine du bâtiment\, nettoyage 
  et manutention. Plusieurs offres disponibles à ce jour. Critère d'éligi
@@ -4121,7 +4115,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-780934@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20270126T124500Z
 DTEND:20270126T153000Z
 SEQUENCE:0
@@ -4148,7 +4142,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-814191@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20270126T130000Z
 DTEND:20270126T140000Z
 SEQUENCE:0
@@ -4158,7 +4152,7 @@ DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
  é par : France Travail – Agence VILLENEUVE D'ASCQ\nPublics : Jeunes\, C
  adres\nObjectifs : Coaching\, Stratégie et techniques de recherches d'emp
  loi\nBénéfices : Développement de compétences\, Opportunité d'emploi\
- nPlaces restantes : 24 / 25\n\nPrésentation de l'accompagnement NQT qui t
+ nPlaces restantes : 21 / 25\n\nPrésentation de l'accompagnement NQT qui t
  ire sa force de son système de mentorat\, offrant un accompagnement perso
  nnalisé aux jeunes vers l'emploi\, en adéquation avec leurs aspirations 
  professionnelles. Chaque jeune diplômé bénéficie d'un mentor soigneuse
@@ -4178,7 +4172,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-816362@agenda-insertion
-DTSTAMP:20261202T073304Z
+DTSTAMP:20261203T073647Z
 DTSTART:20270204T090000Z
 DTEND:20270204T110000Z
 SEQUENCE:0
@@ -4210,5 +4204,70 @@ GEO:50.616356;3.136453
 URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
  ement/816362
 CATEGORIES:Job dating
+END:VEVENT
+BEGIN:VEVENT
+UID:mee-818251@agenda-insertion
+DTSTAMP:20261203T073647Z
+DTSTART:20270216T123000Z
+DTEND:20270216T150000Z
+SEQUENCE:0
+SUMMARY:[?] Atelier Testez-vous en Entretien d'Embauche-TV2E
+DESCRIPTION:À vérifier : à regarder : uniquement\nType : Atelier\nModali
+ té : en physique\nOrganisé par : Cap Emploi – Agence SECLIN\nPublics :
+  Personnes en situation de handicap\nObjectifs : Se préparer\, S'informer
+ \nPlaces restantes : 5 / 5\n\nL'atelier est individuel et dure 30 minutes.
+  Il s'agit d'un rendez-vous personnalisé qui a pour objectif de s'exercer
+  à l'entretien d'embauche par le biais d'une simulation. Le candidat se t
+ estera à l'entretien d'embauche devant 2 chargés de relations entreprise
+ s (Cap Emploi & France Travail). L'atelier s'adresse uniquement aux demand
+ eurs d'emploi en situation de handicap (BOE)\, en recherche active d'emplo
+ i avec un projet professionnel défini et réaliste. Merci de respecter im
+ pérativement le créneau horaire. Se présenter avec un CV à jour une of
+ fre d'emploi repérée en lien avec son projet professionnel.\n\nDéroulem
+ ent :\n15 minutes d'entretien \, 5 minutes de débriefing et 10 minutes de
+  restitution orale au candidat\n\nDétail et inscription : https://meseven
+ ementsemploi.francetravail.fr/mes-evenements-emploi/evenement/818251
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Tourcoing (59200)
+GEO:50.717770;3.172089
+URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
+ ement/818251
+CATEGORIES:Atelier
+END:VEVENT
+BEGIN:VEVENT
+UID:mee-818193@agenda-insertion
+DTSTAMP:20261203T073647Z
+DTSTART:20270223T090000Z
+DTEND:20270223T110000Z
+SEQUENCE:0
+SUMMARY:Atelier Emploi retraite CARSAT
+DESCRIPTION:Type : Atelier\nModalité : en physique\nOrganisé par : France
+  Travail – Agence HEM\nPublics : Séniors\nObjectifs : S'informer\nPlace
+ s restantes : 25 / 25\n\nVous avez 59 ans et plus et souhaitez y voir clai
+ r sur votre future retraite. Venez comprendre vos droits et les bonnes dé
+ marches à effectuer en fonction de votre situation ! L'atelier Emploi Ret
+ raite est animé par des experts de l'assurance retraite et de l'emploi. D
+ 'une durée de une heure trente minutes\, cet atelier collectif est organi
+ sé au format webinaire. Il aborde des points essentiels notamment : - Org
+ anisation des régimes et du système de retraite - Préparer son départ 
+ à la retraite - La retraite\, à quel âge ? - Le calcul de la retraite -
+  Comment demander sa retraite ? - Comment envisager la reprise d'emploi ? 
+ - Le service d'Action Sociale\n\nDéroulement :\nAtelier d'une heure et tr
+ ente minutes\, animé par un expert de la CARSAT\, présentera l'assurance
+  retraite et les démarches à réaliser pour en bénéficier le moment ve
+ nu. Un temps de questions-réponses permettra d'aborder toutes les spécif
+ icités : travail à l'étranger\, Retraite anticipée pour carrière long
+ ue\, relevé de carrière et retraites complémentaires\, trimestres cotis
+ és et trimestres assimilés\, âge légal et décote\, chômage indemnis
+ é et retraite\, etc...\n\nDétail et inscription : https://mesevenementse
+ mploi.francetravail.fr/mes-evenements-emploi/evenement/818193
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Hem (59510)
+GEO:50.663506;3.190415
+URL:https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/even
+ ement/818193
+CATEGORIES:Atelier
 END:VEVENT
 END:VCALENDAR
