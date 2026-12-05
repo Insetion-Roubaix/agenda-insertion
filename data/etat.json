@@ -485,7 +485,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 11,
+    "places_prises": 15,
     "places_total": 25,
     "publics": [
      "Bénéficiaires RSA"
@@ -1102,7 +1102,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 60,
+    "places_prises": 29,
     "places_total": 60,
     "publics": [
      "Séniors",
@@ -1441,7 +1441,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 16,
+    "places_prises": 18,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -1824,7 +1824,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 5,
     "places_total": 60,
     "publics": [
      "Tout public"
@@ -1995,51 +1995,6 @@
     "ville": "Roubaix"
    }
   },
-  "mee:783887": {
-   "cycle": "",
-   "empreinte": "110efeb5ae9cf4d6",
-   "modifie_jusqu": "2026-11-18T07:11:29+01:00",
-   "nouveau_jusqu": "2026-11-05T17:52:23+01:00",
-   "sequence": 1,
-   "snapshot": {
-    "benefices": [],
-    "code_postal": "59100",
-    "cycle": "",
-    "debut": "2026-11-27T14:00:00+01:00",
-    "deroulement": "Sur un créneau d'1 heure, en petit groupe, un conseiller vous accompagne pour : comprendre le fonctionnement du CPF, créer ou accéder à votre compte CPF, créer ou débloquer votre identité numérique, comprendre la démarche d'achat de formation, obtenir des conseils pour bien choisir sa formation, résoudre des problématiques spécifiques (droits CPF, réclamation auprès de l'employeur, difficultés techniques, blocages sur la plateforme, etc.).",
-    "description": "Permanence d'information et d'accompagnement au Compte Personnel de Formation (CPF) Cette permanence s'adresse aux personnes rencontrant des difficultés ou ayant des questions liées à leur Compte Personnel de Formation.",
-    "etablissement": "Agence ROUBAIX CENTRE",
-    "fin": "2026-11-27T14:45:00+01:00",
-    "id_source": "783887",
-    "intervenants": [],
-    "latitude": 50.689796447753906,
-    "longitude": 3.1770739555358887,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": false,
-    "nouveau": false,
-    "objectifs": [
-     "Découverte formation",
-     "S'informer"
-    ],
-    "operations": [],
-    "organisateur": "France Travail",
-    "places_prises": 2,
-    "places_total": 2,
-    "publics": [
-     "Tout public"
-    ],
-    "raisons": [],
-    "sequence": 1,
-    "source": "mee",
-    "statut_tri": "retenu",
-    "titre": "Permanence CPF (Évènement annulé)",
-    "type": "Atelier",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/783887",
-    "ville": "Roubaix"
-   }
-  },
   "mee:783989": {
    "cycle": "",
    "empreinte": "3ba326857b8a4b88",
@@ -2069,7 +2024,7 @@
     ],
     "operations": [],
     "organisateur": "Mission Locale",
-    "places_prises": 91,
+    "places_prises": 100,
     "places_total": 250,
     "publics": [
      "Tout public"
@@ -2133,58 +2088,6 @@
     "type": "Atelier",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/784010",
     "ville": "Halluin"
-   }
-  },
-  "mee:785244": {
-   "cycle": "",
-   "empreinte": "9614afba63126e45",
-   "modifie_jusqu": "2026-11-05T17:52:23+01:00",
-   "nouveau_jusqu": "2026-11-05T17:52:23+01:00",
-   "sequence": 0,
-   "snapshot": {
-    "benefices": [
-     "Formation assurée"
-    ],
-    "code_postal": "59510",
-    "cycle": "",
-    "debut": "2026-11-27T09:30:00+01:00",
-    "deroulement": "",
-    "description": "Venez rencontrer le centre de formation Ordinat'Hem qui propose des formations dans le numérique ainsi que des remises à niveau.",
-    "etablissement": "Agence HEM",
-    "fin": "2026-11-27T11:30:00+01:00",
-    "id_source": "785244",
-    "intervenants": [],
-    "latitude": 50.669925689697266,
-    "longitude": 3.2000479698181152,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": false,
-    "nouveau": false,
-    "objectifs": [
-     "Découverte formation",
-     "S'informer"
-    ],
-    "operations": [
-     "#TousMobilisés"
-    ],
-    "organisateur": "France Travail",
-    "places_prises": 6,
-    "places_total": 10,
-    "publics": [
-     "Bénéficiaires RSA",
-     "Tout public"
-    ],
-    "raisons": [
-     "à regarder : uniquement"
-    ],
-    "sequence": 0,
-    "source": "mee",
-    "statut_tri": "a_verifier",
-    "titre": "Rencontre avec Ordinat'Hem (public hémois UNIQUEMENT)",
-    "type": "Réunion d'information",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/785244",
-    "ville": "Hem"
    }
   },
   "mee:786200": {
@@ -2265,7 +2168,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 5,
     "places_total": 60,
     "publics": [
      "Tout public"
@@ -2330,10 +2233,10 @@
   },
   "mee:789212": {
    "cycle": "",
-   "empreinte": "e79ace0928c2ddda",
-   "modifie_jusqu": "2026-12-11T07:16:00+01:00",
+   "empreinte": "3a45b86930156480",
+   "modifie_jusqu": "2026-12-12T07:12:41+01:00",
    "nouveau_jusqu": "2026-11-05T17:52:23+01:00",
-   "sequence": 10,
+   "sequence": 11,
    "snapshot": {
     "benefices": [
      "Formation assurée",
@@ -2366,8 +2269,8 @@
     ],
     "operations": [
      "Métiers du transport et de la logistique",
-     "#TousMobilisés",
      "Vos futurs collaborateurs",
+     "#TousMobilisés",
      "Métiers du commerce",
      "1 jour, 1 formation"
     ],
@@ -2381,7 +2284,7 @@
      "Débutant(e) accepté(e)"
     ],
     "raisons": [],
-    "sequence": 10,
+    "sequence": 11,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Auchan Leers Drive - Préparateur de commandes - Alternance",
@@ -2571,7 +2474,7 @@
      "Les clés pour réussir"
     ],
     "organisateur": "France Travail",
-    "places_prises": 3,
+    "places_prises": 2,
     "places_total": 20,
     "publics": [
      "Jeunes"
@@ -2615,7 +2518,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 5,
     "places_total": 20,
     "publics": [
      "Jeunes"
@@ -2910,7 +2813,7 @@
     ],
     "operations": [],
     "organisateur": "La Halle de l'emploi",
-    "places_prises": 4,
+    "places_prises": 5,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -2954,7 +2857,7 @@
     ],
     "operations": [],
     "organisateur": "La Halle de l'emploi",
-    "places_prises": 13,
+    "places_prises": 14,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -3585,55 +3488,6 @@
     "ville": "Lille"
    }
   },
-  "mee:799224": {
-   "cycle": "",
-   "empreinte": "5eff10a7092dbca6",
-   "modifie_jusqu": "2026-11-05T17:52:23+01:00",
-   "nouveau_jusqu": "2026-11-05T17:52:23+01:00",
-   "sequence": 0,
-   "snapshot": {
-    "benefices": [],
-    "code_postal": "59160",
-    "cycle": "",
-    "debut": "2026-11-27T10:00:00+01:00",
-    "deroulement": "Au sein de l'agence France Travail de Lomme: - présentation de la méthode de recrutement par simulation - présentation des recrutements en cours et à venir via cette méthode - questions / réponses - inscription sur des recrutements en cours / création d'une alerte sur ces recrutements",
-    "description": "Développée par France Travail, la Méthode de recrutement par simulation (MRS) propose d'aborder le recrutement de façon innovante, sans tenir compte de l'expérience et du niveau de diplôme du candidat. - La MRS donne sa chance à tout le monde - Élargissement des perspectives professionnelles : la MRS vous permet d'accéder à des métiers ou des secteurs auxquels vous n'avez pas accès dans les procédures classiques de recrutement. - Une méthode de recrutement objective : la MRS permet une sélection sur des critères mesurables identiques pour tous, donc équitables et transparents. - Un accès direct au poste ou à une formation qualifiante préalable à l'embauche.",
-    "etablissement": "Agence La Halle Lille Métropole",
-    "fin": "2026-11-27T10:45:00+01:00",
-    "id_source": "799224",
-    "intervenants": [],
-    "latitude": 50.645076751708984,
-    "longitude": 2.9975180625915527,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": false,
-    "nouveau": false,
-    "objectifs": [
-     "Recrutement sans CV",
-     "S'informer"
-    ],
-    "operations": [
-     "Méthode de Recrutement par Simulation"
-    ],
-    "organisateur": "France Travail",
-    "places_prises": 7,
-    "places_total": 20,
-    "publics": [
-     "Tout public",
-     "Pas de diplôme exigé",
-     "Débutant(e) accepté(e)"
-    ],
-    "raisons": [],
-    "sequence": 0,
-    "source": "mee",
-    "statut_tri": "retenu",
-    "titre": "Découvrir la méthode de recrutement par simulation (MRS) pour élargir vos opportunités d'emploi",
-    "type": "Réunion d'information",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/799224",
-    "ville": "Lille"
-   }
-  },
   "mee:799417": {
    "cycle": "annule",
    "empreinte": "6937c6d6af6a5308",
@@ -4244,7 +4098,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 5,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -4297,7 +4151,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 1,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -4368,10 +4222,10 @@
   },
   "mee:803430": {
    "cycle": "",
-   "empreinte": "2e5a9c0dbef233df",
-   "modifie_jusqu": "2026-11-11T07:11:29+01:00",
+   "empreinte": "0b20af68a56daa9e",
+   "modifie_jusqu": "2026-12-12T07:12:41+01:00",
    "nouveau_jusqu": "2026-11-18T07:11:29+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [],
     "code_postal": "59120",
@@ -4388,20 +4242,20 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": false,
     "objectifs": [
      "Coaching",
      "Aides à l'emploi",
      "Se préparer",
-     "S'informer",
-     "Stratégie et techniques de recherches d'emploi"
+     "Stratégie et techniques de recherches d'emploi",
+     "S'informer"
     ],
     "operations": [
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 3,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -4409,7 +4263,7 @@
     "raisons": [
      "ville écartée : Loos"
     ],
-    "sequence": 0,
+    "sequence": 1,
     "source": "mee",
     "statut_tri": "ecarte",
     "titre": "Du réseau à l'emploi - atelier \"Mise en situation et simulations d'entretien\"",
@@ -4452,7 +4306,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 3,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -4557,7 +4411,7 @@
      "Métiers de l Hôtellerie Restauration"
     ],
     "organisateur": "France Travail",
-    "places_prises": 84,
+    "places_prises": 95,
     "places_total": 100,
     "publics": [
      "Résidents en quartier prioritaire de la ville",
@@ -4759,7 +4613,7 @@
      "La semaine de l'industrie"
     ],
     "organisateur": "France Travail",
-    "places_prises": 21,
+    "places_prises": 22,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -4803,7 +4657,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 15,
+    "places_prises": 16,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -4900,7 +4754,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 22,
+    "places_prises": 23,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -5228,7 +5082,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 22,
+    "places_prises": 21,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -5827,10 +5681,10 @@
   },
   "mee:808572": {
    "cycle": "",
-   "empreinte": "41fd0cccd5669a73",
-   "modifie_jusqu": "2026-12-11T07:16:00+01:00",
+   "empreinte": "3850917122c8ced6",
+   "modifie_jusqu": "2026-12-12T07:12:41+01:00",
    "nouveau_jusqu": "2026-11-26T07:15:04+01:00",
-   "sequence": 3,
+   "sequence": 4,
    "snapshot": {
     "benefices": [
      "Formation assurée",
@@ -5856,20 +5710,20 @@
     "nouveau": false,
     "objectifs": [
      "Découverte secteur / métier",
-     "Découverte formation",
      "Marché du travail",
-     "Insertion",
-     "S'informer"
+     "Découverte formation",
+     "S'informer",
+     "Insertion"
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 5,
+    "places_prises": 6,
     "places_total": 30,
     "publics": [
      "Femmes – mixité professionnelle"
     ],
     "raisons": [],
-    "sequence": 3,
+    "sequence": 4,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Les femmes dans l'industrie et le bâtiment",
@@ -5880,10 +5734,10 @@
   },
   "mee:808923": {
    "cycle": "",
-   "empreinte": "bea82c467bcfc10f",
-   "modifie_jusqu": "2026-12-11T07:16:00+01:00",
+   "empreinte": "ebb0d9c22712292a",
+   "modifie_jusqu": "2026-12-12T07:12:41+01:00",
    "nouveau_jusqu": "2026-11-26T07:15:04+01:00",
-   "sequence": 6,
+   "sequence": 7,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
@@ -5912,18 +5766,18 @@
      "Insertion"
     ],
     "operations": [
-     "#TousMobilisés",
-     "Vos futurs collaborateurs"
+     "Vos futurs collaborateurs",
+     "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 24,
+    "places_prises": 0,
     "places_total": 26,
     "publics": [
      "Débutant(e) accepté(e)",
      "Public insertion par activité économique"
     ],
     "raisons": [],
-    "sequence": 6,
+    "sequence": 7,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Recrutement Commis de Cuisine : Rencontre avec l'entreprise APPC (Parcours d'Insertion)",
@@ -6081,10 +5935,10 @@
   },
   "mee:809695": {
    "cycle": "",
-   "empreinte": "8a2fda496baffc64",
-   "modifie_jusqu": "2026-12-10T08:36:47+01:00",
+   "empreinte": "387a8aa79468c80e",
+   "modifie_jusqu": "2026-12-12T07:12:41+01:00",
    "nouveau_jusqu": "2026-11-27T07:18:14+01:00",
-   "sequence": 4,
+   "sequence": 5,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -6114,20 +5968,20 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 19,
+    "places_prises": 20,
     "places_total": 75,
     "publics": [
      "Public placé sous Main de justice",
      "Bénéficiaires RSA",
-     "Résidents en quartier prioritaire de la ville",
      "Séniors",
+     "Résidents en quartier prioritaire de la ville",
      "Jeunes",
      "Tout public",
      "Personnes en situation de handicap",
      "Public insertion par activité économique"
     ],
     "raisons": [],
-    "sequence": 4,
+    "sequence": 5,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Recrutement Bâtiment, manutention et nettoyage spécial clauses sociales",
@@ -6277,7 +6131,7 @@
      "Vos futurs collaborateurs"
     ],
     "organisateur": "La Halle de l'emploi",
-    "places_prises": 104,
+    "places_prises": 115,
     "places_total": 150,
     "publics": [
      "Tout public"
@@ -6701,10 +6555,10 @@
   },
   "mee:810520": {
    "cycle": "",
-   "empreinte": "6faddfba1dfbb1f8",
-   "modifie_jusqu": "2026-12-11T07:16:00+01:00",
+   "empreinte": "9d1275d7c75d3d01",
+   "modifie_jusqu": "2026-12-12T07:12:41+01:00",
    "nouveau_jusqu": "2026-11-28T07:06:20+01:00",
-   "sequence": 7,
+   "sequence": 8,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
@@ -6730,20 +6584,20 @@
     "objectifs": [
      "Découverte secteur / métier",
      "Recrutement",
-     "Découverte formation",
-     "Marché du travail"
+     "Marché du travail",
+     "Découverte formation"
     ],
     "operations": [
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 14,
+    "places_prises": 15,
     "places_total": 50,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 7,
+    "sequence": 8,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Les talents du transport et de la Logistique - Job dating",
@@ -6807,10 +6661,10 @@
   },
   "mee:810531": {
    "cycle": "",
-   "empreinte": "c0c127c1459a6385",
-   "modifie_jusqu": "2026-12-11T07:16:00+01:00",
+   "empreinte": "bc32af7c8d0fa83b",
+   "modifie_jusqu": "2026-12-12T07:12:41+01:00",
    "nouveau_jusqu": "2026-11-28T07:06:20+01:00",
-   "sequence": 2,
+   "sequence": 3,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
@@ -6836,20 +6690,20 @@
     "objectifs": [
      "Découverte secteur / métier",
      "Recrutement",
-     "Découverte formation",
-     "Marché du travail"
+     "Marché du travail",
+     "Découverte formation"
     ],
     "operations": [
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 2,
     "places_total": 16,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 2,
+    "sequence": 3,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Les talents du transport et de la Logistique - Job dating",
@@ -7234,7 +7088,7 @@
     ],
     "operations": [],
     "organisateur": "Mission Locale",
-    "places_prises": 39,
+    "places_prises": 50,
     "places_total": 150,
     "publics": [
      "Tout public"
@@ -7253,10 +7107,10 @@
   },
   "mee:812156": {
    "cycle": "",
-   "empreinte": "d30d03d0e855f7e1",
-   "modifie_jusqu": "2026-12-03T07:09:06+01:00",
+   "empreinte": "04d83b3130e8aa59",
+   "modifie_jusqu": "2026-12-12T07:12:41+01:00",
    "nouveau_jusqu": "2026-12-01T07:09:59+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [
      "Formation assurée",
@@ -7279,15 +7133,15 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": false,
     "objectifs": [
      "Recrutement"
     ],
     "operations": [
      "Métiers du transport et de la logistique",
-     "Vos futurs collaborateurs",
      "#TousMobilisés",
+     "Vos futurs collaborateurs",
      "L alternance",
      "1 jour, 1 formation"
     ],
@@ -7299,7 +7153,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "ILEVIA- Recrutement pour la formation de conductrice de bus- Permis D - Alternance FEV2027",
@@ -7670,7 +7524,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 11,
+    "places_prises": 12,
     "places_total": 12,
     "publics": [
      "Jeunes",
@@ -7867,7 +7721,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 29,
+    "places_prises": 30,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -7880,6 +7734,60 @@
     "type": "Réunion d'information",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/812983",
     "ville": "Tourcoing"
+   }
+  },
+  "mee:813369": {
+   "cycle": "",
+   "empreinte": "f89ac4c265e65955",
+   "modifie_jusqu": "2026-12-05T07:12:41+01:00",
+   "nouveau_jusqu": "2026-12-12T07:12:41+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Rencontre recruteur",
+     "Opportunité d'emploi"
+    ],
+    "code_postal": "59100",
+    "cycle": "",
+    "debut": "2026-12-10T09:00:00+01:00",
+    "deroulement": "Au programme une journée originale autour du vélo : - Accueil dès 9h, - activités le matin : Baptême de piste, initiation BMX ou encore défi sur Home-trainer, atelier vélo santé -déjeuner offert le midi -rencontres avec les recruteurs à partir de 13h30. Fin prévue à 17h.",
+    "description": "Dans le cadre du dispositif Stade vers l'emploi de France Travail, en partenariat avec le Comité Hauts-de-France de Cyclisme, participez le 10 décembre 2026 à une journée de recrutement atypique au Stade Vélodrome de Roubaix. Le concept : l'humain avant le CV. Recruteurs et candidats partagent anonymement des activités sportives et culturelles pour favoriser des échanges naturels et révéler les soft skills (esprit d'équipe, persévérance, dynamisme), avant de passer aux entretiens et ateliers structurés. Révélez vos talents sur le terrain et trouvez vos futurs collaborateurs autrement !",
+    "etablissement": "Agence ROUBAIX LES PRES",
+    "fin": "2026-12-10T17:00:00+01:00",
+    "id_source": "813369",
+    "intervenants": [
+     "O2",
+     "SUPPLAY",
+     "GEIQ A DOMICILE HDF",
+     "AMS-WATTRELOS"
+    ],
+    "latitude": 50.67946243286133,
+    "longitude": 3.205564022064209,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Recrutement par le sport"
+    ],
+    "operations": [
+     "Du Stade vers l'Emploi"
+    ],
+    "organisateur": "France Travail",
+    "places_prises": 18,
+    "places_total": 50,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Stade vers l'Emploi CYCLISME : Recruter autrement au Vélodrome de Roubaix, l'humain avant le CV !",
+    "type": "Job dating",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/813369",
+    "ville": "Roubaix"
    }
   },
   "mee:813453": {
@@ -8100,10 +8008,10 @@
   },
   "mee:813569": {
    "cycle": "",
-   "empreinte": "785335d3e2e5e875",
-   "modifie_jusqu": "2026-12-10T08:36:47+01:00",
+   "empreinte": "7cf5f96a5f0943ad",
+   "modifie_jusqu": "2026-12-12T07:12:41+01:00",
    "nouveau_jusqu": "2026-12-03T07:09:06+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
@@ -8129,20 +8037,20 @@
     "objectifs": [
      "Découverte secteur / métier",
      "Recrutement",
-     "Marché du travail",
-     "Découverte formation"
+     "Découverte formation",
+     "Marché du travail"
     ],
     "operations": [
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 2,
+    "places_prises": 3,
     "places_total": 31,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Les talents du transport et de la Logistique - Formation",
@@ -8299,7 +8207,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 18,
+    "places_prises": 20,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -8348,7 +8256,7 @@
      "Métiers du numérique et informatique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 62,
+    "places_prises": 67,
     "places_total": 80,
     "publics": [
      "Tout public"
@@ -8555,7 +8463,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 34,
+    "places_prises": 35,
     "places_total": 35,
     "publics": [
      "Professionnels du spectacle"
@@ -9166,13 +9074,13 @@
      "en physique"
     ],
     "modifie": true,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Recrutement"
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 87,
+    "places_prises": 88,
     "places_total": 100,
     "publics": [
      "Tout public"
@@ -9215,13 +9123,13 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Recrutement"
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 12,
+    "places_prises": 11,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -9238,15 +9146,15 @@
   },
   "mee:815595": {
    "cycle": "",
-   "empreinte": "029ea98108b61ca4",
-   "modifie_jusqu": "2026-12-11T07:16:00+01:00",
+   "empreinte": "240dcd37155b5c74",
+   "modifie_jusqu": "2026-12-12T07:12:41+01:00",
    "nouveau_jusqu": "2026-12-05T07:12:23+01:00",
-   "sequence": 5,
+   "sequence": 6,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
-     "Opportunité d'emploi",
-     "Temps complet"
+     "Temps complet",
+     "Opportunité d'emploi"
     ],
     "code_postal": "59150",
     "cycle": "",
@@ -9265,23 +9173,23 @@
      "en physique"
     ],
     "modifie": true,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Recrutement"
     ],
     "operations": [
-     "Vos futurs collaborateurs",
      "#TousMobilisés",
+     "Vos futurs collaborateurs",
      "1 jour, 1 formation"
     ],
     "organisateur": "France Travail",
-    "places_prises": 22,
-    "places_total": 22,
+    "places_prises": 24,
+    "places_total": 25,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 5,
+    "sequence": 6,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "ADEQUAT LOGISTIQUE RECRUTE DES Manutentionnaire H/F",
@@ -9415,14 +9323,14 @@
      "à distance"
     ],
     "modifie": true,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Aides à l'emploi",
      "S'informer"
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 25,
+    "places_prises": 34,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -9470,7 +9378,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Recrutement"
     ],
@@ -9573,7 +9481,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 6,
     "places_total": 20,
     "publics": [
      "Femmes – mixité professionnelle"
@@ -9590,10 +9498,10 @@
   },
   "mee:816216": {
    "cycle": "",
-   "empreinte": "19555f1c732abbe5",
-   "modifie_jusqu": "2026-12-10T08:36:47+01:00",
+   "empreinte": "64a800de51804cae",
+   "modifie_jusqu": "2026-12-12T07:12:41+01:00",
    "nouveau_jusqu": "2026-12-08T08:30:31+01:00",
-   "sequence": 2,
+   "sequence": 3,
    "snapshot": {
     "benefices": [
      "Développement de compétences"
@@ -9618,8 +9526,8 @@
      "Découverte secteur / métier",
      "Découverte formation",
      "Aides à l'emploi",
-     "S'informer",
-     "Stratégie et techniques de recherches d'emploi"
+     "Stratégie et techniques de recherches d'emploi",
+     "S'informer"
     ],
     "operations": [
      "#TousMobilisés",
@@ -9627,7 +9535,7 @@
      "#TousEnImmersion"
     ],
     "organisateur": "France Travail",
-    "places_prises": 79,
+    "places_prises": 77,
     "places_total": 90,
     "publics": [
      "Bénéficiaires RSA",
@@ -9636,7 +9544,7 @@
      "Débutant(e) accepté(e)"
     ],
     "raisons": [],
-    "sequence": 2,
+    "sequence": 3,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Atelier IMMERSION FACILITEE",
@@ -9679,7 +9587,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 12,
+    "places_prises": 18,
     "places_total": 40,
     "publics": [
      "Tout public"
@@ -10030,7 +9938,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 20,
+    "places_prises": 21,
     "places_total": 21,
     "publics": [
      "Bénéficiaires RSA"
@@ -10127,7 +10035,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 5,
+    "places_prises": 6,
     "places_total": 35,
     "publics": [
      "Tout public"
@@ -10283,7 +10191,7 @@
      "Mobilisation 50 ans et plus"
     ],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 1,
     "places_total": 25,
     "publics": [
      "Séniors"
@@ -10382,7 +10290,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 27,
+    "places_prises": 30,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -10625,7 +10533,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 10,
     "places_total": 10,
     "publics": [
      "Tout public"
@@ -10768,7 +10676,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 2,
+    "places_prises": 3,
     "places_total": 30,
     "publics": [
      "Public insertion par activité économique"
@@ -10925,11 +10833,11 @@
    }
   },
   "mee:819238": {
-   "cycle": "",
+   "cycle": "annule",
    "empreinte": "7fcb4da938425cb3",
-   "modifie_jusqu": "2026-12-04T07:16:00+01:00",
+   "modifie_jusqu": "2026-12-12T07:12:41+01:00",
    "nouveau_jusqu": "2026-12-11T07:16:00+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [],
     "code_postal": "59250",
@@ -11108,7 +11016,7 @@
      "Métiers l industrie agroalimentaire"
     ],
     "organisateur": "France Travail",
-    "places_prises": 3,
+    "places_prises": 5,
     "places_total": 5,
     "publics": [
      "Bénéficiaires RSA"
@@ -11159,7 +11067,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 11,
     "places_total": 296,
     "publics": [
      "Jeunes",
@@ -11175,6 +11083,99 @@
     "type": "Réunion d'information",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/819566",
     "ville": "La Madeleine"
+   }
+  },
+  "mee:820016": {
+   "cycle": "",
+   "empreinte": "96746eec65ccbab5",
+   "modifie_jusqu": "2026-12-05T07:12:41+01:00",
+   "nouveau_jusqu": "2026-12-12T07:12:41+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59200",
+    "cycle": "",
+    "debut": "2026-12-15T09:00:00+01:00",
+    "deroulement": "simulation d'entretien. prévoir 1 heure. apporter 2 cv.",
+    "description": "simulation d'entretien. prévoir 1 heure. apporter 2 cv.",
+    "etablissement": "Agence TOURCOING",
+    "fin": "2026-12-15T12:00:00+01:00",
+    "id_source": "820016",
+    "intervenants": [],
+    "latitude": 50.717769622802734,
+    "longitude": 3.172089099884033,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Se préparer"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 3,
+    "places_total": 6,
+    "publics": [
+     "Séniors"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "simulations entretiens séniors avec ECTI",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/820016",
+    "ville": "Tourcoing"
+   }
+  },
+  "mee:820257": {
+   "cycle": "",
+   "empreinte": "335ec1214dacfeda",
+   "modifie_jusqu": "2026-12-05T07:12:41+01:00",
+   "nouveau_jusqu": "2026-12-12T07:12:41+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Temps complet",
+     "CDI"
+    ],
+    "code_postal": "59290",
+    "cycle": "",
+    "debut": "2026-12-08T09:00:00+01:00",
+    "deroulement": "Vous serez reçu(e) en entretien individuel par le responsable de la boucherie, Monsieur Yann USAL.",
+    "description": "La boucherie YANN recherche 2 bouchers avec 4 ans d'expérience. Il vous est demandé : - de maîtriser les techniques de découpe, de désossage et de parage des viandes. - de reconnaître les différentes pièces de viande et leurs qualités. - de préparer les viandes et réaliser des préparations bouchères. - de respecter les règles d'hygiène, de sécurité alimentaire et de conservation. - d'utiliser et d'entretenir le matériel professionnel.",
+    "etablissement": "Agence CROIX",
+    "fin": "2026-12-08T11:30:00+01:00",
+    "id_source": "820257",
+    "intervenants": [
+     "USAL"
+    ],
+    "latitude": 50.66946029663086,
+    "longitude": 3.1296300888061523,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Recrutement"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 3,
+    "places_total": 5,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "La boucherie YANN recrute 2 bouchers",
+    "type": "Visites d'entreprise",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/820257",
+    "ville": "Wasquehal"
    }
   }
  },
