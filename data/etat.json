@@ -1586,7 +1586,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 13,
+    "places_prises": 14,
     "places_total": 15,
     "publics": [
      "Jeunes"
@@ -1684,7 +1684,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 9,
+    "places_prises": 8,
     "places_total": 20,
     "publics": [
      "Jeunes",
@@ -2024,7 +2024,7 @@
     ],
     "operations": [],
     "organisateur": "Mission Locale",
-    "places_prises": 100,
+    "places_prises": 102,
     "places_total": 250,
     "publics": [
      "Tout public"
@@ -2474,7 +2474,7 @@
      "Les clés pour réussir"
     ],
     "organisateur": "France Travail",
-    "places_prises": 2,
+    "places_prises": 3,
     "places_total": 20,
     "publics": [
      "Jeunes"
@@ -2518,7 +2518,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 5,
+    "places_prises": 6,
     "places_total": 20,
     "publics": [
      "Jeunes"
@@ -2857,7 +2857,7 @@
     ],
     "operations": [],
     "organisateur": "La Halle de l'emploi",
-    "places_prises": 14,
+    "places_prises": 15,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -2948,7 +2948,7 @@
      "La semaine de la création et reprise d'entreprise - ReStart"
     ],
     "organisateur": "France Travail",
-    "places_prises": 18,
+    "places_prises": 17,
     "places_total": 24,
     "publics": [
      "Séniors"
@@ -3749,7 +3749,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 6,
+    "places_prises": 5,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -4613,7 +4613,7 @@
      "La semaine de l'industrie"
     ],
     "organisateur": "France Travail",
-    "places_prises": 22,
+    "places_prises": 21,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -5283,7 +5283,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 33,
+    "places_prises": 32,
     "places_total": 35,
     "publics": [
      "Tout public"
@@ -7088,7 +7088,7 @@
     ],
     "operations": [],
     "organisateur": "Mission Locale",
-    "places_prises": 50,
+    "places_prises": 51,
     "places_total": 150,
     "publics": [
      "Tout public"
@@ -7991,7 +7991,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 6,
+    "places_prises": 7,
     "places_total": 24,
     "publics": [
      "Tout public"
@@ -8256,7 +8256,7 @@
      "Métiers du numérique et informatique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 67,
+    "places_prises": 68,
     "places_total": 80,
     "publics": [
      "Tout public"
@@ -9080,7 +9080,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 88,
+    "places_prises": 89,
     "places_total": 100,
     "publics": [
      "Tout public"
@@ -9146,15 +9146,15 @@
   },
   "mee:815595": {
    "cycle": "",
-   "empreinte": "240dcd37155b5c74",
-   "modifie_jusqu": "2026-12-12T07:12:41+01:00",
+   "empreinte": "51cdfc2c1fe988ab",
+   "modifie_jusqu": "2026-12-13T07:08:37+01:00",
    "nouveau_jusqu": "2026-12-05T07:12:23+01:00",
-   "sequence": 6,
+   "sequence": 7,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
-     "Temps complet",
-     "Opportunité d'emploi"
+     "Opportunité d'emploi",
+     "Temps complet"
     ],
     "code_postal": "59150",
     "cycle": "",
@@ -9183,13 +9183,13 @@
      "1 jour, 1 formation"
     ],
     "organisateur": "France Travail",
-    "places_prises": 24,
+    "places_prises": 23,
     "places_total": 25,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 6,
+    "sequence": 7,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "ADEQUAT LOGISTIQUE RECRUTE DES Manutentionnaire H/F",
@@ -9587,7 +9587,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 18,
+    "places_prises": 20,
     "places_total": 40,
     "publics": [
      "Tout public"
@@ -11067,7 +11067,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 11,
+    "places_prises": 14,
     "places_total": 296,
     "publics": [
      "Jeunes",
