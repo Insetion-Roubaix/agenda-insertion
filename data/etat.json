@@ -534,7 +534,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 3,
+    "places_prises": 4,
     "places_total": 10,
     "publics": [
      "Jeunes",
@@ -1434,7 +1434,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Recrutement"
@@ -1586,7 +1586,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 14,
+    "places_prises": 13,
     "places_total": 15,
     "publics": [
      "Jeunes"
@@ -2024,7 +2024,7 @@
     ],
     "operations": [],
     "organisateur": "Mission Locale",
-    "places_prises": 102,
+    "places_prises": 109,
     "places_total": 250,
     "publics": [
      "Tout public"
@@ -2948,7 +2948,7 @@
      "La semaine de la création et reprise d'entreprise - ReStart"
     ],
     "organisateur": "France Travail",
-    "places_prises": 17,
+    "places_prises": 13,
     "places_total": 24,
     "publics": [
      "Séniors"
@@ -3749,7 +3749,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 5,
+    "places_prises": 6,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -4411,7 +4411,7 @@
      "Métiers de l Hôtellerie Restauration"
     ],
     "organisateur": "France Travail",
-    "places_prises": 95,
+    "places_prises": 92,
     "places_total": 100,
     "publics": [
      "Résidents en quartier prioritaire de la ville",
@@ -4613,7 +4613,7 @@
      "La semaine de l'industrie"
     ],
     "organisateur": "France Travail",
-    "places_prises": 21,
+    "places_prises": 23,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -5283,7 +5283,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 32,
+    "places_prises": 28,
     "places_total": 35,
     "publics": [
      "Tout public"
@@ -5681,10 +5681,10 @@
   },
   "mee:808572": {
    "cycle": "",
-   "empreinte": "3850917122c8ced6",
-   "modifie_jusqu": "2026-12-12T07:12:41+01:00",
+   "empreinte": "87a5af420bc42a07",
+   "modifie_jusqu": "2026-12-14T07:32:47+01:00",
    "nouveau_jusqu": "2026-11-26T07:15:04+01:00",
-   "sequence": 4,
+   "sequence": 5,
    "snapshot": {
     "benefices": [
      "Formation assurée",
@@ -5712,18 +5712,18 @@
      "Découverte secteur / métier",
      "Marché du travail",
      "Découverte formation",
-     "S'informer",
-     "Insertion"
+     "Insertion",
+     "S'informer"
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 6,
+    "places_prises": 7,
     "places_total": 30,
     "publics": [
      "Femmes – mixité professionnelle"
     ],
     "raisons": [],
-    "sequence": 4,
+    "sequence": 5,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Les femmes dans l'industrie et le bâtiment",
@@ -5733,11 +5733,11 @@
    }
   },
   "mee:808923": {
-   "cycle": "",
+   "cycle": "annule",
    "empreinte": "ebb0d9c22712292a",
-   "modifie_jusqu": "2026-12-12T07:12:41+01:00",
+   "modifie_jusqu": "2026-12-14T07:32:47+01:00",
    "nouveau_jusqu": "2026-11-26T07:15:04+01:00",
-   "sequence": 7,
+   "sequence": 8,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
@@ -6026,7 +6026,7 @@
      "1 jeune  1 solution"
     ],
     "organisateur": "France Travail",
-    "places_prises": 6,
+    "places_prises": 7,
     "places_total": 15,
     "publics": [
      "Jeunes"
@@ -7088,7 +7088,7 @@
     ],
     "operations": [],
     "organisateur": "Mission Locale",
-    "places_prises": 51,
+    "places_prises": 50,
     "places_total": 150,
     "publics": [
      "Tout public"
@@ -7775,7 +7775,7 @@
      "Du Stade vers l'Emploi"
     ],
     "organisateur": "France Travail",
-    "places_prises": 18,
+    "places_prises": 19,
     "places_total": 50,
     "publics": [
      "Tout public"
@@ -8170,16 +8170,16 @@
   },
   "mee:813738": {
    "cycle": "",
-   "empreinte": "23df59abde2aa319",
-   "modifie_jusqu": "2026-12-10T08:36:47+01:00",
+   "empreinte": "1a0723cfcb2b3e0f",
+   "modifie_jusqu": "2026-12-14T07:32:47+01:00",
    "nouveau_jusqu": "2026-12-03T07:09:06+01:00",
-   "sequence": 3,
+   "sequence": 4,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
      "CDD",
-     "Opportunité d'emploi",
      "Temps complet",
+     "Opportunité d'emploi",
      "CDI"
     ],
     "code_postal": "59810",
@@ -8215,7 +8215,7 @@
     "raisons": [
      "ville écartée : Lesquin"
     ],
-    "sequence": 3,
+    "sequence": 4,
     "source": "mee",
     "statut_tri": "ecarte",
     "titre": "FORMATION POEC PROLAIDIS LESQUIN Titre professionnel préparateur de commandes",
@@ -8256,7 +8256,7 @@
      "Métiers du numérique et informatique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 68,
+    "places_prises": 70,
     "places_total": 80,
     "publics": [
      "Tout public"
@@ -8274,11 +8274,11 @@
    }
   },
   "mee:813874": {
-   "cycle": "",
+   "cycle": "annule",
    "empreinte": "4935132b87396ed7",
-   "modifie_jusqu": "2026-12-10T08:36:47+01:00",
+   "modifie_jusqu": "2026-12-14T07:32:47+01:00",
    "nouveau_jusqu": "2026-12-03T07:09:06+01:00",
-   "sequence": 6,
+   "sequence": 7,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
@@ -8417,7 +8417,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 8,
+    "places_prises": 7,
     "places_total": 20,
     "publics": [
      "Tout public",
@@ -9146,15 +9146,15 @@
   },
   "mee:815595": {
    "cycle": "",
-   "empreinte": "51cdfc2c1fe988ab",
-   "modifie_jusqu": "2026-12-13T07:08:37+01:00",
+   "empreinte": "d35521164245f2ee",
+   "modifie_jusqu": "2026-12-14T07:32:47+01:00",
    "nouveau_jusqu": "2026-12-05T07:12:23+01:00",
-   "sequence": 7,
+   "sequence": 8,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
-     "Opportunité d'emploi",
-     "Temps complet"
+     "Temps complet",
+     "Opportunité d'emploi"
     ],
     "code_postal": "59150",
     "cycle": "",
@@ -9178,18 +9178,18 @@
      "Recrutement"
     ],
     "operations": [
-     "#TousMobilisés",
      "Vos futurs collaborateurs",
+     "#TousMobilisés",
      "1 jour, 1 formation"
     ],
     "organisateur": "France Travail",
-    "places_prises": 23,
+    "places_prises": 22,
     "places_total": 25,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 7,
+    "sequence": 8,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "ADEQUAT LOGISTIQUE RECRUTE DES Manutentionnaire H/F",
@@ -9330,7 +9330,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 34,
+    "places_prises": 36,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -9384,7 +9384,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 2,
+    "places_prises": 3,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -9475,7 +9475,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Découverte formation"
     ],
@@ -9790,7 +9790,7 @@
      "Opération Transfrontalier"
     ],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 5,
     "places_total": 95,
     "publics": [
      "Séniors",
@@ -10676,7 +10676,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 3,
+    "places_prises": 4,
     "places_total": 30,
     "publics": [
      "Public insertion par activité économique"
@@ -11067,7 +11067,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 14,
+    "places_prises": 19,
     "places_total": 296,
     "publics": [
      "Jeunes",
