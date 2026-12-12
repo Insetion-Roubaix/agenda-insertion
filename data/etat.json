@@ -562,10 +562,10 @@
   },
   "mee:753673": {
    "cycle": "",
-   "empreinte": "5500992b8b7ad066",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
+   "empreinte": "ef3d4c16e883dfe0",
+   "modifie_jusqu": "2026-12-19T21:45:38+01:00",
    "nouveau_jusqu": "2026-12-02T07:11:07+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [],
     "code_postal": "59110",
@@ -585,8 +585,8 @@
     "modifie": true,
     "nouveau": false,
     "objectifs": [
-     "Découverte secteur / métier",
      "Se préparer",
+     "Découverte secteur / métier",
      "S'informer"
     ],
     "operations": [
@@ -601,7 +601,7 @@
     "raisons": [
      "à regarder : reserve aux"
     ],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "a_verifier",
     "titre": "Trouver et préparer son immersion professionnelle (réservé aux demandeurs inscrits à l'agence de La Madeleine)",
@@ -612,10 +612,10 @@
   },
   "mee:765542": {
    "cycle": "",
-   "empreinte": "39f07a02767f8d91",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
+   "empreinte": "6a2bc2aa49c0830e",
+   "modifie_jusqu": "2026-12-19T21:45:38+01:00",
    "nouveau_jusqu": "2026-11-05T17:52:23+01:00",
-   "sequence": 2,
+   "sequence": 3,
    "snapshot": {
     "benefices": [],
     "code_postal": "59800",
@@ -636,8 +636,8 @@
     "nouveau": false,
     "objectifs": [
      "Se préparer",
-     "Recrutement",
-     "Stratégie et techniques de recherches d'emploi"
+     "Stratégie et techniques de recherches d'emploi",
+     "Recrutement"
     ],
     "operations": [],
     "organisateur": "France Travail",
@@ -650,7 +650,7 @@
     "raisons": [
      "à distance uniquement"
     ],
-    "sequence": 2,
+    "sequence": 3,
     "source": "mee",
     "statut_tri": "ecarte",
     "titre": "APEC - Recrutement des cadres séniors : comprendre les attentes des recruteurs pour mieux convaincre",
@@ -696,7 +696,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 14,
+    "places_prises": 15,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -3245,7 +3245,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 49,
+    "places_prises": 50,
     "places_total": 75,
     "publics": [
      "Résidents en quartier prioritaire de la ville",
@@ -3303,7 +3303,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 9,
+    "places_prises": 10,
     "places_total": 15,
     "publics": [
      "Jeunes"
@@ -3353,7 +3353,7 @@
      "Mobilisation 50 ans et plus"
     ],
     "organisateur": "France Travail",
-    "places_prises": 18,
+    "places_prises": 17,
     "places_total": 20,
     "publics": [
      "Séniors"
@@ -4104,10 +4104,10 @@
   },
   "mee:812156": {
    "cycle": "",
-   "empreinte": "f20338becbd11948",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
+   "empreinte": "58b20523574f3ce8",
+   "modifie_jusqu": "2026-12-19T21:45:38+01:00",
    "nouveau_jusqu": "2026-12-01T07:09:59+01:00",
-   "sequence": 4,
+   "sequence": 5,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
@@ -4138,8 +4138,8 @@
      "Recrutement"
     ],
     "operations": [
-     "L alternance",
      "Vos futurs collaborateurs",
+     "L alternance",
      "Métiers du transport et de la logistique",
      "#TousMobilisés",
      "1 jour, 1 formation"
@@ -4152,7 +4152,7 @@
      "Femmes – mixité professionnelle"
     ],
     "raisons": [],
-    "sequence": 4,
+    "sequence": 5,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "ILEVIA- Recrutement pour la formation de conductrice de bus- Permis D - Alternance FEV2027",
@@ -4660,7 +4660,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 6,
+    "places_prises": 7,
     "places_total": 31,
     "publics": [
      "Tout public"
@@ -4816,7 +4816,7 @@
      "Métiers du numérique et informatique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 110,
+    "places_prises": 111,
     "places_total": 120,
     "publics": [
      "Tout public"
@@ -4892,14 +4892,14 @@
   },
   "mee:814191": {
    "cycle": "",
-   "empreinte": "15f4cd24e2d57e44",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
+   "empreinte": "c3cbe5eb2192edf7",
+   "modifie_jusqu": "2026-12-19T21:45:38+01:00",
    "nouveau_jusqu": "2026-12-03T07:09:06+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [
-     "Opportunité d'emploi",
-     "Développement de compétences"
+     "Développement de compétences",
+     "Opportunité d'emploi"
     ],
     "code_postal": "59650",
     "cycle": "",
@@ -4932,7 +4932,7 @@
      "Jeunes"
     ],
     "raisons": [],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "NQT : un accompagnement vers l'emploi des jeunes diplômés à partir de bac 3",
@@ -5475,7 +5475,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 106,
+    "places_prises": 105,
     "places_total": 106,
     "publics": [
      "Tout public"
@@ -5674,7 +5674,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 96,
+    "places_prises": 95,
     "places_total": 120,
     "publics": [
      "Tout public"
@@ -5740,17 +5740,17 @@
   },
   "mee:815939": {
    "cycle": "",
-   "empreinte": "a3fbfb39a0e8101d",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
+   "empreinte": "4dbb5cff12258c5d",
+   "modifie_jusqu": "2026-12-19T21:45:38+01:00",
    "nouveau_jusqu": "2026-12-05T07:12:23+01:00",
-   "sequence": 4,
+   "sequence": 5,
    "snapshot": {
     "benefices": [
      "Temps complet",
      "Formation assurée",
      "CDI",
-     "Opportunité d'emploi",
-     "Développement de compétences"
+     "Développement de compétences",
+     "Opportunité d'emploi"
     ],
     "code_postal": "59650",
     "cycle": "",
@@ -5775,13 +5775,13 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 16,
+    "places_prises": 17,
     "places_total": 30,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 4,
+    "sequence": 5,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "RECRUTEMENT OUVERTURE RESTAURANT LA CÔTE & L'ARÊTE LESQUIN",
@@ -5830,7 +5830,7 @@
      "Métiers de la propreté"
     ],
     "organisateur": "France Travail",
-    "places_prises": 8,
+    "places_prises": 9,
     "places_total": 50,
     "publics": [
      "Résidents en quartier prioritaire de la ville",
@@ -5880,7 +5880,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 13,
+    "places_prises": 15,
     "places_total": 20,
     "publics": [
      "Femmes – mixité professionnelle"
@@ -6189,7 +6189,7 @@
      "Opération Transfrontalier"
     ],
     "organisateur": "France Travail",
-    "places_prises": 109,
+    "places_prises": 110,
     "places_total": 120,
     "publics": [
      "Tout public",
@@ -6453,14 +6453,14 @@
   },
   "mee:817630": {
    "cycle": "",
-   "empreinte": "b5336e552eb50c97",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
+   "empreinte": "b9b8dfeef3738bdf",
+   "modifie_jusqu": "2026-12-19T21:45:38+01:00",
    "nouveau_jusqu": "2026-12-09T08:33:04+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [
-     "Candidater sans se déplacer",
-     "Opportunité d'emploi"
+     "Opportunité d'emploi",
+     "Candidater sans se déplacer"
     ],
     "code_postal": "59150",
     "cycle": "",
@@ -6486,7 +6486,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 3,
+    "places_prises": 4,
     "places_total": 40,
     "publics": [
      "Tout public"
@@ -6494,7 +6494,7 @@
     "raisons": [
      "à distance uniquement"
     ],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "ecarte",
     "titre": "ABONNEMENT AUX OFFRES : \"Pour que les offres d'emploi vous trouvent avant que vous ne les cherchiez\".",
@@ -7509,7 +7509,7 @@
      "en physique"
     ],
     "modifie": true,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Se préparer"
     ],
@@ -8153,7 +8153,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 5,
+    "places_prises": 6,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -8560,10 +8560,10 @@
   },
   "mee:823079": {
    "cycle": "",
-   "empreinte": "0816a4163d33bc3f",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
+   "empreinte": "389fb0ece3eb057e",
+   "modifie_jusqu": "2026-12-19T21:45:38+01:00",
    "nouveau_jusqu": "2026-12-17T08:00:08+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -8594,8 +8594,8 @@
     "operations": [
      "Vos futurs collaborateurs",
      "#TousMobilisés",
-     "Métiers de l Hôtellerie Restauration",
-     "Opération Transfrontalier"
+     "Opération Transfrontalier",
+     "Métiers de l Hôtellerie Restauration"
     ],
     "organisateur": "France Travail",
     "places_prises": 3,
@@ -8604,7 +8604,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Rejoignez le restaurant CHEZ HAYET - Transfrontalier : Votre prochaine opportunité dans la restauration aux postes de Service / Bar (H/F)",
