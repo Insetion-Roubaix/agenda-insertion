@@ -612,10 +612,10 @@
   },
   "mee:765542": {
    "cycle": "",
-   "empreinte": "6a2bc2aa49c0830e",
-   "modifie_jusqu": "2026-12-19T21:45:38+01:00",
+   "empreinte": "39f07a02767f8d91",
+   "modifie_jusqu": "2026-12-20T20:57:15+01:00",
    "nouveau_jusqu": "2026-11-05T17:52:23+01:00",
-   "sequence": 3,
+   "sequence": 4,
    "snapshot": {
     "benefices": [],
     "code_postal": "59800",
@@ -636,12 +636,12 @@
     "nouveau": false,
     "objectifs": [
      "Se préparer",
-     "Stratégie et techniques de recherches d'emploi",
-     "Recrutement"
+     "Recrutement",
+     "Stratégie et techniques de recherches d'emploi"
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 40,
+    "places_prises": 42,
     "places_total": 60,
     "publics": [
      "Cadres",
@@ -650,7 +650,7 @@
     "raisons": [
      "à distance uniquement"
     ],
-    "sequence": 3,
+    "sequence": 4,
     "source": "mee",
     "statut_tri": "ecarte",
     "titre": "APEC - Recrutement des cadres séniors : comprendre les attentes des recruteurs pour mieux convaincre",
@@ -1377,7 +1377,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 7,
+    "places_prises": 8,
     "places_total": 20,
     "publics": [
      "Jeunes"
@@ -2805,7 +2805,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 25,
+    "places_prises": 24,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -3088,7 +3088,7 @@
      "Mobilisation 50 ans et plus"
     ],
     "organisateur": "France Travail",
-    "places_prises": 90,
+    "places_prises": 82,
     "places_total": 90,
     "publics": [
      "Séniors"
@@ -4104,10 +4104,10 @@
   },
   "mee:812156": {
    "cycle": "",
-   "empreinte": "58b20523574f3ce8",
-   "modifie_jusqu": "2026-12-19T21:45:38+01:00",
+   "empreinte": "f20338becbd11948",
+   "modifie_jusqu": "2026-12-20T20:57:15+01:00",
    "nouveau_jusqu": "2026-12-01T07:09:59+01:00",
-   "sequence": 5,
+   "sequence": 6,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
@@ -4138,8 +4138,8 @@
      "Recrutement"
     ],
     "operations": [
-     "Vos futurs collaborateurs",
      "L alternance",
+     "Vos futurs collaborateurs",
      "Métiers du transport et de la logistique",
      "#TousMobilisés",
      "1 jour, 1 formation"
@@ -4152,7 +4152,7 @@
      "Femmes – mixité professionnelle"
     ],
     "raisons": [],
-    "sequence": 5,
+    "sequence": 6,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "ILEVIA- Recrutement pour la formation de conductrice de bus- Permis D - Alternance FEV2027",
@@ -4240,7 +4240,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 14,
+    "places_prises": 13,
     "places_total": 16,
     "publics": [
      "Cadres",
@@ -4660,7 +4660,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 7,
+    "places_prises": 8,
     "places_total": 31,
     "publics": [
      "Tout public"
@@ -4816,7 +4816,7 @@
      "Métiers du numérique et informatique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 111,
+    "places_prises": 117,
     "places_total": 120,
     "publics": [
      "Tout public"
@@ -5069,7 +5069,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 31,
+    "places_prises": 30,
     "places_total": 35,
     "publics": [
      "Professionnels du spectacle"
@@ -5475,7 +5475,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 105,
+    "places_prises": 106,
     "places_total": 106,
     "publics": [
      "Tout public"
@@ -5674,7 +5674,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 95,
+    "places_prises": 94,
     "places_total": 120,
     "publics": [
      "Tout public"
@@ -5880,7 +5880,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 15,
+    "places_prises": 16,
     "places_total": 20,
     "publics": [
      "Femmes – mixité professionnelle"
@@ -6189,7 +6189,7 @@
      "Opération Transfrontalier"
     ],
     "organisateur": "France Travail",
-    "places_prises": 110,
+    "places_prises": 112,
     "places_total": 120,
     "publics": [
      "Tout public",
@@ -7678,7 +7678,7 @@
      "1 jour, 1 formation"
     ],
     "organisateur": "France Travail",
-    "places_prises": 35,
+    "places_prises": 32,
     "places_total": 35,
     "publics": [
      "Tout public"
@@ -8560,10 +8560,10 @@
   },
   "mee:823079": {
    "cycle": "",
-   "empreinte": "389fb0ece3eb057e",
-   "modifie_jusqu": "2026-12-19T21:45:38+01:00",
+   "empreinte": "0816a4163d33bc3f",
+   "modifie_jusqu": "2026-12-20T20:57:15+01:00",
    "nouveau_jusqu": "2026-12-17T08:00:08+01:00",
-   "sequence": 2,
+   "sequence": 3,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -8594,8 +8594,8 @@
     "operations": [
      "Vos futurs collaborateurs",
      "#TousMobilisés",
-     "Opération Transfrontalier",
-     "Métiers de l Hôtellerie Restauration"
+     "Métiers de l Hôtellerie Restauration",
+     "Opération Transfrontalier"
     ],
     "organisateur": "France Travail",
     "places_prises": 3,
@@ -8604,7 +8604,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 2,
+    "sequence": 3,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Rejoignez le restaurant CHEZ HAYET - Transfrontalier : Votre prochaine opportunité dans la restauration aux postes de Service / Bar (H/F)",
