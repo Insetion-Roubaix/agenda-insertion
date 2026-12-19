@@ -70,7 +70,7 @@
     "modalites": [
      "à distance"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "S'informer"
@@ -351,7 +351,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Aides à l'emploi",
@@ -687,7 +687,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Découverte secteur / métier",
@@ -696,7 +696,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 21,
+    "places_prises": 24,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -783,7 +783,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Coaching"
@@ -829,7 +829,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "S'informer"
@@ -926,7 +926,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "S'informer"
@@ -1014,7 +1014,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Se préparer",
@@ -1413,109 +1413,6 @@
     "ville": "Lille"
    }
   },
-  "mee:803430": {
-   "cycle": "",
-   "empreinte": "0b20af68a56daa9e",
-   "modifie_jusqu": "2026-12-12T07:12:41+01:00",
-   "nouveau_jusqu": "2026-11-18T07:11:29+01:00",
-   "sequence": 1,
-   "snapshot": {
-    "benefices": [],
-    "code_postal": "59120",
-    "cycle": "",
-    "debut": "2026-12-11T09:30:00+01:00",
-    "deroulement": "Chaque entreprise partenaire co-anime un atelier et présente son entreprise, ses métiers et des opportunités d'emploi.",
-    "description": "Du réseau à l'emploi est une semaine d'ateliers à destination de demandeurs d'emploi, co-animés par des entreprises partenaires du territoire. L'objectif est de proposer un accompagnement concret et collectif sur la recherche d'emploi (projet professionnel, posture, CV, entretien, réseaux professionnels), en permettant aux bénéficiaires de rencontrer directement des entreprises qui recrutent.",
-    "etablissement": "Agence HAUBOURDIN",
-    "fin": "2026-12-11T12:30:00+01:00",
-    "id_source": "803430",
-    "intervenants": [],
-    "latitude": 50.6184196472168,
-    "longitude": 3.0122900009155273,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": true,
-    "nouveau": false,
-    "objectifs": [
-     "Coaching",
-     "Aides à l'emploi",
-     "Se préparer",
-     "Stratégie et techniques de recherches d'emploi",
-     "S'informer"
-    ],
-    "operations": [
-     "#TousMobilisés"
-    ],
-    "organisateur": "France Travail",
-    "places_prises": 5,
-    "places_total": 20,
-    "publics": [
-     "Tout public"
-    ],
-    "raisons": [
-     "ville écartée : Loos"
-    ],
-    "sequence": 1,
-    "source": "mee",
-    "statut_tri": "ecarte",
-    "titre": "Du réseau à l'emploi - atelier \"Mise en situation et simulations d'entretien\"",
-    "type": "Atelier",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/803430",
-    "ville": "Loos"
-   }
-  },
-  "mee:803438": {
-   "cycle": "",
-   "empreinte": "868af04bd9bf1637",
-   "modifie_jusqu": "2026-11-11T07:11:29+01:00",
-   "nouveau_jusqu": "2026-11-18T07:11:29+01:00",
-   "sequence": 0,
-   "snapshot": {
-    "benefices": [],
-    "code_postal": "59120",
-    "cycle": "",
-    "debut": "2026-12-11T13:30:00+01:00",
-    "deroulement": "Chaque entreprise partenaire co-anime un atelier et présente son entreprise, ses métiers et des opportunités d'emploi.",
-    "description": "Du réseau à l'emploi est une semaine d'ateliers à destination de demandeurs d'emploi, co-animés par des entreprises partenaires du territoire. L'objectif est de proposer un accompagnement concret et collectif sur la recherche d'emploi (projet professionnel, posture, CV, entretien, réseaux professionnels), en permettant aux bénéficiaires de rencontrer directement des entreprises qui recrutent.",
-    "etablissement": "Agence HAUBOURDIN",
-    "fin": "2026-12-11T16:30:00+01:00",
-    "id_source": "803438",
-    "intervenants": [],
-    "latitude": 50.6184196472168,
-    "longitude": 3.0122900009155273,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": false,
-    "nouveau": false,
-    "objectifs": [
-     "Les outils du numérique",
-     "Marché du travail",
-     "Aides à l'emploi",
-     "Stratégie et techniques de recherches d'emploi"
-    ],
-    "operations": [
-     "#TousMobilisés"
-    ],
-    "organisateur": "France Travail",
-    "places_prises": 3,
-    "places_total": 20,
-    "publics": [
-     "Tout public"
-    ],
-    "raisons": [
-     "ville écartée : Loos"
-    ],
-    "sequence": 0,
-    "source": "mee",
-    "statut_tri": "ecarte",
-    "titre": "Du réseau à l'emploi - atelier \"Utiliser les réseaux sociaux professionnels\"",
-    "type": "Atelier",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/803438",
-    "ville": "Loos"
-   }
-  },
   "mee:803801": {
    "cycle": "",
    "empreinte": "3a12fc86757f9e59",
@@ -1538,7 +1435,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Aides à l'emploi"
@@ -1931,10 +1828,10 @@
   },
   "mee:809695": {
    "cycle": "",
-   "empreinte": "1bac158b7c078646",
-   "modifie_jusqu": "2026-12-25T12:21:16+01:00",
+   "empreinte": "062b45f408543360",
+   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
    "nouveau_jusqu": "2026-11-27T07:18:14+01:00",
-   "sequence": 10,
+   "sequence": 11,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -1969,15 +1866,15 @@
     "publics": [
      "Résidents en quartier prioritaire de la ville",
      "Public insertion par activité économique",
-     "Public placé sous Main de justice",
      "Tout public",
+     "Public placé sous Main de justice",
      "Séniors",
      "Personnes en situation de handicap",
      "Jeunes",
      "Bénéficiaires RSA"
     ],
     "raisons": [],
-    "sequence": 10,
+    "sequence": 11,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Recrutement Bâtiment, manutention et nettoyage spécial clauses sociales",
@@ -2010,7 +1907,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Aides à l'emploi",
@@ -2022,7 +1919,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 13,
+    "places_prises": 14,
     "places_total": 15,
     "publics": [
      "Jeunes"
@@ -2153,7 +2050,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Aides à l'emploi"
@@ -2197,7 +2094,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Aides à l'emploi"
@@ -2303,7 +2200,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 66,
+    "places_prises": 67,
     "places_total": 110,
     "publics": [
      "Tout public"
@@ -2397,7 +2294,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Découverte secteur / métier",
@@ -2614,7 +2511,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Recrutement"
@@ -2705,7 +2602,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Les outils du numérique",
@@ -2806,7 +2703,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Découverte secteur / métier",
@@ -2871,7 +2768,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 36,
+    "places_prises": 37,
     "places_total": 40,
     "publics": [
      "Tout public"
@@ -2965,7 +2862,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Découverte secteur / métier",
@@ -3100,14 +2997,14 @@
   },
   "mee:814191": {
    "cycle": "",
-   "empreinte": "c3cbe5eb2192edf7",
-   "modifie_jusqu": "2026-12-25T12:21:16+01:00",
+   "empreinte": "15f4cd24e2d57e44",
+   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
    "nouveau_jusqu": "2026-12-03T07:09:06+01:00",
-   "sequence": 6,
+   "sequence": 7,
    "snapshot": {
     "benefices": [
-     "Développement de compétences",
-     "Opportunité d'emploi"
+     "Opportunité d'emploi",
+     "Développement de compétences"
     ],
     "code_postal": "59650",
     "cycle": "",
@@ -3140,7 +3037,7 @@
      "Jeunes"
     ],
     "raisons": [],
-    "sequence": 6,
+    "sequence": 7,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "NQT : un accompagnement vers l'emploi des jeunes diplômés à partir de bac 3",
@@ -3683,17 +3580,17 @@
   },
   "mee:815939": {
    "cycle": "",
-   "empreinte": "ed18bc2f19a4b24e",
-   "modifie_jusqu": "2026-12-24T12:41:54+01:00",
+   "empreinte": "1765f9fcdb2ca022",
+   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
    "nouveau_jusqu": "2026-12-05T07:12:23+01:00",
-   "sequence": 7,
+   "sequence": 8,
    "snapshot": {
     "benefices": [
      "Temps complet",
      "Formation assurée",
      "CDI",
-     "Opportunité d'emploi",
-     "Développement de compétences"
+     "Développement de compétences",
+     "Opportunité d'emploi"
     ],
     "code_postal": "59650",
     "cycle": "",
@@ -3724,7 +3621,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 7,
+    "sequence": 8,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "RECRUTEMENT OUVERTURE RESTAURANT LA CÔTE & L'ARÊTE LESQUIN",
@@ -3870,7 +3767,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Recrutement"
@@ -3920,7 +3817,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Recrutement"
@@ -4150,14 +4047,14 @@
   },
   "mee:817630": {
    "cycle": "",
-   "empreinte": "b5336e552eb50c97",
-   "modifie_jusqu": "2026-12-25T12:21:16+01:00",
+   "empreinte": "b9b8dfeef3738bdf",
+   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
    "nouveau_jusqu": "2026-12-09T08:33:04+01:00",
-   "sequence": 5,
+   "sequence": 6,
    "snapshot": {
     "benefices": [
-     "Candidater sans se déplacer",
-     "Opportunité d'emploi"
+     "Opportunité d'emploi",
+     "Candidater sans se déplacer"
     ],
     "code_postal": "59150",
     "cycle": "",
@@ -4183,7 +4080,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 9,
+    "places_prises": 10,
     "places_total": 40,
     "publics": [
      "Tout public"
@@ -4191,7 +4088,7 @@
     "raisons": [
      "à distance uniquement"
     ],
-    "sequence": 5,
+    "sequence": 6,
     "source": "mee",
     "statut_tri": "ecarte",
     "titre": "ABONNEMENT AUX OFFRES : \"Pour que les offres d'emploi vous trouvent avant que vous ne les cherchiez\".",
@@ -4278,7 +4175,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "S'informer"
@@ -4373,7 +4270,7 @@
     "modalites": [
      "à distance"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "S'informer"
@@ -4421,7 +4318,7 @@
     "modalites": [
      "à distance"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "S'informer"
@@ -4469,7 +4366,7 @@
     "modalites": [
      "à distance"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Découverte secteur / métier"
@@ -4517,7 +4414,7 @@
     "modalites": [
      "à distance"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Découverte secteur / métier"
@@ -5051,7 +4948,7 @@
     "modalites": [
      "à distance"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Se préparer",
@@ -5061,7 +4958,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 44,
+    "places_prises": 47,
     "places_total": 296,
     "publics": [
      "Débutant(e) accepté(e)",
@@ -5253,7 +5150,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "S'informer"
@@ -5302,7 +5199,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Aides à l'emploi",
@@ -5397,7 +5294,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Création d'entreprise"
@@ -5443,7 +5340,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Création d'entreprise"
@@ -5489,7 +5386,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Création d'entreprise"
@@ -5535,7 +5432,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Création d'entreprise"
@@ -5581,7 +5478,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Se préparer",
@@ -5835,7 +5732,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Recrutement par le sport"
@@ -5884,7 +5781,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Recrutement par le sport"
@@ -5893,7 +5790,7 @@
      "Du Stade vers l'Emploi"
     ],
     "organisateur": "France Travail",
-    "places_prises": 8,
+    "places_prises": 9,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -5933,7 +5830,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Recrutement par le sport"
@@ -6023,7 +5920,7 @@
     "modalites": [
      "à distance"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Se préparer",
@@ -6179,7 +6076,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Découverte formation"
@@ -6252,10 +6149,10 @@
   },
   "mee:823395": {
    "cycle": "",
-   "empreinte": "ad1d045001684ec5",
-   "modifie_jusqu": "2026-12-23T02:14:05+01:00",
+   "empreinte": "ce3b8c166a57b6d8",
+   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
    "nouveau_jusqu": "2026-12-17T08:00:08+01:00",
-   "sequence": 2,
+   "sequence": 3,
    "snapshot": {
     "benefices": [],
     "code_postal": "59100",
@@ -6275,8 +6172,8 @@
     "modifie": true,
     "nouveau": false,
     "objectifs": [
-     "Se préparer",
      "Découverte secteur / métier",
+     "Se préparer",
      "S'informer",
      "Découverte formation"
     ],
@@ -6288,7 +6185,7 @@
      "Jeunes"
     ],
     "raisons": [],
-    "sequence": 2,
+    "sequence": 3,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Réunion d'information NQT",
@@ -6320,7 +6217,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "S'informer"
     ],
@@ -6364,7 +6261,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "S'informer"
     ],
@@ -6412,7 +6309,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Les outils du numérique"
     ],
@@ -6420,7 +6317,7 @@
      "IA pour Tous"
     ],
     "organisateur": "France Travail",
-    "places_prises": 3,
+    "places_prises": 4,
     "places_total": 10,
     "publics": [
      "Débutant(e) accepté(e)"
@@ -6468,7 +6365,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 52,
+    "places_prises": 54,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -6514,7 +6411,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Découverte secteur / métier",
      "Recrutement",
@@ -6564,7 +6461,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Se préparer",
      "Aides à l'emploi",
@@ -6673,13 +6570,13 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Recrutement"
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 2,
+    "places_prises": 1,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -6719,7 +6616,7 @@
      "à distance"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Se préparer",
      "Aides à l'emploi",
@@ -6835,7 +6732,7 @@
     ],
     "operations": [],
     "organisateur": "Conseil départemental du Nord (59)",
-    "places_prises": 4,
+    "places_prises": 5,
     "places_total": 20,
     "publics": [
      "Débutant(e) accepté(e)",
@@ -6854,10 +6751,10 @@
   },
   "mee:826148": {
    "cycle": "",
-   "empreinte": "e327ecaa0eced30e",
-   "modifie_jusqu": "2026-12-24T12:41:54+01:00",
+   "empreinte": "47fd9ad751aac1e3",
+   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
    "nouveau_jusqu": "2026-12-21T23:42:57+01:00",
-   "sequence": 3,
+   "sequence": 4,
    "snapshot": {
     "benefices": [],
     "code_postal": "59110",
@@ -6877,8 +6774,8 @@
     "modifie": true,
     "nouveau": true,
     "objectifs": [
-     "Recrutement sans CV",
-     "S'informer"
+     "S'informer",
+     "Recrutement sans CV"
     ],
     "operations": [
      "Méthode de Recrutement par Simulation"
@@ -6891,7 +6788,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 3,
+    "sequence": 4,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Découvrir la méthode de recrutement par simulation (MRS) pour élargir vos opportunités d'emploi",
@@ -6902,10 +6799,10 @@
   },
   "mee:826171": {
    "cycle": "",
-   "empreinte": "d3bb8db105edd1f4",
-   "modifie_jusqu": "2026-12-23T02:14:05+01:00",
+   "empreinte": "a96ac17c1d4197fb",
+   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
    "nouveau_jusqu": "2026-12-21T23:42:57+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [],
     "code_postal": "59110",
@@ -6925,8 +6822,8 @@
     "modifie": true,
     "nouveau": true,
     "objectifs": [
-     "Recrutement sans CV",
-     "S'informer"
+     "S'informer",
+     "Recrutement sans CV"
     ],
     "operations": [
      "Méthode de Recrutement par Simulation"
@@ -6939,7 +6836,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Découvrir la méthode de recrutement par simulation (MRS) pour élargir vos opportunités d'emploi",
@@ -6996,10 +6893,10 @@
   },
   "mee:826527": {
    "cycle": "",
-   "empreinte": "25612bd0fab185e8",
-   "modifie_jusqu": "2026-12-25T12:21:16+01:00",
+   "empreinte": "d7861a58f7ed8dae",
+   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
    "nouveau_jusqu": "2026-12-21T23:42:57+01:00",
-   "sequence": 2,
+   "sequence": 3,
    "snapshot": {
     "benefices": [
      "Développement de compétences"
@@ -7028,8 +6925,8 @@
      "Découverte formation"
     ],
     "operations": [
-     "#TousMobilisés",
      "#TousEnImmersion",
+     "#TousMobilisés",
      "1 jour, 1 formation"
     ],
     "organisateur": "France Travail",
@@ -7042,7 +6939,7 @@
      "Bénéficiaires RSA"
     ],
     "raisons": [],
-    "sequence": 2,
+    "sequence": 3,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Atelier IMMERSION FACILITEE",
@@ -7251,10 +7148,10 @@
   },
   "mee:827537": {
    "cycle": "",
-   "empreinte": "a5d6546bcf1e6f37",
-   "modifie_jusqu": "2026-12-16T02:14:05+01:00",
+   "empreinte": "56698b8be606d035",
+   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
    "nouveau_jusqu": "2026-12-23T02:14:05+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [],
     "code_postal": "59800",
@@ -7271,15 +7168,15 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": true,
     "objectifs": [
      "Se préparer",
      "Aides à l'emploi",
      "S'informer",
      "Recrutement",
-     "Création d'entreprise",
-     "Marché du travail"
+     "Marché du travail",
+     "Création d'entreprise"
     ],
     "operations": [],
     "organisateur": "France Travail",
@@ -7289,7 +7186,7 @@
      "Cadres"
     ],
     "raisons": [],
-    "sequence": 0,
+    "sequence": 1,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "RIC TREMPLIN CADRES",
@@ -7300,10 +7197,10 @@
   },
   "mee:827585": {
    "cycle": "",
-   "empreinte": "c8057e5032f6c7c1",
-   "modifie_jusqu": "2026-12-24T12:41:54+01:00",
+   "empreinte": "3970304070876a18",
+   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
    "nouveau_jusqu": "2026-12-23T02:14:05+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -7311,8 +7208,8 @@
      "Temps partiel",
      "Contrat saisonnier",
      "CDI",
-     "Candidater sans se déplacer",
-     "Opportunité d'emploi"
+     "Opportunité d'emploi",
+     "Candidater sans se déplacer"
     ],
     "code_postal": "59110",
     "cycle": "",
@@ -7342,7 +7239,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 5,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -7350,7 +7247,7 @@
     "raisons": [
      "à distance uniquement"
     ],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "ecarte",
     "titre": "Vous voulez travailler en Europe ? Venez découvrir le portail EURES",
@@ -7692,10 +7589,10 @@
   },
   "mee:827936": {
    "cycle": "",
-   "empreinte": "b543921852e4a3e2",
-   "modifie_jusqu": "2026-12-24T12:41:54+01:00",
+   "empreinte": "9e3a52bdbee114cc",
+   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
    "nouveau_jusqu": "2026-12-23T02:14:05+01:00",
-   "sequence": 2,
+   "sequence": 3,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur"
@@ -7717,8 +7614,8 @@
     "modifie": true,
     "nouveau": true,
     "objectifs": [
-     "Se préparer",
      "Découverte secteur / métier",
+     "Se préparer",
      "Aides à l'emploi",
      "S'informer"
     ],
@@ -7732,7 +7629,7 @@
      "Jeunes"
     ],
     "raisons": [],
-    "sequence": 2,
+    "sequence": 3,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "NQT : Nos quartiers ont du talent !!",
@@ -7979,7 +7876,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 14,
+    "places_prises": 15,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -8308,7 +8205,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 3,
+    "places_prises": 4,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -8643,10 +8540,10 @@
   },
   "mee:830769": {
    "cycle": "",
-   "empreinte": "34a08287c0cfb9e7",
-   "modifie_jusqu": "2026-12-18T12:21:16+01:00",
+   "empreinte": "d9b33ad0ed305813",
+   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
    "nouveau_jusqu": "2026-12-25T12:21:16+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [
      "Développement de compétences"
@@ -8665,7 +8562,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": true,
     "objectifs": [
      "Découverte secteur / métier",
@@ -8675,12 +8572,12 @@
      "Découverte formation"
     ],
     "operations": [
-     "#TousMobilisés",
      "#TousEnImmersion",
+     "#TousMobilisés",
      "1 jour, 1 formation"
     ],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 1,
     "places_total": 90,
     "publics": [
      "Pas de diplôme exigé",
@@ -8689,7 +8586,7 @@
      "Bénéficiaires RSA"
     ],
     "raisons": [],
-    "sequence": 0,
+    "sequence": 1,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Atelier IMMERSION FACILITEE",
@@ -8747,6 +8644,50 @@
     "type": "Atelier",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/830788",
     "ville": "Lille"
+   }
+  },
+  "mee:830845": {
+   "cycle": "",
+   "empreinte": "a409611f443ae060",
+   "modifie_jusqu": "2026-12-19T11:47:41+01:00",
+   "nouveau_jusqu": "2026-12-26T11:47:41+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59110",
+    "cycle": "",
+    "debut": "2027-02-18T08:30:00+01:00",
+    "deroulement": "Réunion d'information",
+    "description": "Réunion d'information sur la retraite avec la CARSAT - AGIRC ARRCO",
+    "etablissement": "Agence LA MADELEINE",
+    "fin": "2027-02-18T11:30:00+01:00",
+    "id_source": "830845",
+    "intervenants": [],
+    "latitude": 50.64491271972656,
+    "longitude": 3.072129964828491,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Se préparer à la retraite"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 25,
+    "publics": [
+     "Séniors"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "CARSAT - AGIRC ARRCO",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/830845",
+    "ville": "La Madeleine"
    }
   }
  },
