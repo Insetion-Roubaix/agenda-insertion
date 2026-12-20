@@ -9,17 +9,17 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:mee-826527@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20261221T120000Z
 DTEND:20261221T143000Z
-SEQUENCE:3
+SEQUENCE:4
 SUMMARY:Atelier IMMERSION FACILITEE
 DESCRIPTION:Type : Atelier\nModalité : en physique\nOrganisé par : France
   Travail – Agence LILLE GRAND SUD\nPublics : Pas de diplôme exigé\, D
  ébutant(e) accepté(e)\, Tout public\, Bénéficiaires RSA\nObjectifs : D
  écouverte secteur / métier\, Aides à l'emploi\, S'informer\, Stratégie
   et techniques de recherches d'emploi\, Découverte formation\nBénéfices
-  : Développement de compétences\nPlaces restantes : 4 / 90\n\nDécouvrez
+  : Développement de compétences\nPlaces restantes : 5 / 90\n\nDécouvrez
   l'immersion professionnelle : un véritable atout pour votre parcours ! V
  ous souhaitez découvrir un métier\, explorer un nouveau secteur d'activi
  té ou confirmer votre projet professionnel ? Participez à cet événemen
@@ -47,7 +47,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-803801@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20261221T123000Z
 DTEND:20261221T141500Z
 SEQUENCE:2
@@ -81,7 +81,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-791875@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20261222T070000Z
 DTEND:20261222T100000Z
 SEQUENCE:2
@@ -109,7 +109,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-765601@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20261222T073000Z
 DTEND:20261222T103000Z
 SEQUENCE:1
@@ -120,7 +120,7 @@ DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
  c\nObjectifs : Découverte secteur / métier\, S'informer\, Découverte fo
  rmation\nBénéfices : Se diplômer\, Formation assurée\, Contrat en alte
  rnance\nIntervenants : ASSOCIATION OUVRIERE DES COMPAGNONS DU D\nPlaces re
- stantes : 6 / 30\n\nPrésentation des formations en alternance : -Serrurer
+ stantes : 7 / 30\n\nPrésentation des formations en alternance : -Serrurer
  ie métallerie -menuiserie -charpenterie -couverture -création et entreti
  en d'aménagements paysagers -ébénisterie -maçonnerie -carrelage et mos
  aïque -électricité électrotechnique -génie climatique -Chaudronnerie\
@@ -140,14 +140,14 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-810405@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20261222T113000Z
 DTEND:20261222T144500Z
 SEQUENCE:1
 SUMMARY:Pix emploi La madeleine
 DESCRIPTION:Type : Atelier\nModalité : en physique\nOrganisé par : France
   Travail – Agence LA MADELEINE\nPublics : Tout public\nObjectifs : Aides
-  à l'emploi\nPlaces restantes : 5 / 6\n\nVenez compléter votre PIX emplo
+  à l'emploi\nPlaces restantes : 4 / 6\n\nVenez compléter votre PIX emplo
  i pour les chercheurs d'emploi de La Madeleine\n\nDéroulement :\nAccompag
  né.e.s de nos agents\, venez effectuer votre test PIX emploi.\n\nDétail 
  et inscription : https://mesevenementsemploi.francetravail.fr/mes-evenemen
@@ -162,7 +162,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-722793@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20261222T120000Z
 DTEND:20261222T153000Z
 SEQUENCE:1
@@ -189,10 +189,10 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-823079@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20261222T123000Z
 DTEND:20261222T150000Z
-SEQUENCE:5
+SEQUENCE:6
 SUMMARY:Rejoignez le restaurant CHEZ HAYET - Transfrontalier : Votre procha
  ine opportunité dans la restauration aux postes de Service / Bar (H/F)
 DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : Fra
@@ -219,7 +219,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-824798@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20261229T071500Z
 DTEND:20261229T110000Z
 SEQUENCE:1
@@ -257,7 +257,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-822603@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20261229T083000Z
 DTEND:20261229T103000Z
 SEQUENCE:1
@@ -296,7 +296,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-810407@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20261229T113000Z
 DTEND:20261229T144500Z
 SEQUENCE:1
@@ -318,7 +318,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-822611@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270104T083000Z
 DTEND:20270104T103000Z
 SEQUENCE:1
@@ -357,7 +357,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-827395@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270104T083000Z
 DTEND:20270104T144000Z
 SEQUENCE:0
@@ -388,7 +388,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-829646@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270104T113000Z
 DTEND:20270104T144500Z
 SEQUENCE:0
@@ -414,7 +414,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-827402@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270105T083000Z
 DTEND:20270105T144000Z
 SEQUENCE:0
@@ -445,7 +445,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-821688@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270105T113000Z
 DTEND:20270105T150000Z
 SEQUENCE:1
@@ -473,7 +473,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-829658@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270105T113000Z
 DTEND:20270105T144500Z
 SEQUENCE:0
@@ -495,7 +495,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-827416@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270106T083000Z
 DTEND:20270106T144000Z
 SEQUENCE:0
@@ -526,7 +526,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-829662@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270106T113000Z
 DTEND:20270106T144500Z
 SEQUENCE:0
@@ -548,7 +548,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-826116@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270107T073000Z
 DTEND:20270107T110000Z
 SEQUENCE:0
@@ -582,7 +582,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-812265@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270107T080000Z
 DTEND:20270107T110000Z
 SEQUENCE:1
@@ -617,7 +617,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-813556@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270107T080000Z
 DTEND:20270107T110000Z
 SEQUENCE:1
@@ -665,7 +665,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-827646@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270107T083000Z
 DTEND:20270107T144000Z
 SEQUENCE:0
@@ -696,7 +696,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-829655@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270107T113000Z
 DTEND:20270107T144500Z
 SEQUENCE:0
@@ -722,7 +722,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-824886@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270107T123000Z
 DTEND:20270107T153000Z
 SEQUENCE:0
@@ -753,7 +753,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-827025@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270108T070000Z
 DTEND:20270108T110000Z
 SEQUENCE:0
@@ -782,7 +782,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-827657@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270108T083000Z
 DTEND:20270108T144000Z
 SEQUENCE:0
@@ -813,7 +813,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-828131@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270111T073000Z
 DTEND:20270111T093000Z
 SEQUENCE:0
@@ -855,15 +855,15 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-815939@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270111T083000Z
 DTEND:20270111T113000Z
-SEQUENCE:8
+SEQUENCE:9
 SUMMARY:RECRUTEMENT OUVERTURE RESTAURANT LA CÔTE & L'ARÊTE LESQUIN
 DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : Fra
  nce Travail – Agence VILLENEUVE D'ASCQ\nPublics : Tout public\nObjectifs
-  : Recrutement\nBénéfices : Temps complet\, Formation assurée\, CDI\, D
- éveloppement de compétences\, Opportunité d'emploi\nIntervenants : LCAL
+  : Recrutement\nBénéfices : Temps complet\, Formation assurée\, CDI\, O
+ pportunité d'emploi\, Développement de compétences\nIntervenants : LCAL
  \nPlaces restantes : 1 / 30\n\nREUNION D INFORMATION COLLECTIVE présentat
  ion de l'enseigne LA CÔTE & L'ARÊTE dans le cadre de son ouverture sur L
  ESQUIN\, des postes à pourvoir et du parcours POEI préparation opératio
@@ -892,7 +892,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-828186@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270111T090000Z
 DTEND:20270111T110000Z
 SEQUENCE:0
@@ -934,7 +934,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-830069@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270111T120000Z
 DTEND:20270111T140000Z
 SEQUENCE:0
@@ -961,7 +961,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-830288@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270111T120000Z
 DTEND:20270111T150000Z
 SEQUENCE:0
@@ -986,7 +986,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-823161@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270111T123000Z
 DTEND:20270111T143000Z
 SEQUENCE:1
@@ -1014,7 +1014,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-829098@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270112T070000Z
 DTEND:20270112T110000Z
 SEQUENCE:0
@@ -1041,7 +1041,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-822612@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270112T083000Z
 DTEND:20270112T103000Z
 SEQUENCE:1
@@ -1080,7 +1080,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-826148@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270112T123000Z
 DTEND:20270112T141500Z
 SEQUENCE:4
@@ -1115,7 +1115,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-786366@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270113T070000Z
 DTEND:20270113T110000Z
 SEQUENCE:1
@@ -1123,7 +1123,7 @@ SUMMARY:Donnez un nouvel élan à votre carrière avec le dispositif LIVE!
 DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
  é par : France Travail – Agence ROUBAIX LES PRES\nPublics : Tout public
  \nObjectifs : S'informer\nIntervenants : L'INSTITUT DES VOCATIONS POUR L'E
- MPLOI\nPlaces restantes : 52 / 60\n\nVous avez 25 ans et plus ? Vous êtes
+ MPLOI\nPlaces restantes : 53 / 60\n\nVous avez 25 ans et plus ? Vous êtes
   en recherche d'emploi ou de formation depuis plus d'un an ? Ne laissez pa
  s la recherche s'essouffler\, donnez-lui un nouvel élan ! Rejoignez la pr
  ochaine promotion de L'Institut des Vocations pour l'Emploi (LIVE). Un dis
@@ -1142,7 +1142,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-809896@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270113T083000Z
 DTEND:20270113T110000Z
 SEQUENCE:1
@@ -1175,7 +1175,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-821904@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270113T120000Z
 DTEND:20270113T150000Z
 SEQUENCE:1
@@ -1200,14 +1200,14 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-823395@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270113T120000Z
 DTEND:20270113T150000Z
-SEQUENCE:3
+SEQUENCE:4
 SUMMARY:Réunion d'information NQT
 DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
  é par : France Travail – Agence ROUBAIX CENTRE\nPublics : Jeunes\nObjec
- tifs : Découverte secteur / métier\, Se préparer\, S'informer\, Découv
+ tifs : Se préparer\, Découverte secteur / métier\, S'informer\, Découv
  erte formation\nPlaces restantes : 18 / 20\n\nVous avez moins de 31 ans ? 
  Vous êtes titulaire d'un Bac3 validé ou d'un diplôme supérieur et vous
   rencontrez des difficultés à décrocher un emploi correspondant à votr
@@ -1228,14 +1228,14 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-827821@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270113T120000Z
 DTEND:20270113T150000Z
 SEQUENCE:0
 SUMMARY:Atelier "Parlons VAE"
 DESCRIPTION:Type : Atelier\nModalité : en physique\nOrganisé par : France
   Travail – Agence ROUBAIX CENTRE\nPublics : Tout public\nObjectifs : S'i
- nformer\, Découverte formation\nPlaces restantes : 24 / 25\n\nObjectif de
+ nformer\, Découverte formation\nPlaces restantes : 23 / 25\n\nObjectif de
   l'atelier : Accompagner les participants dans la compréhension complète
   du dispositif VAE afin qu'ils puissent\, à l'issue de la séance\, ident
  ifier la première étape concrète pour se lancer. L'atelier vise à clar
@@ -1259,10 +1259,10 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-830769@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270113T120000Z
 DTEND:20270113T143000Z
-SEQUENCE:1
+SEQUENCE:2
 SUMMARY:Atelier IMMERSION FACILITEE
 DESCRIPTION:Type : Atelier\nModalité : en physique\nOrganisé par : France
   Travail – Agence LILLE GRAND SUD\nPublics : Pas de diplôme exigé\, D
@@ -1297,7 +1297,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-812702@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270114T070000Z
 DTEND:20270114T153000Z
 SEQUENCE:1
@@ -1330,7 +1330,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-829184@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270114T083000Z
 DTEND:20270114T103000Z
 SEQUENCE:0
@@ -1369,15 +1369,15 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-827537@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270114T120000Z
 DTEND:20270114T143000Z
-SEQUENCE:1
+SEQUENCE:2
 SUMMARY:RIC TREMPLIN CADRES
 DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
  é par : France Travail – Agence LILLE VAUCANSON\nPublics : Cadres\nObje
- ctifs : Se préparer\, Aides à l'emploi\, S'informer\, Recrutement\, Marc
- hé du travail\, Création d'entreprise\nPlaces restantes : 29 / 30\n\nVen
+ ctifs : Se préparer\, Aides à l'emploi\, S'informer\, Recrutement\, Cré
+ ation d'entreprise\, Marché du travail\nPlaces restantes : 29 / 30\n\nVen
  ez découvrir l'association TREMPLIN CADRES HDF. Tremplin Cadres hdf est u
  ne association qui apporte aide et soutien aux cadres\, et aux agents de m
  aîtrise de la métropole Lilloise\, qui se retrouvent en recherche active
@@ -1405,7 +1405,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-828310@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270114T120000Z
 DTEND:20270114T150000Z
 SEQUENCE:1
@@ -1434,7 +1434,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-830314@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270114T120000Z
 DTEND:20270114T150000Z
 SEQUENCE:0
@@ -1459,7 +1459,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-821731@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270118T073000Z
 DTEND:20270118T110000Z
 SEQUENCE:1
@@ -1496,7 +1496,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-829681@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270119T070000Z
 DTEND:20270119T100000Z
 SEQUENCE:0
@@ -1533,7 +1533,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-824256@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270119T073000Z
 DTEND:20270119T104500Z
 SEQUENCE:0
@@ -1568,7 +1568,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-830081@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270119T113000Z
 DTEND:20270119T143000Z
 SEQUENCE:0
@@ -1607,7 +1607,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-779681@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270119T120000Z
 DTEND:20270119T150000Z
 SEQUENCE:1
@@ -1632,7 +1632,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-823916@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270119T120000Z
 DTEND:20270119T140000Z
 SEQUENCE:0
@@ -1665,18 +1665,18 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-827936@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270119T120000Z
 DTEND:20270119T140000Z
-SEQUENCE:3
+SEQUENCE:4
 SUMMARY:NQT : Nos quartiers ont du talent !!
 DESCRIPTION:Type : Réunion d'information\nModalité : en physique\nOrganis
- é par : France Travail – Agence CROIX\nPublics : Jeunes\nObjectifs : D
- écouverte secteur / métier\, Se préparer\, Aides à l'emploi\, S'inform
- er\nBénéfices : Rencontre recruteur\nPlaces restantes : 20 / 20\n\nVenez
-  rencontrer l'association NQT : Nos quartiers ont du talent ! Elle lutte c
- ontre les inégalités mais également vient en aide aux jeunes moins de 3
- 1 ans diplômés Bac 3 et qui éprouvent de la difficulté dans le retour 
+ é par : France Travail – Agence CROIX\nPublics : Jeunes\nObjectifs : Se
+  préparer\, Découverte secteur / métier\, Aides à l'emploi\, S'informe
+ r\nBénéfices : Rencontre recruteur\nPlaces restantes : 20 / 20\n\nVenez 
+ rencontrer l'association NQT : Nos quartiers ont du talent ! Elle lutte co
+ ntre les inégalités mais également vient en aide aux jeunes moins de 31
+  ans diplômés Bac 3 et qui éprouvent de la difficulté dans le retour 
  à l'emploi. Les jeunes concernés sont également parrainés par un chef 
  d'entreprise ou un professionnel (cadre) exerçant en entreprise\; L'assoc
  iation possède un réseau d'entreprise. De ce fait\, un travail de résea
@@ -1695,7 +1695,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-823759@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270119T123000Z
 DTEND:20270119T143000Z
 SEQUENCE:0
@@ -1721,7 +1721,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-824077@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270120T070000Z
 DTEND:20270120T110000Z
 SEQUENCE:1
@@ -1753,7 +1753,7 @@ CATEGORIES:Forum
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-824385@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270120T120000Z
 DTEND:20270120T150000Z
 SEQUENCE:0
@@ -1792,7 +1792,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-827828@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270120T120000Z
 DTEND:20270120T150000Z
 SEQUENCE:0
@@ -1827,15 +1827,15 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-830788@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270120T120000Z
 DTEND:20270120T140000Z
-SEQUENCE:0
+SEQUENCE:1
 SUMMARY:Mes évènements emploi\, mes opportunités
 DESCRIPTION:Type : Atelier\nModalité : en physique\nOrganisé par : France
   Travail – Agence LILLE GRAND SUD\nPublics : Tout public\nObjectifs : S'
- informer\, Les outils du numérique\, Marché du travail\nBénéfices : Op
- portunité d'emploi\, Candidater sans se déplacer\nPlaces restantes : 40 
+ informer\, Les outils du numérique\, Marché du travail\nBénéfices : Ca
+ ndidater sans se déplacer\, Opportunité d'emploi\nPlaces restantes : 40 
  / 40\n\nAtelier de présentation des différents sites et outils de France
   Travail. Venez découvrir la plateforme Mes Évènements Emploi\, pour re
  ster informés sur les opportunités\, les recrutements\, les job dating 
@@ -1853,7 +1853,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-810520@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270122T123000Z
 DTEND:20270122T143000Z
 SEQUENCE:12
@@ -1888,7 +1888,7 @@ CATEGORIES:Forum
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-813561@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270122T123000Z
 DTEND:20270122T143000Z
 SEQUENCE:7
@@ -1897,7 +1897,7 @@ DESCRIPTION:Type : Forum\nModalité : en physique\nOrganisé par : France T
  ravail – Agence HEM\nPublics : Tout public\nObjectifs : Découverte sect
  eur / métier\, Recrutement\, Découverte formation\, Marché du travail\n
  Bénéfices : Rencontre recruteur\, Se diplômer\, Opportunité d'emploi\n
- Places restantes : 3 / 40\n\nVous êtes à la recherche d'un emploi\, d'un
+ Places restantes : 4 / 40\n\nVous êtes à la recherche d'un emploi\, d'un
  e formation ou d'une nouvelle opportunité professionnelle ? Venez découv
  rir les métiers et les nombreuses opportunités du transport et de la log
  istique ! Rendez-vous le vendredi 22 janvier 2027\, au siège de la Régio
@@ -1923,7 +1923,7 @@ CATEGORIES:Forum
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-810527@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270122T131500Z
 DTEND:20270122T150000Z
 SEQUENCE:5
@@ -1958,7 +1958,7 @@ CATEGORIES:Forum
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-810531@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270122T133000Z
 DTEND:20270122T153000Z
 SEQUENCE:4
@@ -1993,7 +1993,7 @@ CATEGORIES:Forum
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-813569@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270122T133000Z
 DTEND:20270122T150000Z
 SEQUENCE:5
@@ -2028,7 +2028,7 @@ CATEGORIES:Forum
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-813577@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270122T133000Z
 DTEND:20270122T153000Z
 SEQUENCE:2
@@ -2063,7 +2063,7 @@ CATEGORIES:Forum
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-809695@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270125T113000Z
 DTEND:20270125T153000Z
 SEQUENCE:11
@@ -2101,7 +2101,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-780934@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270126T114500Z
 DTEND:20270126T153000Z
 SEQUENCE:1
@@ -2128,7 +2128,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-814191@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270126T120000Z
 DTEND:20270126T140000Z
 SEQUENCE:7
@@ -2158,7 +2158,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-827832@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270127T120000Z
 DTEND:20270127T151500Z
 SEQUENCE:0
@@ -2188,7 +2188,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-830389@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270128T070000Z
 DTEND:20270128T090000Z
 SEQUENCE:0
@@ -2217,7 +2217,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-830397@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270128T083000Z
 DTEND:20270128T103000Z
 SEQUENCE:0
@@ -2248,7 +2248,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-822034@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270128T123000Z
 DTEND:20270128T153000Z
 SEQUENCE:0
@@ -2272,7 +2272,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-830686@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270201T120000Z
 DTEND:20270201T150000Z
 SEQUENCE:0
@@ -2295,7 +2295,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-829421@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270202T113000Z
 DTEND:20270202T153000Z
 SEQUENCE:0
@@ -2325,7 +2325,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-816362@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270204T080000Z
 DTEND:20270204T110000Z
 SEQUENCE:1
@@ -2334,7 +2334,7 @@ SUMMARY:Vitalliance recrute des auxiliaires de vie et des aides à domicile
 DESCRIPTION:Type : Job dating\nModalité : en physique\nOrganisé par : Fra
  nce Travail – Agence VILLENEUVE D'ASCQ\nPublics : Tout public\nObjectifs
   : Recrutement\nBénéfices : CDD\, Contrat en alternance\, CDI\nIntervena
- nts : VITALLIANCE\nPlaces restantes : 14 / 15\n\nVitalliance recherche des
+ nts : VITALLIANCE\nPlaces restantes : 13 / 15\n\nVitalliance recherche des
   auxiliaires de vie (h/f) et des aides à domicile pour les secteurs de Vi
  lleneuve d'Ascq\, Lille\, le Pévèle. Possibilité d'effectuer des contra
  ts en alternance. Temps plein ou temps partiel Missions : Assister les bé
@@ -2360,7 +2360,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-826382@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270208T120000Z
 DTEND:20270208T151500Z
 SEQUENCE:0
@@ -2387,7 +2387,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-825921@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270211T120000Z
 DTEND:20270211T160000Z
 SEQUENCE:0
@@ -2427,7 +2427,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-826171@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270211T123000Z
 DTEND:20270211T141500Z
 SEQUENCE:2
@@ -2462,7 +2462,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-818251@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270216T123000Z
 DTEND:20270216T150000Z
 SEQUENCE:1
@@ -2493,7 +2493,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-830845@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270218T073000Z
 DTEND:20270218T103000Z
 SEQUENCE:0
@@ -2514,7 +2514,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-818193@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270223T080000Z
 DTEND:20270223T110000Z
 SEQUENCE:1
@@ -2549,7 +2549,7 @@ CATEGORIES:Atelier
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-827669@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270223T080000Z
 DTEND:20270223T110000Z
 SEQUENCE:0
@@ -2581,7 +2581,7 @@ CATEGORIES:Réunion d'information
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-816364@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270304T080000Z
 DTEND:20270304T120000Z
 SEQUENCE:1
@@ -2616,7 +2616,7 @@ CATEGORIES:Job dating
 END:VEVENT
 BEGIN:VEVENT
 UID:mee-823467@agenda-insertion
-DTSTAMP:20261219T104741Z
+DTSTAMP:20261220T105140Z
 DTSTART:20270311T070000Z
 DTEND:20270311T100000Z
 SEQUENCE:0

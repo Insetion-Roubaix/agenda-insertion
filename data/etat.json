@@ -696,7 +696,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 24,
+    "places_prises": 23,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -933,7 +933,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 8,
+    "places_prises": 7,
     "places_total": 60,
     "publics": [
      "Tout public"
@@ -2057,7 +2057,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 2,
     "places_total": 6,
     "publics": [
      "Tout public"
@@ -2768,7 +2768,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 37,
+    "places_prises": 36,
     "places_total": 40,
     "publics": [
      "Tout public"
@@ -3580,17 +3580,17 @@
   },
   "mee:815939": {
    "cycle": "",
-   "empreinte": "1765f9fcdb2ca022",
-   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
+   "empreinte": "ed18bc2f19a4b24e",
+   "modifie_jusqu": "2026-12-27T11:51:40+01:00",
    "nouveau_jusqu": "2026-12-05T07:12:23+01:00",
-   "sequence": 8,
+   "sequence": 9,
    "snapshot": {
     "benefices": [
      "Temps complet",
      "Formation assurée",
      "CDI",
-     "Développement de compétences",
-     "Opportunité d'emploi"
+     "Opportunité d'emploi",
+     "Développement de compétences"
     ],
     "code_postal": "59650",
     "cycle": "",
@@ -3621,7 +3621,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 8,
+    "sequence": 9,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "RECRUTEMENT OUVERTURE RESTAURANT LA CÔTE & L'ARÊTE LESQUIN",
@@ -3774,7 +3774,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 2,
     "places_total": 15,
     "publics": [
      "Tout public"
@@ -4958,7 +4958,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 47,
+    "places_prises": 49,
     "places_total": 296,
     "publics": [
      "Débutant(e) accepté(e)",
@@ -5998,10 +5998,10 @@
   },
   "mee:823079": {
    "cycle": "",
-   "empreinte": "0816a4163d33bc3f",
-   "modifie_jusqu": "2026-12-24T12:41:54+01:00",
+   "empreinte": "389fb0ece3eb057e",
+   "modifie_jusqu": "2026-12-27T11:51:40+01:00",
    "nouveau_jusqu": "2026-12-17T08:00:08+01:00",
-   "sequence": 5,
+   "sequence": 6,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -6032,8 +6032,8 @@
     "operations": [
      "Vos futurs collaborateurs",
      "#TousMobilisés",
-     "Métiers de l Hôtellerie Restauration",
-     "Opération Transfrontalier"
+     "Opération Transfrontalier",
+     "Métiers de l Hôtellerie Restauration"
     ],
     "organisateur": "France Travail",
     "places_prises": 3,
@@ -6042,7 +6042,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 5,
+    "sequence": 6,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Rejoignez le restaurant CHEZ HAYET - Transfrontalier : Votre prochaine opportunité dans la restauration aux postes de Service / Bar (H/F)",
@@ -6149,10 +6149,10 @@
   },
   "mee:823395": {
    "cycle": "",
-   "empreinte": "ce3b8c166a57b6d8",
-   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
+   "empreinte": "ad1d045001684ec5",
+   "modifie_jusqu": "2026-12-27T11:51:40+01:00",
    "nouveau_jusqu": "2026-12-17T08:00:08+01:00",
-   "sequence": 3,
+   "sequence": 4,
    "snapshot": {
     "benefices": [],
     "code_postal": "59100",
@@ -6172,8 +6172,8 @@
     "modifie": true,
     "nouveau": false,
     "objectifs": [
-     "Découverte secteur / métier",
      "Se préparer",
+     "Découverte secteur / métier",
      "S'informer",
      "Découverte formation"
     ],
@@ -6185,7 +6185,7 @@
      "Jeunes"
     ],
     "raisons": [],
-    "sequence": 3,
+    "sequence": 4,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Réunion d'information NQT",
@@ -6893,10 +6893,10 @@
   },
   "mee:826527": {
    "cycle": "",
-   "empreinte": "d7861a58f7ed8dae",
-   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
+   "empreinte": "25612bd0fab185e8",
+   "modifie_jusqu": "2026-12-27T11:51:40+01:00",
    "nouveau_jusqu": "2026-12-21T23:42:57+01:00",
-   "sequence": 3,
+   "sequence": 4,
    "snapshot": {
     "benefices": [
      "Développement de compétences"
@@ -6925,12 +6925,12 @@
      "Découverte formation"
     ],
     "operations": [
-     "#TousEnImmersion",
      "#TousMobilisés",
+     "#TousEnImmersion",
      "1 jour, 1 formation"
     ],
     "organisateur": "France Travail",
-    "places_prises": 86,
+    "places_prises": 85,
     "places_total": 90,
     "publics": [
      "Pas de diplôme exigé",
@@ -6939,7 +6939,7 @@
      "Bénéficiaires RSA"
     ],
     "raisons": [],
-    "sequence": 3,
+    "sequence": 4,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Atelier IMMERSION FACILITEE",
@@ -7148,10 +7148,10 @@
   },
   "mee:827537": {
    "cycle": "",
-   "empreinte": "56698b8be606d035",
-   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
+   "empreinte": "a5d6546bcf1e6f37",
+   "modifie_jusqu": "2026-12-27T11:51:40+01:00",
    "nouveau_jusqu": "2026-12-23T02:14:05+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [],
     "code_postal": "59800",
@@ -7175,8 +7175,8 @@
      "Aides à l'emploi",
      "S'informer",
      "Recrutement",
-     "Marché du travail",
-     "Création d'entreprise"
+     "Création d'entreprise",
+     "Marché du travail"
     ],
     "operations": [],
     "organisateur": "France Travail",
@@ -7186,7 +7186,7 @@
      "Cadres"
     ],
     "raisons": [],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "RIC TREMPLIN CADRES",
@@ -7197,10 +7197,10 @@
   },
   "mee:827585": {
    "cycle": "",
-   "empreinte": "3970304070876a18",
-   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
+   "empreinte": "c8057e5032f6c7c1",
+   "modifie_jusqu": "2026-12-27T11:51:40+01:00",
    "nouveau_jusqu": "2026-12-23T02:14:05+01:00",
-   "sequence": 2,
+   "sequence": 3,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -7208,8 +7208,8 @@
      "Temps partiel",
      "Contrat saisonnier",
      "CDI",
-     "Opportunité d'emploi",
-     "Candidater sans se déplacer"
+     "Candidater sans se déplacer",
+     "Opportunité d'emploi"
     ],
     "code_postal": "59110",
     "cycle": "",
@@ -7247,7 +7247,7 @@
     "raisons": [
      "à distance uniquement"
     ],
-    "sequence": 2,
+    "sequence": 3,
     "source": "mee",
     "statut_tri": "ecarte",
     "titre": "Vous voulez travailler en Europe ? Venez découvrir le portail EURES",
@@ -7433,7 +7433,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 2,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -7570,7 +7570,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 10,
+    "places_prises": 11,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -7589,10 +7589,10 @@
   },
   "mee:827936": {
    "cycle": "",
-   "empreinte": "9e3a52bdbee114cc",
-   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
+   "empreinte": "b543921852e4a3e2",
+   "modifie_jusqu": "2026-12-27T11:51:40+01:00",
    "nouveau_jusqu": "2026-12-23T02:14:05+01:00",
-   "sequence": 3,
+   "sequence": 4,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur"
@@ -7614,8 +7614,8 @@
     "modifie": true,
     "nouveau": true,
     "objectifs": [
-     "Découverte secteur / métier",
      "Se préparer",
+     "Découverte secteur / métier",
      "Aides à l'emploi",
      "S'informer"
     ],
@@ -7629,7 +7629,7 @@
      "Jeunes"
     ],
     "raisons": [],
-    "sequence": 3,
+    "sequence": 4,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "NQT : Nos quartiers ont du talent !!",
@@ -8540,10 +8540,10 @@
   },
   "mee:830769": {
    "cycle": "",
-   "empreinte": "d9b33ad0ed305813",
-   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
+   "empreinte": "34a08287c0cfb9e7",
+   "modifie_jusqu": "2026-12-27T11:51:40+01:00",
    "nouveau_jusqu": "2026-12-25T12:21:16+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [
      "Développement de compétences"
@@ -8572,8 +8572,8 @@
      "Découverte formation"
     ],
     "operations": [
-     "#TousEnImmersion",
      "#TousMobilisés",
+     "#TousEnImmersion",
      "1 jour, 1 formation"
     ],
     "organisateur": "France Travail",
@@ -8586,7 +8586,7 @@
      "Bénéficiaires RSA"
     ],
     "raisons": [],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Atelier IMMERSION FACILITEE",
@@ -8597,14 +8597,14 @@
   },
   "mee:830788": {
    "cycle": "",
-   "empreinte": "9012d9255b8c67c8",
-   "modifie_jusqu": "2026-12-18T12:21:16+01:00",
+   "empreinte": "5ba8bc9e8069b758",
+   "modifie_jusqu": "2026-12-27T11:51:40+01:00",
    "nouveau_jusqu": "2026-12-25T12:21:16+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [
-     "Opportunité d'emploi",
-     "Candidater sans se déplacer"
+     "Candidater sans se déplacer",
+     "Opportunité d'emploi"
     ],
     "code_postal": "59000",
     "cycle": "",
@@ -8620,7 +8620,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": true,
     "objectifs": [
      "S'informer",
@@ -8637,7 +8637,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 0,
+    "sequence": 1,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Mes évènements emploi, mes opportunités",
