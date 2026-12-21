@@ -79,7 +79,7 @@
      "Métiers de la culture et du spectacle"
     ],
     "organisateur": "France Travail",
-    "places_prises": 9,
+    "places_prises": 8,
     "places_total": 100,
     "publics": [
      "Professionnels du spectacle"
@@ -851,57 +851,6 @@
     "ville": "Roubaix"
    }
   },
-  "mee:784010": {
-   "cycle": "",
-   "empreinte": "4aaf6c32febcc154",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
-   "nouveau_jusqu": "2026-11-05T17:52:23+01:00",
-   "sequence": 2,
-   "snapshot": {
-    "benefices": [
-     "Opportunité d'emploi"
-    ],
-    "code_postal": "59250",
-    "cycle": "",
-    "debut": "2026-12-14T08:00:00+01:00",
-    "deroulement": "Une demi-journée dans votre agence sous forme d'échanges participatifs.",
-    "description": "Faîtes le point sur votre situation, votre parcours et vos besoins. Prenez conscience de votre expérience et de vos compétences, pour valoriser vos atouts auprès des entreprises. Découvrez : - Les informations sur le marché du travail local ; - Les services et les outils pour booster votre retour à l'emploi.",
-    "etablissement": "Agence HALLUIN",
-    "fin": "2026-12-14T12:00:00+01:00",
-    "id_source": "784010",
-    "intervenants": [],
-    "latitude": 50.77022933959961,
-    "longitude": 3.124099016189575,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": true,
-    "nouveau": false,
-    "objectifs": [
-     "S'informer",
-     "Marché du travail"
-    ],
-    "operations": [
-     "Mobilisation 50 ans et plus"
-    ],
-    "organisateur": "France Travail",
-    "places_prises": 8,
-    "places_total": 18,
-    "publics": [
-     "Séniors"
-    ],
-    "raisons": [
-     "ville écartée : Halluin"
-    ],
-    "sequence": 2,
-    "source": "mee",
-    "statut_tri": "ecarte",
-    "titre": "Atelier Sénior 360",
-    "type": "Atelier",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/784010",
-    "ville": "Halluin"
-   }
-  },
   "mee:786366": {
    "cycle": "",
    "empreinte": "8f5b62a9223ab7c6",
@@ -1025,7 +974,7 @@
      "La semaine du handicap"
     ],
     "organisateur": "Cap Emploi",
-    "places_prises": 5,
+    "places_prises": 4,
     "places_total": 10,
     "publics": [
      "Personnes en situation de handicap"
@@ -1828,10 +1777,10 @@
   },
   "mee:809695": {
    "cycle": "",
-   "empreinte": "062b45f408543360",
-   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
+   "empreinte": "1bac158b7c078646",
+   "modifie_jusqu": "2026-12-28T14:00:12+01:00",
    "nouveau_jusqu": "2026-11-27T07:18:14+01:00",
-   "sequence": 11,
+   "sequence": 12,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -1861,20 +1810,20 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 80,
+    "places_prises": 81,
     "places_total": 85,
     "publics": [
      "Résidents en quartier prioritaire de la ville",
      "Public insertion par activité économique",
-     "Tout public",
      "Public placé sous Main de justice",
+     "Tout public",
      "Séniors",
      "Personnes en situation de handicap",
      "Jeunes",
      "Bénéficiaires RSA"
     ],
     "raisons": [],
-    "sequence": 11,
+    "sequence": 12,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Recrutement Bâtiment, manutention et nettoyage spécial clauses sociales",
@@ -2164,10 +2113,10 @@
   },
   "mee:810520": {
    "cycle": "",
-   "empreinte": "646ad986538c307c",
-   "modifie_jusqu": "2026-12-24T12:41:54+01:00",
+   "empreinte": "cda37d4a7ba0860d",
+   "modifie_jusqu": "2026-12-28T14:00:12+01:00",
    "nouveau_jusqu": "2026-11-28T07:06:20+01:00",
-   "sequence": 12,
+   "sequence": 13,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
@@ -2177,7 +2126,7 @@
     "code_postal": "59000",
     "cycle": "",
     "debut": "2027-01-22T13:30:00+01:00",
-    "deroulement": "Rencontres avec les organismes de formation et les entreprises en fonction du besoin identifié.",
+    "deroulement": "Rencontres avec les organismes de formation et les entreprises en fonction du besoin identifié. Main forte, Kéolis Nord, Wattrelos organisation logistic fulfilm, LCC, SNCF, SARL flash Express, Byjoway, ESEM, Transport Location service solutions, Transport Load, etc...",
     "description": "Vous êtes à la recherche d'un emploi, d'une formation ou d'une nouvelle opportunité professionnelle ? Venez découvrir les métiers et les nombreuses opportunités du transport et de la logistique ! Rendez-vous le vendredi 22 janvier 2027, au siège de la Région Hauts-de-France, pour un événement dédié à votre avenir professionnel. Au programme : un job dating avec plus de 20 entreprises du secteur qui recrutent, des rencontres privilégiées avec des recruteurs et la possibilité d'échanger avec des organismes de formation pour découvrir les parcours permettant d'accéder à ces métiers. Que vous soyez expérimenté, en reconversion professionnelle ou simplement curieux de découvrir ce secteur dynamique, cet événement est fait pour vous ! Venez avec votre CV, votre motivation et saisissez l'opportunité de donner un nouvel élan à votre carrière !",
     "etablissement": "Agence HEM",
     "fin": "2027-01-22T15:30:00+01:00",
@@ -2200,13 +2149,13 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 67,
+    "places_prises": 68,
     "places_total": 110,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 12,
+    "sequence": 13,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Les talents du transport et de la Logistique - Job dating",
@@ -2217,10 +2166,10 @@
   },
   "mee:810527": {
    "cycle": "",
-   "empreinte": "76e27ca6eb3ea660",
-   "modifie_jusqu": "2026-12-24T12:41:54+01:00",
+   "empreinte": "e96099a3d1b9eaa6",
+   "modifie_jusqu": "2026-12-28T14:00:12+01:00",
    "nouveau_jusqu": "2026-11-28T07:06:20+01:00",
-   "sequence": 5,
+   "sequence": 6,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
@@ -2230,7 +2179,7 @@
     "code_postal": "59000",
     "cycle": "",
     "debut": "2027-01-22T14:15:00+01:00",
-    "deroulement": "Rencontres avec les organismes de formation et les entreprises en fonction du besoin identifié.",
+    "deroulement": "Rencontres avec les organismes de formation et les entreprises en fonction du besoin identifié. Main forte, Kéolis Nord, Wattrelos organisation logistic fulfilm, LCC, SNCF, SARL flash Express, Byjoway, ESEM, Transport Location service solutions, Transport Load, etc...",
     "description": "Vous êtes à la recherche d'un emploi, d'une formation ou d'une nouvelle opportunité professionnelle ? Venez découvrir les métiers et les nombreuses opportunités du transport et de la logistique ! Rendez-vous le vendredi 22 janvier 2027, au siège de la Région Hauts-de-France, pour un événement dédié à votre avenir professionnel. Au programme : un job dating avec plus de 20 entreprises du secteur qui recrutent, des rencontres privilégiées avec des recruteurs et la possibilité d'échanger avec des organismes de formation pour découvrir les parcours permettant d'accéder à ces métiers. Que vous soyez expérimenté, en reconversion professionnelle ou simplement curieux de découvrir ce secteur dynamique, cet événement est fait pour vous ! Venez avec votre CV, votre motivation et saisissez l'opportunité de donner un nouvel élan à votre carrière !",
     "etablissement": "Agence HEM",
     "fin": "2027-01-22T16:00:00+01:00",
@@ -2259,7 +2208,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 5,
+    "sequence": 6,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Les talents du transport et de la Logistique - Job dating",
@@ -2270,10 +2219,10 @@
   },
   "mee:810531": {
    "cycle": "",
-   "empreinte": "411a110870aa3e42",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
+   "empreinte": "d7bb1068d0924434",
+   "modifie_jusqu": "2026-12-28T14:00:12+01:00",
    "nouveau_jusqu": "2026-11-28T07:06:20+01:00",
-   "sequence": 4,
+   "sequence": 5,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
@@ -2283,7 +2232,7 @@
     "code_postal": "59000",
     "cycle": "",
     "debut": "2027-01-22T14:30:00+01:00",
-    "deroulement": "Rencontres avec les organismes de formation et les entreprises en fonction du besoin identifié.",
+    "deroulement": "Rencontres avec les organismes de formation et les entreprises en fonction du besoin identifié. Main forte, Kéolis Nord, Wattrelos organisation logistic fulfilm, LCC, SNCF, SARL flash Express, Byjoway, ESEM, Transport Location service solutions, Transport Load, etc...",
     "description": "Vous êtes à la recherche d'un emploi, d'une formation ou d'une nouvelle opportunité professionnelle ? Venez découvrir les métiers et les nombreuses opportunités du transport et de la logistique ! Rendez-vous le vendredi 22 janvier 2027, au siège de la Région Hauts-de-France, pour un événement dédié à votre avenir professionnel. Au programme : un job dating avec plus de 20 entreprises du secteur qui recrutent, des rencontres privilégiées avec des recruteurs et la possibilité d'échanger avec des organismes de formation pour découvrir les parcours permettant d'accéder à ces métiers. Que vous soyez expérimenté, en reconversion professionnelle ou simplement curieux de découvrir ce secteur dynamique, cet événement est fait pour vous ! Venez avec votre CV, votre motivation et saisissez l'opportunité de donner un nouvel élan à votre carrière !",
     "etablissement": "Agence HEM",
     "fin": "2027-01-22T16:30:00+01:00",
@@ -2294,7 +2243,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": false,
     "objectifs": [
      "Découverte secteur / métier",
@@ -2312,7 +2261,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 4,
+    "sequence": 5,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Les talents du transport et de la Logistique - Job dating",
@@ -2485,10 +2434,10 @@
   },
   "mee:812265": {
    "cycle": "",
-   "empreinte": "4122364fbb464aa7",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
+   "empreinte": "5a286dddd8419c9f",
+   "modifie_jusqu": "2026-12-28T14:00:12+01:00",
    "nouveau_jusqu": "2026-12-02T07:11:07+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -2511,20 +2460,20 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": false,
     "objectifs": [
      "Recrutement"
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 14,
-    "places_total": 15,
+    "places_prises": 15,
+    "places_total": 20,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Vitalliance recrute des auxiliaires de vie et des aides à domicile (h/f)",
@@ -2732,10 +2681,10 @@
   },
   "mee:813561": {
    "cycle": "",
-   "empreinte": "c48e2a6bd1c5137f",
-   "modifie_jusqu": "2026-12-24T12:41:54+01:00",
+   "empreinte": "abb5604458a130a3",
+   "modifie_jusqu": "2026-12-28T14:00:12+01:00",
    "nouveau_jusqu": "2026-12-03T07:09:06+01:00",
-   "sequence": 7,
+   "sequence": 8,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
@@ -2745,7 +2694,7 @@
     "code_postal": "59000",
     "cycle": "",
     "debut": "2027-01-22T13:30:00+01:00",
-    "deroulement": "Rencontres avec les organismes de formation et les entreprises en fonction du besoin identifié.",
+    "deroulement": "Rencontres avec les organismes de formation et les entreprises en fonction du besoin identifié. - AFPA, ASSIFEP, PROMOTRANS, AFTRAL, GEIQ Transport Marchandises, GEIQ Transport Voyageurs, GRETA de Lille",
     "description": "Vous êtes à la recherche d'un emploi, d'une formation ou d'une nouvelle opportunité professionnelle ? Venez découvrir les métiers et les nombreuses opportunités du transport et de la logistique ! Rendez-vous le vendredi 22 janvier 2027, au siège de la Région Hauts-de-France, pour un événement dédié à votre avenir professionnel. Au programme : un job dating avec plus de 20 entreprises du secteur qui recrutent, des rencontres privilégiées avec des recruteurs et la possibilité d'échanger avec des organismes de formation pour découvrir les parcours permettant d'accéder à ces métiers. Que vous soyez expérimenté, en reconversion professionnelle ou simplement curieux de découvrir ce secteur dynamique, cet événement est fait pour vous ! Venez avec votre CV, votre motivation et saisissez l'opportunité de donner un nouvel élan à votre carrière !",
     "etablissement": "Agence HEM",
     "fin": "2027-01-22T15:30:00+01:00",
@@ -2768,13 +2717,13 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 36,
+    "places_prises": 38,
     "places_total": 40,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 7,
+    "sequence": 8,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Les talents du transport et de la Logistique - Formation",
@@ -2785,10 +2734,10 @@
   },
   "mee:813569": {
    "cycle": "",
-   "empreinte": "21830c8b60eed6cc",
-   "modifie_jusqu": "2026-12-24T12:41:54+01:00",
+   "empreinte": "1897b38e7185b628",
+   "modifie_jusqu": "2026-12-28T14:00:12+01:00",
    "nouveau_jusqu": "2026-12-03T07:09:06+01:00",
-   "sequence": 5,
+   "sequence": 6,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
@@ -2798,7 +2747,7 @@
     "code_postal": "59000",
     "cycle": "",
     "debut": "2027-01-22T14:30:00+01:00",
-    "deroulement": "Rencontres avec les organismes de formation et les entreprises en fonction du besoin identifié.",
+    "deroulement": "Rencontres avec les organismes de formation et les entreprises en fonction du besoin identifié. - AFPA, ASSIFEP, PROMOTRANS, AFTRAL, GEIQ Transport Marchandises, GEIQ Transport Voyageurs, GRETA de Lille",
     "description": "Vous êtes à la recherche d'un emploi, d'une formation ou d'une nouvelle opportunité professionnelle ? Venez découvrir les métiers et les nombreuses opportunités du transport et de la logistique ! Rendez-vous le vendredi 22 janvier 2027, au siège de la Région Hauts-de-France, pour un événement dédié à votre avenir professionnel. Au programme : un job dating avec plus de 20 entreprises du secteur qui recrutent, des rencontres privilégiées avec des recruteurs et la possibilité d'échanger avec des organismes de formation pour découvrir les parcours permettant d'accéder à ces métiers. Que vous soyez expérimenté, en reconversion professionnelle ou simplement curieux de découvrir ce secteur dynamique, cet événement est fait pour vous ! Venez avec votre CV, votre motivation et saisissez l'opportunité de donner un nouvel élan à votre carrière !",
     "etablissement": "Agence HEM",
     "fin": "2027-01-22T16:00:00+01:00",
@@ -2827,7 +2776,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 5,
+    "sequence": 6,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Les talents du transport et de la Logistique - Formation",
@@ -2838,10 +2787,10 @@
   },
   "mee:813577": {
    "cycle": "",
-   "empreinte": "f2c5c97e32240dd6",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
+   "empreinte": "1364ac22b56fb83c",
+   "modifie_jusqu": "2026-12-28T14:00:12+01:00",
    "nouveau_jusqu": "2026-12-03T07:09:06+01:00",
-   "sequence": 2,
+   "sequence": 3,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
@@ -2851,7 +2800,7 @@
     "code_postal": "59000",
     "cycle": "",
     "debut": "2027-01-22T14:30:00+01:00",
-    "deroulement": "Rencontres avec les organismes de formation et les entreprises en fonction du besoin identifié.",
+    "deroulement": "Rencontres avec les organismes de formation et les entreprises en fonction du besoin identifié. - AFPA, ASSIFEP, PROMOTRANS, AFTRAL, GEIQ Transport Marchandises, GEIQ Transport Voyageurs, GRETA de Lille",
     "description": "Vous êtes à la recherche d'un emploi, d'une formation ou d'une nouvelle opportunité professionnelle ? Venez découvrir les métiers et les nombreuses opportunités du transport et de la logistique ! Rendez-vous le vendredi 22 janvier 2027, au siège de la Région Hauts-de-France, pour un événement dédié à votre avenir professionnel. Au programme : un job dating avec plus de 20 entreprises du secteur qui recrutent, des rencontres privilégiées avec des recruteurs et la possibilité d'échanger avec des organismes de formation pour découvrir les parcours permettant d'accéder à ces métiers. Que vous soyez expérimenté, en reconversion professionnelle ou simplement curieux de découvrir ce secteur dynamique, cet événement est fait pour vous ! Venez avec votre CV, votre motivation et saisissez l'opportunité de donner un nouvel élan à votre carrière !",
     "etablissement": "Agence HEM",
     "fin": "2027-01-22T16:30:00+01:00",
@@ -2862,7 +2811,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": false,
     "objectifs": [
      "Découverte secteur / métier",
@@ -2874,13 +2823,13 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 5,
     "places_total": 50,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 2,
+    "sequence": 3,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Les talents du transport et de la Logistique - Formation",
@@ -3097,52 +3046,6 @@
     "type": "Job dating",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/814494",
     "ville": "Fretin"
-   }
-  },
-  "mee:814500": {
-   "cycle": "",
-   "empreinte": "2739572990ed9584",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
-   "nouveau_jusqu": "2026-12-04T07:15:01+01:00",
-   "sequence": 2,
-   "snapshot": {
-    "benefices": [],
-    "code_postal": "59110",
-    "cycle": "",
-    "debut": "2026-12-14T09:00:00+01:00",
-    "deroulement": "Au programme : - Choisir le bon réseau social ; - Lancer votre page entreprise ; - Préparer en quelques secondes les éléments clés avec l'IA.",
-    "description": "Au cours de ce webinaire, le coach Google vous expliquera l'utilité des réseaux sociaux pour l'augmentation de votre visibilité. Vous pourrez : - Comprendre les codes de chaque plateforme - apprendre à créer vos premiers profils afin de lancer correctement votre présence en ligne Venez vous informer et poser directement vos questions à notre coach pour améliorer votre communication",
-    "etablissement": "Agence LA MADELEINE",
-    "fin": "2026-12-14T11:00:00+01:00",
-    "id_source": "814500",
-    "intervenants": [],
-    "latitude": 50.64491271972656,
-    "longitude": 3.072129964828491,
-    "modalites": [
-     "à distance"
-    ],
-    "modifie": true,
-    "nouveau": false,
-    "objectifs": [
-     "S'informer"
-    ],
-    "operations": [],
-    "organisateur": "France Travail",
-    "places_prises": 40,
-    "places_total": 40,
-    "publics": [
-     "Professionnels du spectacle"
-    ],
-    "raisons": [
-     "à distance uniquement"
-    ],
-    "sequence": 2,
-    "source": "mee",
-    "statut_tri": "ecarte",
-    "titre": "Webinaire Google ateliers numériques X France Travail équipes spectacle : Je lance ma présence en ligne sur les réseaux sociaux",
-    "type": "Réunion d'information",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/814500",
-    "ville": "La Madeleine"
    }
   },
   "mee:814510": {
@@ -3580,17 +3483,17 @@
   },
   "mee:815939": {
    "cycle": "",
-   "empreinte": "ed18bc2f19a4b24e",
-   "modifie_jusqu": "2026-12-27T11:51:40+01:00",
+   "empreinte": "1765f9fcdb2ca022",
+   "modifie_jusqu": "2026-12-28T14:00:12+01:00",
    "nouveau_jusqu": "2026-12-05T07:12:23+01:00",
-   "sequence": 9,
+   "sequence": 10,
    "snapshot": {
     "benefices": [
      "Temps complet",
      "Formation assurée",
      "CDI",
-     "Opportunité d'emploi",
-     "Développement de compétences"
+     "Développement de compétences",
+     "Opportunité d'emploi"
     ],
     "code_postal": "59650",
     "cycle": "",
@@ -3615,13 +3518,13 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 29,
+    "places_prises": 30,
     "places_total": 30,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 9,
+    "sequence": 10,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "RECRUTEMENT OUVERTURE RESTAURANT LA CÔTE & L'ARÊTE LESQUIN",
@@ -4080,7 +3983,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 10,
+    "places_prises": 26,
     "places_total": 40,
     "publics": [
      "Tout public"
@@ -4375,7 +4278,7 @@
      "Métiers de la culture et du spectacle"
     ],
     "organisateur": "France Travail",
-    "places_prises": 9,
+    "places_prises": 10,
     "places_total": 30,
     "publics": [
      "Professionnels du spectacle"
@@ -4958,7 +4861,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 49,
+    "places_prises": 50,
     "places_total": 296,
     "publics": [
      "Débutant(e) accepté(e)",
@@ -5020,65 +4923,6 @@
     "type": "Atelier",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/820016",
     "ville": "Tourcoing"
-   }
-  },
-  "mee:821438": {
-   "cycle": "",
-   "empreinte": "9dbbf84f8aeed3be",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
-   "nouveau_jusqu": "2026-12-15T07:14:31+01:00",
-   "sequence": 3,
-   "snapshot": {
-    "benefices": [
-     "CDD",
-     "Temps complet",
-     "Rencontre recruteur",
-     "Opportunité d'emploi"
-    ],
-    "code_postal": "59150",
-    "cycle": "",
-    "debut": "2026-12-14T09:30:00+01:00",
-    "deroulement": "ADEQUAT vous présentera le poste et les conditions d'emploi. Vous serez ensuite reçu en entretien individuel. Pensez à ramener votre CV en papier , à jour Aucun retard ne sera accepté après 10H30",
-    "description": "Venez rencontrer l'agence ADEQUAT, qui vous propose plusieurs opportunités de postes au sein de plusieurs entreprises des secteurs de Wattrelos et Hem: Jules - Préparation de commandes / contrôle qualité Logg Leers : préparation de commandes / emballage / manutention La Redoute : Cariste CACES 6 Voici les postes disponibles : Caristes Préparateurs de commandes (H/F) Emballeurs (H/F) Manutentionnaires (H/F) Contrôle qualité (H/F)",
-    "etablissement": "Agence WATTRELOS",
-    "fin": "2026-12-14T12:00:00+01:00",
-    "id_source": "821438",
-    "intervenants": [
-     "INSIDE STAFFING BY ADEQUAT 156"
-    ],
-    "latitude": 50.691585540771484,
-    "longitude": 3.2323689460754395,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": true,
-    "nouveau": true,
-    "objectifs": [
-     "Recrutement",
-     "Marché du travail"
-    ],
-    "operations": [
-     "Métiers du commerce",
-     "Vos futurs collaborateurs",
-     "Métiers du transport et de la logistique",
-     "INTERIM",
-     "Métiers du textile - de la mode et du luxe",
-     "1 jour, 1 formation"
-    ],
-    "organisateur": "France Travail",
-    "places_prises": 32,
-    "places_total": 35,
-    "publics": [
-     "Tout public"
-    ],
-    "raisons": [],
-    "sequence": 3,
-    "source": "mee",
-    "statut_tri": "retenu",
-    "titre": "Recrutement Logistique ADEQUAT - Wattrelos / HEM - Jules - Logg Leers- Mondial RELAY",
-    "type": "Job dating",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/821438",
-    "ville": "Wattrelos"
    }
   },
   "mee:821630": {
@@ -5210,7 +5054,7 @@
      "Parcours d intégration"
     ],
     "organisateur": "France Travail",
-    "places_prises": 5,
+    "places_prises": 6,
     "places_total": 12,
     "publics": [
      "Etrangers Primo Arrivants",
@@ -5542,7 +5386,7 @@
      "Uniques"
     ],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 3,
     "places_total": 12,
     "publics": [
      "Personnes en situation de handicap"
@@ -5608,14 +5452,14 @@
   },
   "mee:822382": {
    "cycle": "",
-   "empreinte": "a7d8ddbda387d534",
-   "modifie_jusqu": "2026-12-25T12:21:16+01:00",
+   "empreinte": "c3b0f230108b51be",
+   "modifie_jusqu": "2026-12-28T14:00:12+01:00",
    "nouveau_jusqu": "2026-12-16T07:53:04+01:00",
-   "sequence": 4,
+   "sequence": 5,
    "snapshot": {
     "benefices": [
-     "Opportunité d'emploi",
-     "Candidater sans se déplacer"
+     "Candidater sans se déplacer",
+     "Opportunité d'emploi"
     ],
     "code_postal": "59150",
     "cycle": "",
@@ -5641,7 +5485,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 5,
+    "places_prises": 6,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -5649,7 +5493,7 @@
     "raisons": [
      "à distance uniquement"
     ],
-    "sequence": 4,
+    "sequence": 5,
     "source": "mee",
     "statut_tri": "ecarte",
     "titre": "Organisations des démarches : tout savoir pour mieux les renseigner !",
@@ -5839,7 +5683,7 @@
      "Du Stade vers l'Emploi"
     ],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 5,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -6036,7 +5880,7 @@
      "Métiers de l Hôtellerie Restauration"
     ],
     "organisateur": "France Travail",
-    "places_prises": 3,
+    "places_prises": 9,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -6083,7 +5927,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 25,
+    "places_prises": 27,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -6269,7 +6113,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 5,
+    "places_prises": 6,
     "places_total": 15,
     "publics": [
      "Tout public"
@@ -6317,7 +6161,7 @@
      "IA pour Tous"
     ],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 6,
     "places_total": 10,
     "publics": [
      "Débutant(e) accepté(e)"
@@ -6421,7 +6265,7 @@
      "Métiers du Prendre soin"
     ],
     "organisateur": "France Travail",
-    "places_prises": 10,
+    "places_prises": 11,
     "places_total": 70,
     "publics": [
      "Tout public"
@@ -6732,7 +6576,7 @@
     ],
     "operations": [],
     "organisateur": "Conseil départemental du Nord (59)",
-    "places_prises": 5,
+    "places_prises": 6,
     "places_total": 20,
     "publics": [
      "Débutant(e) accepté(e)",
@@ -6799,10 +6643,10 @@
   },
   "mee:826171": {
    "cycle": "",
-   "empreinte": "a96ac17c1d4197fb",
-   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
+   "empreinte": "d3bb8db105edd1f4",
+   "modifie_jusqu": "2026-12-28T14:00:12+01:00",
    "nouveau_jusqu": "2026-12-21T23:42:57+01:00",
-   "sequence": 2,
+   "sequence": 3,
    "snapshot": {
     "benefices": [],
     "code_postal": "59110",
@@ -6822,8 +6666,8 @@
     "modifie": true,
     "nouveau": true,
     "objectifs": [
-     "S'informer",
-     "Recrutement sans CV"
+     "Recrutement sans CV",
+     "S'informer"
     ],
     "operations": [
      "Méthode de Recrutement par Simulation"
@@ -6836,7 +6680,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 2,
+    "sequence": 3,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Découvrir la méthode de recrutement par simulation (MRS) pour élargir vos opportunités d'emploi",
@@ -6930,7 +6774,7 @@
      "1 jour, 1 formation"
     ],
     "organisateur": "France Travail",
-    "places_prises": 85,
+    "places_prises": 79,
     "places_total": 90,
     "publics": [
      "Pas de diplôme exigé",
@@ -6981,7 +6825,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 6,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -7029,7 +6873,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 1,
     "places_total": 9,
     "publics": [
      "Tout public"
@@ -7197,10 +7041,10 @@
   },
   "mee:827585": {
    "cycle": "",
-   "empreinte": "c8057e5032f6c7c1",
-   "modifie_jusqu": "2026-12-27T11:51:40+01:00",
+   "empreinte": "3970304070876a18",
+   "modifie_jusqu": "2026-12-28T14:00:12+01:00",
    "nouveau_jusqu": "2026-12-23T02:14:05+01:00",
-   "sequence": 3,
+   "sequence": 4,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -7208,8 +7052,8 @@
      "Temps partiel",
      "Contrat saisonnier",
      "CDI",
-     "Candidater sans se déplacer",
-     "Opportunité d'emploi"
+     "Opportunité d'emploi",
+     "Candidater sans se déplacer"
     ],
     "code_postal": "59110",
     "cycle": "",
@@ -7239,7 +7083,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 5,
+    "places_prises": 6,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -7247,7 +7091,7 @@
     "raisons": [
      "à distance uniquement"
     ],
-    "sequence": 3,
+    "sequence": 4,
     "source": "mee",
     "statut_tri": "ecarte",
     "titre": "Vous voulez travailler en Europe ? Venez découvrir le portail EURES",
@@ -7403,6 +7247,52 @@
     "ville": "La Madeleine"
    }
   },
+  "mee:827788": {
+   "cycle": "",
+   "empreinte": "09150d16552477c4",
+   "modifie_jusqu": "2026-12-21T14:00:12+01:00",
+   "nouveau_jusqu": "2026-12-28T14:00:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59800",
+    "cycle": "",
+    "debut": "2027-01-08T08:30:00+01:00",
+    "deroulement": "Nous vous proposons une appropriation de l'immersion facilitée lors d'un atelier collectif .",
+    "description": "Nous vous proposons de découvrir la plateforme immersion facilitée en 30 minutes. Avec Immersion Facilitée, trouvez un métier à tester, entrez en relation immédiatement avec une entreprise accueillante, remplissez une demande de convention et obtenez une réponse en un temps record !",
+    "etablissement": "Agence LILLE VAUCANSON",
+    "fin": "2027-01-08T10:00:00+01:00",
+    "id_source": "827788",
+    "intervenants": [],
+    "latitude": 50.629539489746094,
+    "longitude": 3.0941009521484375,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "S'informer"
+    ],
+    "operations": [
+     "#TousEnImmersion"
+    ],
+    "organisateur": "France Travail",
+    "places_prises": 2,
+    "places_total": 15,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "30 minutes pour découvrir le site Immersion facilitée",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/827788",
+    "ville": "Lille"
+   }
+  },
   "mee:827821": {
    "cycle": "",
    "empreinte": "09ef1193369bbfe0",
@@ -7523,7 +7413,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 1,
     "places_total": 18,
     "publics": [
      "Tout public"
@@ -7570,7 +7460,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 11,
+    "places_prises": 14,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -7589,10 +7479,10 @@
   },
   "mee:827936": {
    "cycle": "",
-   "empreinte": "b543921852e4a3e2",
-   "modifie_jusqu": "2026-12-27T11:51:40+01:00",
+   "empreinte": "9e3a52bdbee114cc",
+   "modifie_jusqu": "2026-12-28T14:00:12+01:00",
    "nouveau_jusqu": "2026-12-23T02:14:05+01:00",
-   "sequence": 4,
+   "sequence": 5,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur"
@@ -7614,8 +7504,8 @@
     "modifie": true,
     "nouveau": true,
     "objectifs": [
-     "Se préparer",
      "Découverte secteur / métier",
+     "Se préparer",
      "Aides à l'emploi",
      "S'informer"
     ],
@@ -7629,7 +7519,7 @@
      "Jeunes"
     ],
     "raisons": [],
-    "sequence": 4,
+    "sequence": 5,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "NQT : Nos quartiers ont du talent !!",
@@ -7775,7 +7665,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 9,
+    "places_prises": 11,
     "places_total": 17,
     "publics": [
      "Tout public"
@@ -7823,7 +7713,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 5,
+    "places_prises": 6,
     "places_total": 30,
     "publics": [
      "Public insertion par activité économique",
@@ -7876,7 +7766,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 15,
+    "places_prises": 17,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -8205,7 +8095,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 6,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -8297,7 +8187,7 @@
      "HANDISCUTER"
     ],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 3,
     "places_total": 15,
     "publics": [
      "Personnes en situation de handicap"
@@ -8675,7 +8565,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 1,
     "places_total": 25,
     "publics": [
      "Séniors"
@@ -8688,6 +8578,242 @@
     "type": "Réunion d'information",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/830845",
     "ville": "La Madeleine"
+   }
+  },
+  "mee:831744": {
+   "cycle": "",
+   "empreinte": "5c74c39fb8bb1ea7",
+   "modifie_jusqu": "2026-12-21T14:00:12+01:00",
+   "nouveau_jusqu": "2026-12-28T14:00:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59160",
+    "cycle": "",
+    "debut": "2027-01-15T08:30:00+01:00",
+    "deroulement": "Au sein de l'agence France Travail de Lomme: - présentation de la méthode de recrutement par simulation - présentation des recrutements en cours et à venir via cette méthode - questions / réponses - inscription sur des recrutements en cours / création d'une alerte sur ces recrutements",
+    "description": "Développée par France Travail, la Méthode de recrutement par simulation (MRS) propose d'aborder le recrutement de façon innovante, sans tenir compte de l'expérience et du niveau de diplôme du candidat. - La MRS donne sa chance à tout le monde - Élargissement des perspectives professionnelles : la MRS vous permet d'accéder à des métiers ou des secteurs auxquels vous n'avez pas accès dans les procédures classiques de recrutement. - Une méthode de recrutement objective : la MRS permet une sélection sur des critères mesurables identiques pour tous, donc équitables et transparents. - Un accès direct au poste ou à une formation qualifiante préalable à l'embauche.",
+    "etablissement": "Agence La Halle Lille Métropole",
+    "fin": "2027-01-15T10:15:00+01:00",
+    "id_source": "831744",
+    "intervenants": [],
+    "latitude": 50.645076751708984,
+    "longitude": 2.9975180625915527,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Recrutement sans CV",
+     "S'informer"
+    ],
+    "operations": [
+     "Méthode de Recrutement par Simulation"
+    ],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 15,
+    "publics": [
+     "Pas de diplôme exigé",
+     "Débutant(e) accepté(e)",
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Découvrir la méthode de recrutement par simulation (MRS) pour élargir vos opportunités d'emploi",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/831744",
+    "ville": "Lille"
+   }
+  },
+  "mee:831751": {
+   "cycle": "",
+   "empreinte": "a9e1c9421468b2d7",
+   "modifie_jusqu": "2026-12-21T14:00:12+01:00",
+   "nouveau_jusqu": "2026-12-28T14:00:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59160",
+    "cycle": "",
+    "debut": "2027-02-12T08:30:00+01:00",
+    "deroulement": "Au sein de l'agence France Travail de Lomme: - présentation de la méthode de recrutement par simulation - présentation des recrutements en cours et à venir via cette méthode - questions / réponses - inscription sur des recrutements en cours / création d'une alerte sur ces recrutements",
+    "description": "Développée par France Travail, la Méthode de recrutement par simulation (MRS) propose d'aborder le recrutement de façon innovante, sans tenir compte de l'expérience et du niveau de diplôme du candidat. - La MRS donne sa chance à tout le monde - Élargissement des perspectives professionnelles : la MRS vous permet d'accéder à des métiers ou des secteurs auxquels vous n'avez pas accès dans les procédures classiques de recrutement. - Une méthode de recrutement objective : la MRS permet une sélection sur des critères mesurables identiques pour tous, donc équitables et transparents. - Un accès direct au poste ou à une formation qualifiante préalable à l'embauche.",
+    "etablissement": "Agence La Halle Lille Métropole",
+    "fin": "2027-02-12T10:00:00+01:00",
+    "id_source": "831751",
+    "intervenants": [],
+    "latitude": 50.645076751708984,
+    "longitude": 2.9975180625915527,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Recrutement sans CV",
+     "S'informer"
+    ],
+    "operations": [
+     "Méthode de Recrutement par Simulation"
+    ],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 15,
+    "publics": [
+     "Pas de diplôme exigé",
+     "Débutant(e) accepté(e)",
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Découvrir la méthode de recrutement par simulation (MRS) pour élargir vos opportunités d'emploi",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/831751",
+    "ville": "Lille"
+   }
+  },
+  "mee:831798": {
+   "cycle": "",
+   "empreinte": "1c9a1e785ac6c849",
+   "modifie_jusqu": "2026-12-21T14:00:12+01:00",
+   "nouveau_jusqu": "2026-12-28T14:00:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59800",
+    "cycle": "",
+    "debut": "2027-01-13T13:00:00+01:00",
+    "deroulement": "",
+    "description": "Vous souhaitez suivre une formation, mais vous ne savez pas encore laquelle choisir, comment vérifier qu'elle correspond à votre projet ou comment la financer ? Nous vous proposons un atelier pour vous aider à réfléchir à votre projet professionnel et à mieux comprendre les démarches de recherche de formation. Nous aborderons notamment : -le lien entre votre projet professionnel et la formation envisagée ; -les différentes pistes de financement : CPF, alternance, dispositifs France Travail, aides de la Région et autres financements possibles ainsi que les démarches à effectuer pour construire votre projet. Cet atelier vous permettra de poser vos questions et d'échanger avec d'autres chercheurs d'emploi.",
+    "etablissement": "Agence LILLE VAUCANSON",
+    "fin": "2027-01-13T16:00:00+01:00",
+    "id_source": "831798",
+    "intervenants": [],
+    "latitude": 50.629539489746094,
+    "longitude": 3.0941009521484375,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "S'informer",
+     "Découverte formation",
+     "Marché du travail"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 40,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Atelier \"Rechercher sa formation\"",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/831798",
+    "ville": "Lille"
+   }
+  },
+  "mee:831835": {
+   "cycle": "",
+   "empreinte": "c944383dc51a4b1a",
+   "modifie_jusqu": "2026-12-21T14:00:12+01:00",
+   "nouveau_jusqu": "2026-12-28T14:00:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59000",
+    "cycle": "",
+    "debut": "2027-01-04T08:30:00+01:00",
+    "deroulement": "Réunion d'information collective suivi d'entretiens individuels",
+    "description": "Participez à notre Job Dating spécialement conçu pour les femmes déjà formées ou souhaitant se former au métier de conductrice de bus. Cet événement unique vous offre l'opportunité de rencontrer directement SUPPLAY qui recrute pour ILEVIA. Nous vous proposons un Titre professionnel conducteur / conductrice de bus de 3 mois financé, à l'Aftral, du 01/02/2027 au 28/04/2027. Concernant le poste à pourvoir par la suite : 18 mois d'intérim chez ILEVIA. Les horaires sont très larges, il faut être disponible et flexible (7j/7j, amplitude horaires 4h-2h). Prérequis : - Avoir plus de 21 ans - 1 ans de permis minimum - Casier judiciaire vierge Les attendus sont une conduite en sécurité, un relationnel client et une présentation impeccable.",
+    "etablissement": "Agence LILLE PORT FLUVIAL",
+    "fin": "2027-01-04T11:30:00+01:00",
+    "id_source": "831835",
+    "intervenants": [],
+    "latitude": 50.627254486083984,
+    "longitude": 3.0326590538024902,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Recrutement"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 20,
+    "publics": [
+     "Femmes – mixité professionnelle"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Recrutement pour femmes conductrice de bus SUPPLAY - ILEVIA",
+    "type": "Job dating",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/831835",
+    "ville": "Lille"
+   }
+  },
+  "mee:831874": {
+   "cycle": "",
+   "empreinte": "ed46dbeee6ba7b5b",
+   "modifie_jusqu": "2026-12-21T14:00:12+01:00",
+   "nouveau_jusqu": "2026-12-28T14:00:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Contrat en alternance"
+    ],
+    "code_postal": "59800",
+    "cycle": "",
+    "debut": "2027-02-25T08:30:00+01:00",
+    "deroulement": "",
+    "description": "Envie de mieux comprendre l'alternance et ses atouts pour votre parcours professionnel ? Cet atelier est fait pour vous ! Vous découvrirez les spécificités de ce type de contrat, ses bénéfices, et les étapes clés pour réussir votre projet. La mission locale sera à vos côtés pour vous accompagner dans la recherche d'une alternance adaptée à vos ambitions. Informations pratiques : A la Halle de l'emploi, 121 Boulevard de la Liberté, 59000 Lille Animé par la Lille Avenir Cette réunion d'information est destinée aux jeunes de moins de 26 ans, et jusqu'à 31 ans pour les personnes reconnues travailleurs handicapés (RQTH).",
+    "etablissement": "Agence La Halle Lille Métropole",
+    "fin": "2027-02-25T11:00:00+01:00",
+    "id_source": "831874",
+    "intervenants": [],
+    "latitude": 50.63310623168945,
+    "longitude": 3.0597031116485596,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "S'informer"
+    ],
+    "operations": [
+     "L alternance"
+    ],
+    "organisateur": "La Halle de l'emploi",
+    "places_prises": 0,
+    "places_total": 15,
+    "publics": [
+     "Jeunes"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Réunion d'information - Tout savoir sur l'alternance",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/831874",
+    "ville": "Lille"
    }
   }
  },
