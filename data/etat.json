@@ -1,53 +1,5 @@
 {
  "evenements": {
-  "mee:650625": {
-   "cycle": "",
-   "empreinte": "6273724a178c4f6a",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
-   "nouveau_jusqu": "2026-11-05T17:52:23+01:00",
-   "sequence": 2,
-   "snapshot": {
-    "benefices": [],
-    "code_postal": "59110",
-    "cycle": "",
-    "debut": "2026-12-15T09:00:00+01:00",
-    "deroulement": "Attention webinaire destiné aux demandeurs d'emploi des Hauts-de-France",
-    "description": "Attention webinaire destiné aux demandeurs d'emploi des Hauts-de-France Vous travaillez dans le domaine du spectacle vivant, de l'audiovisuel ou du cinéma d'animation? Vous souhaitez des informations sur l'intermittence ? Vous avez des questions liées à l'intermittence et au réseau en Hauts-de-France L'équipe TOTEM France Travail Spectacle Hauts-de-France vous propose d'assister au webinaire sur l'intermittence. Nous vous dirons tout.",
-    "etablissement": "Agence LA MADELEINE",
-    "fin": "2026-12-15T11:30:00+01:00",
-    "id_source": "650625",
-    "intervenants": [],
-    "latitude": 50.64491271972656,
-    "longitude": 3.072129964828491,
-    "modalites": [
-     "à distance"
-    ],
-    "modifie": true,
-    "nouveau": false,
-    "objectifs": [
-     "Découverte secteur / métier"
-    ],
-    "operations": [
-     "Métiers de la culture et du spectacle"
-    ],
-    "organisateur": "France Travail",
-    "places_prises": 28,
-    "places_total": 30,
-    "publics": [
-     "Professionnels du spectacle"
-    ],
-    "raisons": [
-     "à distance uniquement"
-    ],
-    "sequence": 2,
-    "source": "mee",
-    "statut_tri": "ecarte",
-    "titre": "[HAUTS-DE-FRANCE] Webinaire : premières infos sur l'intermittence du spectacle",
-    "type": "Atelier",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/650625",
-    "ville": "La Madeleine"
-   }
-  },
   "mee:650638": {
    "cycle": "",
    "empreinte": "cfb34877666e4709",
@@ -79,7 +31,7 @@
      "Métiers de la culture et du spectacle"
     ],
     "organisateur": "France Travail",
-    "places_prises": 8,
+    "places_prises": 12,
     "places_total": 100,
     "publics": [
      "Professionnels du spectacle"
@@ -147,67 +99,6 @@
     "type": "Réunion d'information",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/713127",
     "ville": "Hem"
-   }
-  },
-  "mee:719265": {
-   "cycle": "annule",
-   "empreinte": "28ef1f9dedcdcba8",
-   "modifie_jusqu": "2026-12-08T08:30:31+01:00",
-   "nouveau_jusqu": "2026-11-05T17:52:23+01:00",
-   "sequence": 1,
-   "snapshot": {
-    "benefices": [
-     "Rencontre recruteur",
-     "Opportunité d'emploi",
-     "Formation assurée",
-     "Formation financée"
-    ],
-    "code_postal": "59250",
-    "cycle": "",
-    "debut": "2026-12-15T09:00:00+01:00",
-    "deroulement": "Entretiens individuels prévus. Présentation de l'Armée de Terre: - les différents potes; - les Formations; - les opportunités d'évolution au sein de l'Armée de Terre. Si ça match Evaluations, Contrat de 10 mois (Service Nationale , 1,3, 5 ou 9 ans à la clef !",
-    "description": "L' ARMEE DE TERRE RECRUTE ET FORME : Vous avez entre 17,5 et 30 ans, sans diplômes à BAC5, de nationalité française et les Métiers des Armes vous attirent ? Venez découvrir l'Armée de Terre ses 16 domaines d'emplois et de 100 spécialités. Forces Spéciales -Infanterie - Cavalerie - Aérocombat - Renseignement - Artillerie - Génie de combat, BTP et NRBC Mais aussi, Administrations et Services - Informatique et Télécommunications - Logistique et Transports - Sécurité et Prévention - Sport - Restauration - Santé -Maintenance (...) Vous serez (nourri(e), logé(e), et rémunéré(e) dès le premier jour de formation. Toutes les informations vous seront communiquées lors de la permanence.",
-    "etablissement": "Agence HALLUIN",
-    "fin": "2026-12-15T12:00:00+01:00",
-    "id_source": "719265",
-    "intervenants": [],
-    "latitude": 50.76945495605469,
-    "longitude": 3.1241960525512695,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": false,
-    "nouveau": false,
-    "objectifs": [
-     "Découverte secteur / métier",
-     "S'informer",
-     "Recrutement",
-     "Découverte formation"
-    ],
-    "operations": [
-     "Métiers de l aéronautique et de l aérospatial",
-     "Métiers de la défense et de la sécurité publique",
-     "#TousMobilisés"
-    ],
-    "organisateur": "France Travail",
-    "places_prises": 0,
-    "places_total": 4,
-    "publics": [
-     "Jeunes",
-     "Tout public",
-     "Pas de diplôme exigé",
-     "Débutant(e) accepté(e)"
-    ],
-    "raisons": [
-     "ville écartée : Halluin"
-    ],
-    "sequence": 0,
-    "source": "mee",
-    "statut_tri": "ecarte",
-    "titre": "L'ARMEE DE TERRE RECRUTE ET FORME 16000 SOLDATS !",
-    "type": "Réunion d'information",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/719265",
-    "ville": "Halluin"
    }
   },
   "mee:719269": {
@@ -359,7 +250,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 8,
+    "places_prises": 7,
     "places_total": 10,
     "publics": [
      "Pas de diplôme exigé",
@@ -836,7 +727,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 5,
+    "places_prises": 30,
     "places_total": 60,
     "publics": [
      "Tout public"
@@ -882,7 +773,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 7,
+    "places_prises": 39,
     "places_total": 60,
     "publics": [
      "Tout public"
@@ -1637,51 +1528,6 @@
     "ville": "Wattrelos"
    }
   },
-  "mee:806783": {
-   "cycle": "",
-   "empreinte": "97f9548b4a27e7f0",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
-   "nouveau_jusqu": "2026-11-24T07:13:02+01:00",
-   "sequence": 1,
-   "snapshot": {
-    "benefices": [],
-    "code_postal": "59200",
-    "cycle": "",
-    "debut": "2026-12-14T13:00:00+01:00",
-    "deroulement": "Présentation de l'accompagnement PLIE pour le secteur de Tourcoing. Un entretien personnalisé avec un premier rendez-vous vous sera proposé à l'issue de l'événement.",
-    "description": "Venez rencontrer le PLIE (Plan Local pour l'Insertion et l'Emploi) et découvrez son offre de services et ses possibilités d'accompagnement.",
-    "etablissement": "Agence TOURCOING",
-    "fin": "2026-12-14T16:00:00+01:00",
-    "id_source": "806783",
-    "intervenants": [],
-    "latitude": 50.717769622802734,
-    "longitude": 3.172089099884033,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": true,
-    "nouveau": false,
-    "objectifs": [
-     "Aides à l'emploi",
-     "S'informer"
-    ],
-    "operations": [],
-    "organisateur": "France Travail",
-    "places_prises": 24,
-    "places_total": 30,
-    "publics": [
-     "Tout public"
-    ],
-    "raisons": [],
-    "sequence": 1,
-    "source": "mee",
-    "statut_tri": "retenu",
-    "titre": "Présentation de l' accompagnement PLIE",
-    "type": "Réunion d'information",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/806783",
-    "ville": "Tourcoing"
-   }
-  },
   "mee:808196": {
    "cycle": "",
    "empreinte": "dc460796d4bdfb75",
@@ -1728,59 +1574,12 @@
     "ville": "Roubaix"
    }
   },
-  "mee:808202": {
-   "cycle": "",
-   "empreinte": "464b61779b8e235d",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
-   "nouveau_jusqu": "2026-11-25T07:17:32+01:00",
-   "sequence": 3,
-   "snapshot": {
-    "benefices": [],
-    "code_postal": "59000",
-    "cycle": "",
-    "debut": "2026-12-14T12:20:00+01:00",
-    "deroulement": "Cet atelier de 3 heures est co animé par l'Assurance Retraite, AGIRC ARRCO et France Travail. Il aborde des points essentiels notamment : - Quelles sont les modalités de départ et de calcul des montants de ma retraite? - Ai-je suffisamment cotisé pour avoir droit à une retraite à taux plein? Etc...",
-    "description": "Vous avez 59 ans ou plus, et souhaitez y voir clair sur votre future retraite et l'accompagnement vers l'emploi ? Venez comprendre vos droits et les bonnes démarches à effectuer en fonction de votre situation !",
-    "etablissement": "Agence LILLE GRAND SUD",
-    "fin": "2026-12-14T16:00:00+01:00",
-    "id_source": "808202",
-    "intervenants": [],
-    "latitude": 50.6148796081543,
-    "longitude": 3.0390660762786865,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": true,
-    "nouveau": false,
-    "objectifs": [
-     "Se préparer",
-     "S'informer"
-    ],
-    "operations": [
-     "Mobilisation 50 ans et plus"
-    ],
-    "organisateur": "France Travail",
-    "places_prises": 82,
-    "places_total": 90,
-    "publics": [
-     "Séniors"
-    ],
-    "raisons": [],
-    "sequence": 3,
-    "source": "mee",
-    "statut_tri": "retenu",
-    "titre": "ATELIER EMPLOI RETRAITE",
-    "type": "Atelier",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/808202",
-    "ville": "Lille"
-   }
-  },
   "mee:809695": {
    "cycle": "",
-   "empreinte": "1bac158b7c078646",
-   "modifie_jusqu": "2026-12-28T14:00:12+01:00",
+   "empreinte": "3893854f19a1b7e1",
+   "modifie_jusqu": "2026-12-29T13:43:20+01:00",
    "nouveau_jusqu": "2026-11-27T07:18:14+01:00",
-   "sequence": 12,
+   "sequence": 13,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -1810,20 +1609,20 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 81,
-    "places_total": 85,
+    "places_prises": 87,
+    "places_total": 87,
     "publics": [
      "Résidents en quartier prioritaire de la ville",
      "Public insertion par activité économique",
-     "Public placé sous Main de justice",
      "Tout public",
+     "Public placé sous Main de justice",
      "Séniors",
      "Personnes en situation de handicap",
      "Jeunes",
      "Bénéficiaires RSA"
     ],
     "raisons": [],
-    "sequence": 12,
+    "sequence": 13,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Recrutement Bâtiment, manutention et nettoyage spécial clauses sociales",
@@ -2006,7 +1805,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 2,
+    "places_prises": 3,
     "places_total": 6,
     "publics": [
      "Tout public"
@@ -2149,7 +1948,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 68,
+    "places_prises": 75,
     "places_total": 110,
     "publics": [
      "Tout public"
@@ -2202,7 +2001,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 34,
+    "places_prises": 36,
     "places_total": 50,
     "publics": [
      "Tout public"
@@ -2467,7 +2266,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 15,
+    "places_prises": 17,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -2480,51 +2279,6 @@
     "type": "Job dating",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/812265",
     "ville": "Villeneuve-d'Ascq"
-   }
-  },
-  "mee:812680": {
-   "cycle": "",
-   "empreinte": "c60203fbc01f3c0a",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
-   "nouveau_jusqu": "2026-12-02T07:11:07+01:00",
-   "sequence": 2,
-   "snapshot": {
-    "benefices": [],
-    "code_postal": "59000",
-    "cycle": "",
-    "debut": "2026-12-15T09:00:00+01:00",
-    "deroulement": "Présentation de l'accompagnement par un membre de l'équipe Nos Quartiers ont du Talent dans les locaux de France Travail Lille Grand Sud",
-    "description": "Âgé(e) de moins de 31 ans et diplômé(e) d'un Bac 3 minimum, l'accompagnement \"Nos Quartiers ont du talent\" est fait pour vous. Un cadre expérimenté vous accompagne gratuitement dans votre recherche d'emploi, dans la mise en lumière de vos compétences et dans le développement de votre réseau professionnel L'accompagnement sera adapté en fonction de vos besoins et vous pourrez participer aux événements mis en place par l'association (par exemple afterwork, forum, tables rondes...).",
-    "etablissement": "Agence LILLE GRAND SUD",
-    "fin": "2026-12-15T11:30:00+01:00",
-    "id_source": "812680",
-    "intervenants": [],
-    "latitude": 50.6148796081543,
-    "longitude": 3.0390660762786865,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": true,
-    "nouveau": false,
-    "objectifs": [
-     "Coaching"
-    ],
-    "operations": [],
-    "organisateur": "France Travail",
-    "places_prises": 12,
-    "places_total": 16,
-    "publics": [
-     "Cadres",
-     "Jeunes"
-    ],
-    "raisons": [],
-    "sequence": 2,
-    "source": "mee",
-    "statut_tri": "retenu",
-    "titre": "Rencontre NQT pour les moins de 31 ans diplômés bac3 minimum",
-    "type": "Réunion d'information",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/812680",
-    "ville": "Lille"
    }
   },
   "mee:812702": {
@@ -2560,7 +2314,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 7,
+    "places_prises": 9,
     "places_total": 12,
     "publics": [
      "Cadres",
@@ -2717,7 +2471,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 38,
+    "places_prises": 40,
     "places_total": 40,
     "publics": [
      "Tout public"
@@ -2770,7 +2524,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 29,
+    "places_prises": 30,
     "places_total": 31,
     "publics": [
      "Tout public"
@@ -2823,7 +2577,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 5,
+    "places_prises": 8,
     "places_total": 50,
     "publics": [
      "Tout public"
@@ -2946,14 +2700,14 @@
   },
   "mee:814191": {
    "cycle": "",
-   "empreinte": "15f4cd24e2d57e44",
-   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
+   "empreinte": "c3cbe5eb2192edf7",
+   "modifie_jusqu": "2026-12-29T13:43:20+01:00",
    "nouveau_jusqu": "2026-12-03T07:09:06+01:00",
-   "sequence": 7,
+   "sequence": 8,
    "snapshot": {
     "benefices": [
-     "Opportunité d'emploi",
-     "Développement de compétences"
+     "Développement de compétences",
+     "Opportunité d'emploi"
     ],
     "code_postal": "59650",
     "cycle": "",
@@ -2979,14 +2733,14 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 21,
+    "places_prises": 22,
     "places_total": 25,
     "publics": [
      "Cadres",
      "Jeunes"
     ],
     "raisons": [],
-    "sequence": 7,
+    "sequence": 8,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "NQT : un accompagnement vers l'emploi des jeunes diplômés à partir de bac 3",
@@ -3046,52 +2800,6 @@
     "type": "Job dating",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/814494",
     "ville": "Fretin"
-   }
-  },
-  "mee:814510": {
-   "cycle": "",
-   "empreinte": "32cafc62ed2109d9",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
-   "nouveau_jusqu": "2026-12-04T07:15:01+01:00",
-   "sequence": 1,
-   "snapshot": {
-    "benefices": [],
-    "code_postal": "59110",
-    "cycle": "",
-    "debut": "2026-12-14T13:00:00+01:00",
-    "deroulement": "Au programme : - Définir une stratégie pour vos réseaux sociaux ; - Créer votre ligne éditoriale avec l'aide de l'IA ; - Générer vos premiers posts avec l'aide de l'IA.",
-    "description": "Avec le coach Google, vous découvrirez comment utiliser stratégiquement les réseaux sociaux et l'IA pour: - définir la stratégie globale de vos réseaux sociaux (objectifs, cible, indicateurs de performance...) - élaborer votre ligne éditoriale en déterminant votre ton, vos typologies de contenu ou encore votre fréquence de publication - utiliser l'IA pour simplifier la création de vos posts.",
-    "etablissement": "Agence LA MADELEINE",
-    "fin": "2026-12-14T15:00:00+01:00",
-    "id_source": "814510",
-    "intervenants": [],
-    "latitude": 50.64491271972656,
-    "longitude": 3.072129964828491,
-    "modalites": [
-     "à distance"
-    ],
-    "modifie": true,
-    "nouveau": false,
-    "objectifs": [
-     "S'informer"
-    ],
-    "operations": [],
-    "organisateur": "France Travail",
-    "places_prises": 30,
-    "places_total": 35,
-    "publics": [
-     "Professionnels du spectacle"
-    ],
-    "raisons": [
-     "à distance uniquement"
-    ],
-    "sequence": 1,
-    "source": "mee",
-    "statut_tri": "ecarte",
-    "titre": "Webinaire Google ateliers numériques X France Travail équipes spectacle : Je crée ma stratégie pour les réseaux sociaux avec l'aide de l'IA",
-    "type": "Réunion d'information",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/814510",
-    "ville": "La Madeleine"
    }
   },
   "mee:814537": {
@@ -3292,99 +3000,6 @@
     "ville": "Lille"
    }
   },
-  "mee:815337": {
-   "cycle": "",
-   "empreinte": "3ebc994534f125b4",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
-   "nouveau_jusqu": "2026-12-05T07:12:23+01:00",
-   "sequence": 3,
-   "snapshot": {
-    "benefices": [],
-    "code_postal": "59000",
-    "cycle": "",
-    "debut": "2026-12-15T08:00:00+01:00",
-    "deroulement": "Mini-entretiens individuels : Échangez en face-à-face avec les recruteurs pour leur présenter votre profil et discuter des opportunités. N'oubliez pas votre cv !",
-    "description": "Que vous soyez en reconversion, à la recherche d'un premier emploi ou simplement curieux de découvrir de nouveaux horizons, des postes vous attendent dans les secteurs de la Logistique, Hôtellerie restauration, Service à la personne. * Agence intérim STAFFMATCH : - Cuisiniers - Personnels de chambre - Réceptionnistes - Commis de cuisine - Serveurs Transports et Logistique : - Préparateurs de commandes (avec CACES 1) - Caristes (CACES 1, 3 et 5) - Agents de tri * Agence DESTIA : - Assistant(e) de vie aux familles * Agence intérim SUP INTERIM : - Cariste CACES 489 catégorie 1a - 1B - 3 - Agent de quai ( sans CACES ou avec CACES 489 catégorie 3 ) - Inventoriste - Mécanicien poids lourds - Cisailleur",
-    "etablissement": "Agence LILLE PORT FLUVIAL",
-    "fin": "2026-12-15T11:30:00+01:00",
-    "id_source": "815337",
-    "intervenants": [],
-    "latitude": 50.627254486083984,
-    "longitude": 3.0326590538024902,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": true,
-    "nouveau": false,
-    "objectifs": [
-     "Recrutement"
-    ],
-    "operations": [],
-    "organisateur": "France Travail",
-    "places_prises": 106,
-    "places_total": 106,
-    "publics": [
-     "Tout public"
-    ],
-    "raisons": [],
-    "sequence": 3,
-    "source": "mee",
-    "statut_tri": "retenu",
-    "titre": "Matinée de l'emploi : Logistique, Hôtellerie restauration, Service à la personne",
-    "type": "Job dating",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/815337",
-    "ville": "Lille"
-   }
-  },
-  "mee:815453": {
-   "cycle": "",
-   "empreinte": "fd34307395048464",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
-   "nouveau_jusqu": "2026-12-05T07:12:23+01:00",
-   "sequence": 1,
-   "snapshot": {
-    "benefices": [
-     "Temps complet",
-     "CDI"
-    ],
-    "code_postal": "59650",
-    "cycle": "",
-    "debut": "2026-12-15T08:00:00+01:00",
-    "deroulement": "REUNION D INFORMATION COLLECTIVE DÉPANNEUR CHAUDIÈRES DOMESTIQUES (H/F) ET/OU PLOMBIER / PLOMBIÈRE CHAUFFAGISTE (H/F) FORMATION OU EXPERIENCE OBLIGATOIRE PERMIS B OBLIGATOIRE Entretien individuel à la suite *VENIR AVEC UN CV",
-    "description": "REUNION D INFORMATION COLLECTIVE DÉPANNEUR CHAUDIÈRES DOMESTIQUES (H/F) ET/OU PLOMBIER / PLOMBIÈRE CHAUFFAGISTE (H/F) FORMATION OU EXPERIENCE OBLIGATOIRE PERMIS B OBLIGATOIRE Entretien individuel à la suite *VENIR AVEC UN CV",
-    "etablissement": "Agence VILLENEUVE D'ASCQ",
-    "fin": "2026-12-15T12:00:00+01:00",
-    "id_source": "815453",
-    "intervenants": [
-     "GAZ SERVICE"
-    ],
-    "latitude": 50.616355895996094,
-    "longitude": 3.1364529132843018,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": true,
-    "nouveau": false,
-    "objectifs": [
-     "Recrutement"
-    ],
-    "operations": [],
-    "organisateur": "France Travail",
-    "places_prises": 18,
-    "places_total": 25,
-    "publics": [
-     "Tout public"
-    ],
-    "raisons": [],
-    "sequence": 1,
-    "source": "mee",
-    "statut_tri": "retenu",
-    "titre": "RECRUTEMENT GAZ SERVICE VILLENEUVE D ASCQ DÉPANNEUR CHAUDIÈRES DOMESTIQUES (H/F) ET/OU PLOMBIER / PLOMBIÈRE CHAUFFAGISTE (H/F)",
-    "type": "Job dating",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/815453",
-    "ville": "Villeneuve-d'Ascq"
-   }
-  },
   "mee:815823": {
    "cycle": "annule",
    "empreinte": "91c279f6a2d2829e",
@@ -3435,50 +3050,6 @@
     "type": "Job dating",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/815823",
     "ville": "Villeneuve-d'Ascq"
-   }
-  },
-  "mee:815828": {
-   "cycle": "",
-   "empreinte": "63a8d9b5dbee2f3c",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
-   "nouveau_jusqu": "2026-12-16T07:53:04+01:00",
-   "sequence": 1,
-   "snapshot": {
-    "benefices": [],
-    "code_postal": "59800",
-    "cycle": "",
-    "debut": "2026-12-14T13:00:00+01:00",
-    "deroulement": "",
-    "description": "Rallye des opportunités : Votre agence vous ouvre ses portes le 14 décembre 2026. Vous recherchez un emploi dynamique ou souhaitez donner un nouvel élan à votre parcours professionnel ? De nouvelles opportunités vous attendent ! Dans le cadre du Rallye des opportunités, votre agence France Travail vous ouvre ses portes pour une journée d'immersion exceptionnelle, conçue pour vous ouvrir les portes de nouveaux horizons professionnels. Pourquoi participer à cet événement ? Opportunités d'emploi : Accédez directement à des offres prêtes à être pourvues. Découverte de métiers en immersion : Échangez avec des professionnels et découvrez une grande diversité de métiers grâce à des expériences en casques VR (Réalité Virtuelle) ! Accompagnement personnalisé : Profitez de cette occasion pour rencontrer un conseiller et faire un point sur votre situation professionnelle.",
-    "etablissement": "Agence LILLE VAUCANSON",
-    "fin": "2026-12-14T16:00:00+01:00",
-    "id_source": "815828",
-    "intervenants": [],
-    "latitude": 50.629539489746094,
-    "longitude": 3.0941009521484375,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": true,
-    "nouveau": true,
-    "objectifs": [
-     "Marché du travail"
-    ],
-    "operations": [],
-    "organisateur": "France Travail",
-    "places_prises": 94,
-    "places_total": 120,
-    "publics": [
-     "Tout public"
-    ],
-    "raisons": [],
-    "sequence": 1,
-    "source": "mee",
-    "statut_tri": "retenu",
-    "titre": "Rallye des opportunités.",
-    "type": "Portes ouvertes",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/815828",
-    "ville": "Lille"
    }
   },
   "mee:815939": {
@@ -3950,14 +3521,14 @@
   },
   "mee:817630": {
    "cycle": "",
-   "empreinte": "b9b8dfeef3738bdf",
-   "modifie_jusqu": "2026-12-26T11:47:41+01:00",
+   "empreinte": "b5336e552eb50c97",
+   "modifie_jusqu": "2026-12-29T13:43:20+01:00",
    "nouveau_jusqu": "2026-12-09T08:33:04+01:00",
-   "sequence": 6,
+   "sequence": 7,
    "snapshot": {
     "benefices": [
-     "Opportunité d'emploi",
-     "Candidater sans se déplacer"
+     "Candidater sans se déplacer",
+     "Opportunité d'emploi"
     ],
     "code_postal": "59150",
     "cycle": "",
@@ -3983,7 +3554,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 26,
+    "places_prises": 27,
     "places_total": 40,
     "publics": [
      "Tout public"
@@ -3991,7 +3562,7 @@
     "raisons": [
      "à distance uniquement"
     ],
-    "sequence": 6,
+    "sequence": 7,
     "source": "mee",
     "statut_tri": "ecarte",
     "titre": "ABONNEMENT AUX OFFRES : \"Pour que les offres d'emploi vous trouvent avant que vous ne les cherchiez\".",
@@ -4278,7 +3849,7 @@
      "Métiers de la culture et du spectacle"
     ],
     "organisateur": "France Travail",
-    "places_prises": 10,
+    "places_prises": 12,
     "places_total": 30,
     "publics": [
      "Professionnels du spectacle"
@@ -4440,54 +4011,6 @@
     "type": "Réunion d'information",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/818697",
     "ville": "Fretin"
-   }
-  },
-  "mee:818801": {
-   "cycle": "",
-   "empreinte": "8190055db592fc90",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
-   "nouveau_jusqu": "2026-12-10T08:36:47+01:00",
-   "sequence": 1,
-   "snapshot": {
-    "benefices": [
-     "CDD",
-     "Temps partiel",
-     "Rencontre recruteur"
-    ],
-    "code_postal": "59000",
-    "cycle": "",
-    "debut": "2026-12-14T13:00:00+01:00",
-    "deroulement": "Description des postes en collectif, puis entretien individuel",
-    "description": "Missions (H/F) Portage de courses à Ronchin - début janvier 2027 (20h/sem) : dans les immeubles dont l'ascenseur est en panne Agent d'entretien des locaux et autres missions... ETTI vérifiez votre éligibilité a l'IAE auprès de votre conseiller",
-    "etablissement": "Agence LILLE GRAND SUD",
-    "fin": "2026-12-14T16:30:00+01:00",
-    "id_source": "818801",
-    "intervenants": [],
-    "latitude": 50.6148796081543,
-    "longitude": 3.0390660762786865,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": true,
-    "nouveau": false,
-    "objectifs": [
-     "Recrutement"
-    ],
-    "operations": [],
-    "organisateur": "France Travail",
-    "places_prises": 30,
-    "places_total": 30,
-    "publics": [
-     "Public insertion par activité économique"
-    ],
-    "raisons": [],
-    "sequence": 1,
-    "source": "mee",
-    "statut_tri": "retenu",
-    "titre": "recrutement Tremplin",
-    "type": "Job dating",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/818801",
-    "ville": "Lille"
    }
   },
   "mee:818896": {
@@ -4861,7 +4384,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 50,
+    "places_prises": 55,
     "places_total": 296,
     "publics": [
      "Débutant(e) accepté(e)",
@@ -4877,52 +4400,6 @@
     "type": "Réunion d'information",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/819566",
     "ville": "La Madeleine"
-   }
-  },
-  "mee:820016": {
-   "cycle": "",
-   "empreinte": "35695d33278e1070",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
-   "nouveau_jusqu": "2026-12-12T07:12:41+01:00",
-   "sequence": 1,
-   "snapshot": {
-    "benefices": [],
-    "code_postal": "59200",
-    "cycle": "",
-    "debut": "2026-12-15T08:00:00+01:00",
-    "deroulement": "simulation d'entretien. prévoir 1 heure. apporter 2 cv.",
-    "description": "simulation d'entretien. prévoir 1 heure. apporter 2 cv.",
-    "etablissement": "Agence TOURCOING",
-    "fin": "2026-12-15T12:00:00+01:00",
-    "id_source": "820016",
-    "intervenants": [],
-    "latitude": 50.717769622802734,
-    "longitude": 3.172089099884033,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": true,
-    "nouveau": false,
-    "objectifs": [
-     "Se préparer"
-    ],
-    "operations": [
-     "Mobilisation 50 ans et plus"
-    ],
-    "organisateur": "France Travail",
-    "places_prises": 3,
-    "places_total": 6,
-    "publics": [
-     "Séniors"
-    ],
-    "raisons": [],
-    "sequence": 1,
-    "source": "mee",
-    "statut_tri": "retenu",
-    "titre": "simulations entretiens séniors avec ECTI",
-    "type": "Atelier",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/820016",
-    "ville": "Tourcoing"
    }
   },
   "mee:821630": {
@@ -5191,7 +4668,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 1,
     "places_total": 1,
     "publics": [
      "Tout public"
@@ -5334,7 +4811,7 @@
      "HANDISCUTER"
     ],
     "organisateur": "France Travail",
-    "places_prises": 5,
+    "places_prises": 7,
     "places_total": 20,
     "publics": [
      "Personnes en situation de handicap"
@@ -5401,55 +4878,6 @@
     "ville": "Lille"
    }
   },
-  "mee:822318": {
-   "cycle": "",
-   "empreinte": "f625c5d2af9f13f3",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
-   "nouveau_jusqu": "2026-12-16T07:53:04+01:00",
-   "sequence": 1,
-   "snapshot": {
-    "benefices": [
-     "Temps complet",
-     "CDI"
-    ],
-    "code_postal": "59650",
-    "cycle": "",
-    "debut": "2026-12-15T09:00:00+01:00",
-    "deroulement": "Recrutement Agent ou agente de sécurité incendie SSIAP 1 (H/F) pour VECCIA SECURITE VILLENEUVE D ASCQ liste des pièces à ramener : attestation carte pro CNAPS PI recto / verso (ou carte de séjour) Carte VITALE attestations de droits CPAM Diplôme SSIAP 1 valide (recyclage) MAC CQP SST valide Justificatif de domicile RIB",
-    "description": "Recrutement Agent ou agente de sécurité incendie SSIAP 1 (H/F) pour VECCIA SECURITE VILLENEUVE D ASCQ Réunion d'information collective et entretien individuel liste des pièces à ramener : attestation carte pro CNAPS PI recto / verso (ou carte de séjour) Carte VITALE attestations de droits CPAM Diplôme SSIAP 1 valide (recyclage) MAC CQP SST valide Justificatif de domicile RIB",
-    "etablissement": "Agence VILLENEUVE D'ASCQ",
-    "fin": "2026-12-15T12:00:00+01:00",
-    "id_source": "822318",
-    "intervenants": [
-     "VECCIA SECURITE"
-    ],
-    "latitude": 50.639591217041016,
-    "longitude": 3.1484479904174805,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": true,
-    "nouveau": true,
-    "objectifs": [
-     "Recrutement"
-    ],
-    "operations": [],
-    "organisateur": "France Travail",
-    "places_prises": 9,
-    "places_total": 20,
-    "publics": [
-     "Tout public"
-    ],
-    "raisons": [],
-    "sequence": 1,
-    "source": "mee",
-    "statut_tri": "retenu",
-    "titre": "Recrutement Agent ou agente de sécurité incendie SSIAP 1 (H/F) pour VECCIA SECURITE VILLENEUVE D ASCQ",
-    "type": "Job dating",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/822318",
-    "ville": "Villeneuve-d'Ascq"
-   }
-  },
   "mee:822382": {
    "cycle": "",
    "empreinte": "c3b0f230108b51be",
@@ -5500,55 +4928,6 @@
     "type": "Atelier",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/822382",
     "ville": "Wattrelos"
-   }
-  },
-  "mee:822427": {
-   "cycle": "",
-   "empreinte": "87b04800bb92b488",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
-   "nouveau_jusqu": "2026-12-16T07:53:04+01:00",
-   "sequence": 1,
-   "snapshot": {
-    "benefices": [
-     "Rencontre recruteur",
-     "Opportunité d'emploi"
-    ],
-    "code_postal": "59800",
-    "cycle": "",
-    "debut": "2026-12-15T09:30:00+01:00",
-    "deroulement": "Pourquoi participer à cette réunion d'information ? Le SVE Basket, ce n'est pas juste du sport, c'est un véritable tremplin vers l'emploi. Cette réunion est l'occasion idéale pour : Découvrir un concept différent : Comprenez comment nous utilisons le basket pour vous permettre de montrer votre esprit d'équipe, votre réactivité et votre motivation, sans la pression de l'entretien traditionnel. Échanger sans filtre : Posez toutes vos questions sur le déroulé de la journée, l'interaction avec les recruteurs et comment vous préparer. Saisir votre chance : Apprenez comment transformer une simple rencontre sportive en une véritable opportunité de carrière. Ne restez pas sur la touche, venez préparer votre victoire ! Que vous soyez sportif ou non, l'important est votre envie de relever le défi. Venez découvrir comment \"jouer votre place\" et décrocher le job qui vous correspond.",
-    "description": "Vous en avez assez des entretiens classiques, des CV qui restent sans réponse et du stress des recruteurs face à un bureau ? Et si vous montriez vos véritables talents autrement ? Nous vous invitons à une réunion d'information exclusive pour découvrir le SVE Basket : un événement de recrutement unique, dynamique et surtout, conçu pour vous mettre en valeur !",
-    "etablissement": "Agence LILLE VAUCANSON",
-    "fin": "2026-12-15T11:30:00+01:00",
-    "id_source": "822427",
-    "intervenants": [],
-    "latitude": 50.629539489746094,
-    "longitude": 3.0941009521484375,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": true,
-    "nouveau": true,
-    "objectifs": [
-     "Recrutement par le sport"
-    ],
-    "operations": [
-     "Du Stade vers l'Emploi"
-    ],
-    "organisateur": "France Travail",
-    "places_prises": 5,
-    "places_total": 25,
-    "publics": [
-     "Tout public"
-    ],
-    "raisons": [],
-    "sequence": 1,
-    "source": "mee",
-    "statut_tri": "retenu",
-    "titre": "Réunion d'information SVE Basket : Et si votre prochain job se jouait sur le terrain ? Prêt(e) à changer les règles du jeu ?",
-    "type": "Réunion d'information",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/822427",
-    "ville": "Lille"
    }
   },
   "mee:822603": {
@@ -5634,7 +5013,7 @@
      "Du Stade vers l'Emploi"
     ],
     "organisateur": "France Travail",
-    "places_prises": 9,
+    "places_prises": 12,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -5683,7 +5062,7 @@
      "Du Stade vers l'Emploi"
     ],
     "organisateur": "France Travail",
-    "places_prises": 5,
+    "places_prises": 6,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -5774,7 +5153,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 5,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -5842,10 +5221,10 @@
   },
   "mee:823079": {
    "cycle": "",
-   "empreinte": "389fb0ece3eb057e",
-   "modifie_jusqu": "2026-12-27T11:51:40+01:00",
+   "empreinte": "0816a4163d33bc3f",
+   "modifie_jusqu": "2026-12-29T13:43:20+01:00",
    "nouveau_jusqu": "2026-12-17T08:00:08+01:00",
-   "sequence": 6,
+   "sequence": 7,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -5876,17 +5255,17 @@
     "operations": [
      "Vos futurs collaborateurs",
      "#TousMobilisés",
-     "Opération Transfrontalier",
-     "Métiers de l Hôtellerie Restauration"
+     "Métiers de l Hôtellerie Restauration",
+     "Opération Transfrontalier"
     ],
     "organisateur": "France Travail",
-    "places_prises": 9,
+    "places_prises": 11,
     "places_total": 20,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 6,
+    "sequence": 7,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Rejoignez le restaurant CHEZ HAYET - Transfrontalier : Votre prochaine opportunité dans la restauration aux postes de Service / Bar (H/F)",
@@ -5993,10 +5372,10 @@
   },
   "mee:823395": {
    "cycle": "",
-   "empreinte": "ad1d045001684ec5",
-   "modifie_jusqu": "2026-12-27T11:51:40+01:00",
+   "empreinte": "ce3b8c166a57b6d8",
+   "modifie_jusqu": "2026-12-29T13:43:20+01:00",
    "nouveau_jusqu": "2026-12-17T08:00:08+01:00",
-   "sequence": 4,
+   "sequence": 5,
    "snapshot": {
     "benefices": [],
     "code_postal": "59100",
@@ -6016,20 +5395,20 @@
     "modifie": true,
     "nouveau": false,
     "objectifs": [
-     "Se préparer",
      "Découverte secteur / métier",
+     "Se préparer",
      "S'informer",
      "Découverte formation"
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 2,
+    "places_prises": 3,
     "places_total": 20,
     "publics": [
      "Jeunes"
     ],
     "raisons": [],
-    "sequence": 4,
+    "sequence": 5,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Réunion d'information NQT",
@@ -6113,7 +5492,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 6,
+    "places_prises": 7,
     "places_total": 15,
     "publics": [
      "Tout public"
@@ -6209,7 +5588,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 54,
+    "places_prises": 64,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -6265,7 +5644,7 @@
      "Métiers du Prendre soin"
     ],
     "organisateur": "France Travail",
-    "places_prises": 11,
+    "places_prises": 14,
     "places_total": 70,
     "publics": [
      "Tout public"
@@ -6514,7 +5893,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Découverte secteur / métier",
      "S'informer",
@@ -6568,7 +5947,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Se préparer",
      "Recrutement",
@@ -6576,7 +5955,7 @@
     ],
     "operations": [],
     "organisateur": "Conseil départemental du Nord (59)",
-    "places_prises": 6,
+    "places_prises": 9,
     "places_total": 20,
     "publics": [
      "Débutant(e) accepté(e)",
@@ -6616,7 +5995,7 @@
      "en physique"
     ],
     "modifie": true,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "S'informer",
      "Recrutement sans CV"
@@ -6625,7 +6004,7 @@
      "Méthode de Recrutement par Simulation"
     ],
     "organisateur": "France Travail",
-    "places_prises": 3,
+    "places_prises": 4,
     "places_total": 20,
     "publics": [
      "Pas de diplôme exigé",
@@ -6664,7 +6043,7 @@
      "en physique"
     ],
     "modifie": true,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Recrutement sans CV",
      "S'informer"
@@ -6673,7 +6052,7 @@
      "Méthode de Recrutement par Simulation"
     ],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 2,
     "places_total": 20,
     "publics": [
      "Pas de diplôme exigé",
@@ -6714,7 +6093,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "S'informer"
     ],
@@ -6825,7 +6204,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 6,
+    "places_prises": 7,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -6842,10 +6221,10 @@
   },
   "mee:827395": {
    "cycle": "",
-   "empreinte": "95c43dca7221cbca",
-   "modifie_jusqu": "2026-12-16T02:14:05+01:00",
+   "empreinte": "e0280fb6881b88be",
+   "modifie_jusqu": "2026-12-29T13:43:20+01:00",
    "nouveau_jusqu": "2026-12-23T02:14:05+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [
      "Opportunité d'emploi"
@@ -6866,14 +6245,16 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": true,
     "objectifs": [
      "Recrutement"
     ],
-    "operations": [],
+    "operations": [
+     "Métiers du Prendre soin"
+    ],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 3,
     "places_total": 9,
     "publics": [
      "Tout public"
@@ -6881,7 +6262,7 @@
     "raisons": [
      "à regarder : uniquement"
     ],
-    "sequence": 0,
+    "sequence": 1,
     "source": "mee",
     "statut_tri": "a_verifier",
     "titre": "Recrutement SOS FAMILY - Aides à domicile H/F",
@@ -6892,10 +6273,10 @@
   },
   "mee:827402": {
    "cycle": "",
-   "empreinte": "7f8bc2a9eeca7d10",
-   "modifie_jusqu": "2026-12-16T02:14:05+01:00",
+   "empreinte": "dfd3b32b6349a6ba",
+   "modifie_jusqu": "2026-12-29T13:43:20+01:00",
    "nouveau_jusqu": "2026-12-23T02:14:05+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [
      "Opportunité d'emploi"
@@ -6916,14 +6297,16 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": true,
     "objectifs": [
      "Recrutement"
     ],
-    "operations": [],
+    "operations": [
+     "Métiers du Prendre soin"
+    ],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 3,
     "places_total": 9,
     "publics": [
      "Tout public"
@@ -6931,7 +6314,7 @@
     "raisons": [
      "à regarder : uniquement"
     ],
-    "sequence": 0,
+    "sequence": 1,
     "source": "mee",
     "statut_tri": "a_verifier",
     "titre": "Recrutement SOS FAMILY - Aides à domicile H/F",
@@ -6973,7 +6356,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 1,
     "places_total": 9,
     "publics": [
      "Tout public"
@@ -6992,10 +6375,10 @@
   },
   "mee:827537": {
    "cycle": "",
-   "empreinte": "a5d6546bcf1e6f37",
-   "modifie_jusqu": "2026-12-27T11:51:40+01:00",
+   "empreinte": "56698b8be606d035",
+   "modifie_jusqu": "2026-12-29T13:43:20+01:00",
    "nouveau_jusqu": "2026-12-23T02:14:05+01:00",
-   "sequence": 2,
+   "sequence": 3,
    "snapshot": {
     "benefices": [],
     "code_postal": "59800",
@@ -7019,8 +6402,8 @@
      "Aides à l'emploi",
      "S'informer",
      "Recrutement",
-     "Création d'entreprise",
-     "Marché du travail"
+     "Marché du travail",
+     "Création d'entreprise"
     ],
     "operations": [],
     "organisateur": "France Travail",
@@ -7030,7 +6413,7 @@
      "Cadres"
     ],
     "raisons": [],
-    "sequence": 2,
+    "sequence": 3,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "RIC TREMPLIN CADRES",
@@ -7083,7 +6466,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 6,
+    "places_prises": 8,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -7232,7 +6615,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 1,
     "places_total": 15,
     "publics": [
      "Jeunes"
@@ -7323,7 +6706,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 2,
+    "places_prises": 3,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -7368,7 +6751,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 2,
+    "places_prises": 3,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -7413,7 +6796,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 2,
     "places_total": 18,
     "publics": [
      "Tout public"
@@ -7460,7 +6843,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 14,
+    "places_prises": 19,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -7479,10 +6862,10 @@
   },
   "mee:827936": {
    "cycle": "",
-   "empreinte": "9e3a52bdbee114cc",
-   "modifie_jusqu": "2026-12-28T14:00:12+01:00",
+   "empreinte": "b543921852e4a3e2",
+   "modifie_jusqu": "2026-12-29T13:43:20+01:00",
    "nouveau_jusqu": "2026-12-23T02:14:05+01:00",
-   "sequence": 5,
+   "sequence": 6,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur"
@@ -7504,8 +6887,8 @@
     "modifie": true,
     "nouveau": true,
     "objectifs": [
-     "Découverte secteur / métier",
      "Se préparer",
+     "Découverte secteur / métier",
      "Aides à l'emploi",
      "S'informer"
     ],
@@ -7519,7 +6902,7 @@
      "Jeunes"
     ],
     "raisons": [],
-    "sequence": 5,
+    "sequence": 6,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "NQT : Nos quartiers ont du talent !!",
@@ -7615,7 +6998,7 @@
      "Méthode de Recrutement par Simulation"
     ],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 5,
     "places_total": 10,
     "publics": [
      "Tout public"
@@ -7665,7 +7048,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 11,
+    "places_prises": 17,
     "places_total": 17,
     "publics": [
      "Tout public"
@@ -7713,7 +7096,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 6,
+    "places_prises": 9,
     "places_total": 30,
     "publics": [
      "Public insertion par activité économique",
@@ -7766,7 +7149,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 17,
+    "places_prises": 20,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -7862,7 +7245,7 @@
      "Mobilisation 50 ans et plus"
     ],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 1,
     "places_total": 30,
     "publics": [
      "Séniors",
@@ -8095,7 +7478,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 6,
+    "places_prises": 11,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -8139,7 +7522,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 5,
+    "places_prises": 7,
     "places_total": 50,
     "publics": [
      "Tout public"
@@ -8187,7 +7570,7 @@
      "HANDISCUTER"
     ],
     "organisateur": "France Travail",
-    "places_prises": 3,
+    "places_prises": 5,
     "places_total": 15,
     "publics": [
      "Personnes en situation de handicap"
@@ -8231,7 +7614,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 2,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -8275,7 +7658,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 1,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -8467,7 +7850,7 @@
      "1 jour, 1 formation"
     ],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 13,
     "places_total": 90,
     "publics": [
      "Pas de diplôme exigé",
@@ -8565,7 +7948,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 3,
     "places_total": 25,
     "publics": [
      "Séniors"
@@ -8582,10 +7965,10 @@
   },
   "mee:831744": {
    "cycle": "",
-   "empreinte": "5c74c39fb8bb1ea7",
-   "modifie_jusqu": "2026-12-21T14:00:12+01:00",
+   "empreinte": "d1218587107c4a6a",
+   "modifie_jusqu": "2026-12-29T13:43:20+01:00",
    "nouveau_jusqu": "2026-12-28T14:00:12+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [],
     "code_postal": "59160",
@@ -8602,11 +7985,11 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": true,
     "objectifs": [
-     "Recrutement sans CV",
-     "S'informer"
+     "S'informer",
+     "Recrutement sans CV"
     ],
     "operations": [
      "Méthode de Recrutement par Simulation"
@@ -8620,7 +8003,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 0,
+    "sequence": 1,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Découvrir la méthode de recrutement par simulation (MRS) pour élargir vos opportunités d'emploi",
@@ -8709,7 +8092,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 2,
     "places_total": 40,
     "publics": [
      "Tout public"
@@ -8726,10 +8109,10 @@
   },
   "mee:831835": {
    "cycle": "",
-   "empreinte": "c944383dc51a4b1a",
-   "modifie_jusqu": "2026-12-21T14:00:12+01:00",
+   "empreinte": "c6408ff9b1300d77",
+   "modifie_jusqu": "2026-12-29T13:43:20+01:00",
    "nouveau_jusqu": "2026-12-28T14:00:12+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [],
     "code_postal": "59000",
@@ -8746,20 +8129,22 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": true,
     "objectifs": [
      "Recrutement"
     ],
-    "operations": [],
+    "operations": [
+     "Métiers du transport et de la logistique"
+    ],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 3,
     "places_total": 20,
     "publics": [
      "Femmes – mixité professionnelle"
     ],
     "raisons": [],
-    "sequence": 0,
+    "sequence": 1,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Recrutement pour femmes conductrice de bus SUPPLAY - ILEVIA",
@@ -8801,7 +8186,7 @@
      "L alternance"
     ],
     "organisateur": "La Halle de l'emploi",
-    "places_prises": 0,
+    "places_prises": 2,
     "places_total": 15,
     "publics": [
      "Jeunes"
@@ -8814,6 +8199,450 @@
     "type": "Réunion d'information",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/831874",
     "ville": "Lille"
+   }
+  },
+  "mee:832079": {
+   "cycle": "",
+   "empreinte": "d74be03d3c66d670",
+   "modifie_jusqu": "2026-12-22T13:43:20+01:00",
+   "nouveau_jusqu": "2026-12-29T13:43:20+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Formation financée",
+     "Formation assurée"
+    ],
+    "code_postal": "59200",
+    "cycle": "",
+    "debut": "2027-01-19T08:30:00+01:00",
+    "deroulement": "Un temps de présentation suivi d'un temps de questions/réponses.",
+    "description": "Cet atelier a pour objectif de vous présenter les éléments clés d'un projet de formation. De l'idée initiale à la concrétisation, nous détaillerons chaque étape, ainsi que les outils et les actions à mettre en oeuvre pour sécuriser votre parcours. Nous aborderons également les volets relatifs au financement et à la rémunération, avec un focus particulier sur les aides mobilisables pour aborder votre formation en toute sérénité.",
+    "etablissement": "Agence TOURCOING",
+    "fin": "2027-01-19T10:30:00+01:00",
+    "id_source": "832079",
+    "intervenants": [],
+    "latitude": 50.717769622802734,
+    "longitude": 3.172089099884033,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Découverte formation"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 5,
+    "places_total": 30,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Réussir son entrée en formation !",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/832079",
+    "ville": "Tourcoing"
+   }
+  },
+  "mee:832114": {
+   "cycle": "",
+   "empreinte": "bc797218a8bbf181",
+   "modifie_jusqu": "2026-12-22T13:43:20+01:00",
+   "nouveau_jusqu": "2026-12-29T13:43:20+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59150",
+    "cycle": "",
+    "debut": "2027-02-03T08:00:00+01:00",
+    "deroulement": "Pour un accueil fluide, l'événement est organisé par créneaux d'1h (environ 100 personnes par session). Horaires : 09h00 - 16h00 Organisation : Choisissez votre créneau pour éviter l'attente ! Le conseil gagnant : Venez avec plusieurs CV et une liste de questions prêtes pour vos futurs employeurs Pour vous permettre de vous concentrer pleinement sur vos échanges, un accueil enfant est mis à votre disposition tout au long de la journée.",
+    "description": "Boostez votre carrière : un événement, des opportunités ! Prêt pour un nouveau défi professionnel ? Que vous cherchiez un emploi, une formation ou une reconversion : participez à notre journée d'accélération pour donner un nouvel élan à votre projet professionnel. Organisé par le Réseau pour l'Emploi, ce forum vous connecte directement avec l'emploi de demain. Pourquoi y participer ? Recrutement direct : Rencontrez des dizaines d'entreprises de France et de Belgique (Hôtellerie, Transport, Logistique, BTP, etc.). Orientation : Accédez à des conseils experts en formation et création d'entreprise. Mobilité simplifiée : Trouvez des solutions concrètes pour vos déplacements et votre logement. Découverte métiers : Testez des simulateurs et assistez à des démonstrations en direct.",
+    "etablissement": "Agence WATTRELOS",
+    "fin": "2027-02-03T16:00:00+01:00",
+    "id_source": "832114",
+    "intervenants": [
+     "ASSOCIATION DES CENTRES SOCIAUX DE WATTR",
+     "ASSOCIATION DES CENTRES SOCIAUX DE WATTR",
+     "ASSOCIATION DES CENTRES SOCIAUX DE WATTR",
+     "SUPPLAY",
+     "GI SERVICES FRANCE",
+     "SYNERGIE",
+     "ERGALIS FRANCE",
+     "ADECCO FRANCE",
+     "GROUPE ADEQUAT",
+     "AMS - AUTO MANAGEMENT SERVICE",
+     "ADAR",
+     "PRONAL",
+     "REGIONALE LOCATION ET SERVICES TEXTILES",
+     "WATTRELOS ORGANISATION LOGISTICS FULFILM",
+     "FERME DE LA GONTIERE - CHAMPIGNONNIERES "
+    ],
+    "latitude": 50.70247268676758,
+    "longitude": 3.2169189453125,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Découverte secteur / métier",
+     "Aides à l'emploi",
+     "S'informer",
+     "Recrutement",
+     "Découverte formation",
+     "Coaching",
+     "Marché du travail",
+     "Création d'entreprise"
+    ],
+    "operations": [
+     "Métiers du Prendre soin",
+     "Métiers du transport et de la logistique",
+     "Métiers du BTP",
+     "TaskForceEntreprise",
+     "Métiers de l Hôtellerie Restauration"
+    ],
+    "organisateur": "France Travail",
+    "places_prises": 1,
+    "places_total": 600,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Forum de l'Emploi Wattrelos",
+    "type": "Forum",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/832114",
+    "ville": "Wattrelos"
+   }
+  },
+  "mee:832354": {
+   "cycle": "",
+   "empreinte": "aaef63d640b992c5",
+   "modifie_jusqu": "2026-12-22T13:43:20+01:00",
+   "nouveau_jusqu": "2026-12-29T13:43:20+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Temps complet",
+     "Rencontre recruteur",
+     "Se diplômer",
+     "Formation financée",
+     "Formation assurée",
+     "Contrat en alternance",
+     "Opportunité d'emploi"
+    ],
+    "code_postal": "59150",
+    "cycle": "",
+    "debut": "2027-01-08T08:30:00+01:00",
+    "deroulement": "Accueil : Réception des participants et présentation générale de l'événement. Présentation de l'entreprise et du poste : Découverte des missions, du profil recherché, et des conditions de travail. Présentation du centre de formation RFCI : Détails sur la formation en alternance et les modules couverts. Entretiens individuels : Échanges personnalisés avec les recruteurs pour mieux comprendre vos aspirations et vos compétences. Questions/réponses : Moment dédié pour poser toutes vos questions et obtenir des réponses détaillées. Attention : Apportez bien votre CV pour faciliter les échanges avec les recruteurs !",
+    "description": "Rejoignez Auchan Drive Leers et formez-vous à un métier dynamique ! En partenariat avec le centre RFCI, nous recrutons pour des contrats d'apprentissage ou de professionnalisation (12 mois). Votre Formation Préparez un Titre Pro Agent Magasinier (Niveau 3). Rythme : 1 jour/semaine à Villeneuve d'Ascq (RFCI). Le : Passage des CACES 1b et 3 inclus. Vos Missions Réception (chargement/déchargement) et gestion des flux. Préparation de commandes et gestion des produits sensibles. Entretien de la zone déchetterie et vente à emporter. Conditions de travail Poste exigeant une bonne condition physique (port de charges, station debout). Horaires très postés : 02h-09h 04h-11h 07h-14h 13h-20h 13h30-21h.",
+    "etablissement": "Agence WATTRELOS",
+    "fin": "2027-01-08T11:30:00+01:00",
+    "id_source": "832354",
+    "intervenants": [
+     "AUCHAN HYPERMARCHE"
+    ],
+    "latitude": 50.691585540771484,
+    "longitude": 3.2323689460754395,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Recrutement",
+     "Marché du travail"
+    ],
+    "operations": [
+     "Métiers du commerce",
+     "Vos futurs collaborateurs",
+     "Métiers du transport et de la logistique",
+     "#TousMobilisés",
+     "1 jour, 1 formation"
+    ],
+    "organisateur": "France Travail",
+    "places_prises": 2,
+    "places_total": 20,
+    "publics": [
+     "Pas de diplôme exigé",
+     "Débutant(e) accepté(e)",
+     "Tout public",
+     "Jeunes"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Devenez Agent Magasinier en alternance avec Auchan Drive Leers !",
+    "type": "Job dating",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/832354",
+    "ville": "Wattrelos"
+   }
+  },
+  "mee:832597": {
+   "cycle": "",
+   "empreinte": "97ce7dafea3cfec9",
+   "modifie_jusqu": "2026-12-22T13:43:20+01:00",
+   "nouveau_jusqu": "2026-12-29T13:43:20+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Formation financée"
+    ],
+    "code_postal": "59200",
+    "cycle": "",
+    "debut": "2027-01-06T09:00:00+01:00",
+    "deroulement": "Réunion se déroulant au sein de l'organisme de formation TOUS ENSEMBLE 112 RUE D'HONDSCHOOTE, Hôtel D'entreprises Robert DOISNEAU, 59200 TOURCOING à Tourcoing Présentation collective suivie d'un entretien individuel de 10H à 12H30",
+    "description": "La formation S'engager vers l'emploi est un programme complet conçu pour accompagner les stagiaires dans leur parcours de réinsertion professionnelle. Cette formation combine des modules théoriques et pratiques afin de vous préparer à rejoindre le monde du travail en renforçant à la fois vos compétences professionnelles et vos capacités personnelles. - Date de début de la formation : 18/01/2027 - Durée : 630 heures, dont 350 heures en centre de formation et un maximum de 280 heures en entreprise. - Objectifs de la formation : Acquérir les compétences clés pour répondre aux exigences du marché du travail (dont remise à niveau en français, mathématique outils numériques etc...) Renforcer l'autonomie professionnelle Développer un projet professionnel concret grâce à un accompagnement personnalisé. Faciliter le retour à l'emploi ou l'orientation vers des formations qualifiantes si nécessaire",
+    "etablissement": "Agence TOURCOING",
+    "fin": "2027-01-06T12:30:00+01:00",
+    "id_source": "832597",
+    "intervenants": [],
+    "latitude": 50.71650695800781,
+    "longitude": 3.1700949668884277,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Se préparer",
+     "Découverte secteur / métier",
+     "Aides à l'emploi",
+     "S'informer",
+     "Insertion",
+     "Stratégie et techniques de recherches d'emploi",
+     "Découverte formation",
+     "Marché du travail"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 20,
+    "publics": [
+     "Pas de diplôme exigé",
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Formation S'ENGAGER VERS L'EMPLOI avec TOUS ENSEMBLE Tourcoing",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/832597",
+    "ville": "Tourcoing"
+   }
+  },
+  "mee:832600": {
+   "cycle": "",
+   "empreinte": "ee1062acd385e653",
+   "modifie_jusqu": "2026-12-22T13:43:20+01:00",
+   "nouveau_jusqu": "2026-12-29T13:43:20+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Formation financée"
+    ],
+    "code_postal": "59200",
+    "cycle": "",
+    "debut": "2027-01-13T09:00:00+01:00",
+    "deroulement": "Réunion se déroulant au sein de l'organisme de formation TOUS ENSEMBLE 112 RUE D'HONDSCHOOTE, Hôtel D'entreprises Robert DOISNEAU, 59200 TOURCOING à Tourcoing Présentation collective suivie d'un entretien individuel de 10H à 12H30",
+    "description": "La formation S'engager vers l'emploi est un programme complet conçu pour accompagner les stagiaires dans leur parcours de réinsertion professionnelle. Cette formation combine des modules théoriques et pratiques afin de vous préparer à rejoindre le monde du travail en renforçant à la fois vos compétences professionnelles et vos capacités personnelles. - Date de début de la formation : 18/01/2027 - Durée : 630 heures, dont 350 heures en centre de formation et un maximum de 280 heures en entreprise. - Objectifs de la formation : Acquérir les compétences clés pour répondre aux exigences du marché du travail (dont remise à niveau en français, mathématique outils numériques etc...) Renforcer l'autonomie professionnelle Développer un projet professionnel concret grâce à un accompagnement personnalisé. Faciliter le retour à l'emploi ou l'orientation vers des formations qualifiantes si nécessaire",
+    "etablissement": "Agence TOURCOING",
+    "fin": "2027-01-13T12:30:00+01:00",
+    "id_source": "832600",
+    "intervenants": [],
+    "latitude": 50.71650695800781,
+    "longitude": 3.1700949668884277,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Se préparer",
+     "Découverte secteur / métier",
+     "Aides à l'emploi",
+     "S'informer",
+     "Insertion",
+     "Stratégie et techniques de recherches d'emploi",
+     "Découverte formation",
+     "Marché du travail"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 20,
+    "publics": [
+     "Pas de diplôme exigé",
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Formation S'ENGAGER VERS L'EMPLOI avec TOUS ENSEMBLE Tourcoing",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/832600",
+    "ville": "Tourcoing"
+   }
+  },
+  "mee:832962": {
+   "cycle": "",
+   "empreinte": "5e7aee99d8d5da53",
+   "modifie_jusqu": "2026-12-22T13:43:20+01:00",
+   "nouveau_jusqu": "2026-12-29T13:43:20+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Formation assurée"
+    ],
+    "code_postal": "59120",
+    "cycle": "",
+    "debut": "2027-01-20T09:00:00+01:00",
+    "deroulement": "Accueil des participants Présentation des formations Visite de la Mini usine",
+    "description": "Découvrez les formations de l'IMT (organisme de formation de référence pour les formations aux industries pharmaceutiques et cosmétiques) et comment elles peuvent vous ouvrir les portes de ces secteurs industriels dynamiques. Formations de Bac à Bac3 De 12 à 24 mois pour se former Des diplômes reconnus et une expérience concrète en industrie pharmaceutique ou cosmétique au sein de l'une de nos entreprises partenaires Des débouchés variés : Technicien de fabrication, conducteur de ligne, Technicien en assurance qualité, Technicien en Bioproduction, etc. Des salaires attractifs et des opportunités de carrières en France et à l'International",
+    "etablissement": "Agence LILLE GRAND SUD",
+    "fin": "2027-01-20T12:00:00+01:00",
+    "id_source": "832962",
+    "intervenants": [
+     "IMT INDUSTRIES"
+    ],
+    "latitude": 50.60314178466797,
+    "longitude": 3.039000988006592,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "S'informer",
+     "Découverte formation"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 20,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [
+     "ville écartée : Loos"
+    ],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "ecarte",
+    "titre": "Découvrez les opportunités de formation et de carrière dans le secteur des industries pharmaceutiques et cosmétique",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/832962",
+    "ville": "Loos"
+   }
+  },
+  "mee:832977": {
+   "cycle": "",
+   "empreinte": "42c834226b98b78e",
+   "modifie_jusqu": "2026-12-22T13:43:20+01:00",
+   "nouveau_jusqu": "2026-12-29T13:43:20+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Formation assurée",
+     "Contrat en alternance"
+    ],
+    "code_postal": "59120",
+    "cycle": "",
+    "debut": "2027-02-02T13:00:00+01:00",
+    "deroulement": "Accueil des participants Présentation des formations Visite de la Mini usine",
+    "description": "Découvrez les formations de l'IMT (organisme de formation de référence pour les formations aux industries pharmaceutiques et cosmétiques) et comment elles peuvent vous ouvrir les portes de ces secteurs industriels dynamiques. Formations de Bac à Bac3 De 12 à 24 mois pour se former Des diplômes reconnus et une expérience concrète en industrie pharmaceutique ou cosmétique au sein de l'une de nos entreprises partenaires Des débouchés variés : Technicien de fabrication, conducteur de ligne, Technicien en assurance qualité, Technicien en Bioproduction, etc. Des salaires attractifs et des opportunités de carrières en France et à l'International",
+    "etablissement": "Agence LILLE GRAND SUD",
+    "fin": "2027-02-02T16:00:00+01:00",
+    "id_source": "832977",
+    "intervenants": [
+     "IMT INDUSTRIES"
+    ],
+    "latitude": 50.60314178466797,
+    "longitude": 3.039000988006592,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Découverte formation"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 20,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [
+     "ville écartée : Loos"
+    ],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "ecarte",
+    "titre": "Découvrez les opportunités de formation et de carrière dans le secteur des industries pharmaceutiques et cosmétique",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/832977",
+    "ville": "Loos"
+   }
+  },
+  "mee:833028": {
+   "cycle": "",
+   "empreinte": "5246968f3c00da91",
+   "modifie_jusqu": "2026-12-22T13:43:20+01:00",
+   "nouveau_jusqu": "2026-12-29T13:43:20+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Formation assurée"
+    ],
+    "code_postal": "59120",
+    "cycle": "",
+    "debut": "2027-02-17T09:00:00+01:00",
+    "deroulement": "Accueil des participants Présentation des formations Visite de la Mini usine",
+    "description": "Découvrez les formations de l'IMT (organisme de formation de référence pour les formations aux industries pharmaceutiques et cosmétiques) et comment elles peuvent vous ouvrir les portes de ces secteurs industriels dynamiques. Formations de Bac à Bac3 De 12 à 24 mois pour se former Des diplômes reconnus et une expérience concrète en industrie pharmaceutique ou cosmétique au sein de l'une de nos entreprises partenaires Des débouchés variés : Technicien de fabrication, conducteur de ligne, Technicien en assurance qualité, Technicien en Bioproduction, etc. Des salaires attractifs et des opportunités de carrières en France et à l'International",
+    "etablissement": "Agence LILLE GRAND SUD",
+    "fin": "2027-02-17T12:00:00+01:00",
+    "id_source": "833028",
+    "intervenants": [
+     "IMT INDUSTRIES"
+    ],
+    "latitude": 50.60314178466797,
+    "longitude": 3.039000988006592,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Découverte formation"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 20,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [
+     "ville écartée : Loos"
+    ],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "ecarte",
+    "titre": "Découvrez les opportunités de formation et de carrière dans le secteur des industries pharmaceutiques et cosmétique",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/833028",
+    "ville": "Loos"
    }
   }
  },
