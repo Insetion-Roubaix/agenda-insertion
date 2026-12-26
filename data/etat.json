@@ -379,10 +379,10 @@
   },
   "mee:809695": {
    "cycle": "",
-   "empreinte": "c35f879b2a632016",
-   "modifie_jusqu": "2026-12-30T13:20:44+01:00",
+   "empreinte": "e6ba83d366184a1e",
+   "modifie_jusqu": "2027-01-02T12:42:15+01:00",
    "nouveau_jusqu": "2026-11-27T07:18:14+01:00",
-   "sequence": 14,
+   "sequence": 15,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -417,15 +417,15 @@
     "publics": [
      "Résidents en quartier prioritaire de la ville",
      "Public insertion par activité économique",
-     "Tout public",
      "Public placé sous Main de justice",
+     "Tout public",
      "Séniors",
      "Personnes en situation de handicap",
      "Jeunes",
      "Bénéficiaires RSA"
     ],
     "raisons": [],
-    "sequence": 14,
+    "sequence": 15,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Recrutement Bâtiment, manutention et nettoyage spécial clauses sociales",
@@ -861,7 +861,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 11,
+    "places_prises": 12,
     "places_total": 12,
     "publics": [
      "Cadres",
@@ -1301,14 +1301,14 @@
   },
   "mee:817630": {
    "cycle": "",
-   "empreinte": "b9b8dfeef3738bdf",
-   "modifie_jusqu": "2026-12-31T13:29:48+01:00",
+   "empreinte": "b5336e552eb50c97",
+   "modifie_jusqu": "2027-01-02T12:42:15+01:00",
    "nouveau_jusqu": "2026-12-09T08:33:04+01:00",
-   "sequence": 8,
+   "sequence": 9,
    "snapshot": {
     "benefices": [
-     "Opportunité d'emploi",
-     "Candidater sans se déplacer"
+     "Candidater sans se déplacer",
+     "Opportunité d'emploi"
     ],
     "code_postal": "59150",
     "cycle": "",
@@ -1342,7 +1342,7 @@
     "raisons": [
      "à distance uniquement"
     ],
-    "sequence": 8,
+    "sequence": 9,
     "source": "mee",
     "statut_tri": "ecarte",
     "titre": "ABONNEMENT AUX OFFRES : \"Pour que les offres d'emploi vous trouvent avant que vous ne les cherchiez\".",
@@ -2618,10 +2618,10 @@
   },
   "mee:823395": {
    "cycle": "",
-   "empreinte": "ad1d045001684ec5",
-   "modifie_jusqu": "2027-01-01T13:15:49+01:00",
+   "empreinte": "ce3b8c166a57b6d8",
+   "modifie_jusqu": "2027-01-02T12:42:15+01:00",
    "nouveau_jusqu": "2026-12-17T08:00:08+01:00",
-   "sequence": 6,
+   "sequence": 7,
    "snapshot": {
     "benefices": [],
     "code_postal": "59100",
@@ -2641,8 +2641,8 @@
     "modifie": true,
     "nouveau": false,
     "objectifs": [
-     "Se préparer",
      "Découverte secteur / métier",
+     "Se préparer",
      "S'informer",
      "Découverte formation"
     ],
@@ -2654,7 +2654,7 @@
      "Jeunes"
     ],
     "raisons": [],
-    "sequence": 6,
+    "sequence": 7,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Réunion d'information NQT",
@@ -4089,7 +4089,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 25,
+    "places_prises": 26,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -4108,10 +4108,10 @@
   },
   "mee:827936": {
    "cycle": "",
-   "empreinte": "9e3a52bdbee114cc",
-   "modifie_jusqu": "2026-12-31T13:29:48+01:00",
+   "empreinte": "b543921852e4a3e2",
+   "modifie_jusqu": "2027-01-02T12:42:15+01:00",
    "nouveau_jusqu": "2026-12-23T02:14:05+01:00",
-   "sequence": 7,
+   "sequence": 8,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur"
@@ -4133,8 +4133,8 @@
     "modifie": true,
     "nouveau": false,
     "objectifs": [
-     "Découverte secteur / métier",
      "Se préparer",
+     "Découverte secteur / métier",
      "Aides à l'emploi",
      "S'informer"
     ],
@@ -4148,7 +4148,7 @@
      "Jeunes"
     ],
     "raisons": [],
-    "sequence": 7,
+    "sequence": 8,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "NQT : Nos quartiers ont du talent !!",
@@ -4724,7 +4724,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 18,
+    "places_prises": 19,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -4816,7 +4816,7 @@
      "HANDISCUTER"
     ],
     "organisateur": "France Travail",
-    "places_prises": 7,
+    "places_prises": 8,
     "places_total": 15,
     "publics": [
      "Personnes en situation de handicap"
@@ -4860,7 +4860,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 3,
+    "places_prises": 4,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -5116,14 +5116,14 @@
   },
   "mee:830788": {
    "cycle": "",
-   "empreinte": "5ba8bc9e8069b758",
-   "modifie_jusqu": "2027-01-01T13:15:49+01:00",
+   "empreinte": "9012d9255b8c67c8",
+   "modifie_jusqu": "2027-01-02T12:42:15+01:00",
    "nouveau_jusqu": "2026-12-25T12:21:16+01:00",
-   "sequence": 3,
+   "sequence": 4,
    "snapshot": {
     "benefices": [
-     "Candidater sans se déplacer",
-     "Opportunité d'emploi"
+     "Opportunité d'emploi",
+     "Candidater sans se déplacer"
     ],
     "code_postal": "59000",
     "cycle": "",
@@ -5156,7 +5156,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 3,
+    "sequence": 4,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Mes évènements emploi, mes opportunités",
@@ -5188,7 +5188,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Se préparer à la retraite"
     ],
@@ -5544,10 +5544,10 @@
   },
   "mee:832114": {
    "cycle": "",
-   "empreinte": "f9d19494110541c6",
-   "modifie_jusqu": "2027-01-01T13:15:49+01:00",
+   "empreinte": "69f574a0a74a85ca",
+   "modifie_jusqu": "2027-01-02T12:42:15+01:00",
    "nouveau_jusqu": "2026-12-29T13:43:20+01:00",
-   "sequence": 2,
+   "sequence": 3,
    "snapshot": {
     "benefices": [],
     "code_postal": "59150",
@@ -5589,13 +5589,13 @@
      "Recrutement",
      "Découverte formation",
      "Coaching",
-     "Marché du travail",
-     "Création d'entreprise"
+     "Création d'entreprise",
+     "Marché du travail"
     ],
     "operations": [
      "Métiers du Prendre soin",
-     "Métiers du transport et de la logistique",
      "Métiers du BTP",
+     "Métiers du transport et de la logistique",
      "TaskForceEntreprise",
      "Métiers de l Hôtellerie Restauration"
     ],
@@ -5606,7 +5606,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 2,
+    "sequence": 3,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Forum de l'Emploi Wattrelos",
@@ -5681,10 +5681,10 @@
   },
   "mee:832597": {
    "cycle": "",
-   "empreinte": "97ce7dafea3cfec9",
-   "modifie_jusqu": "2026-12-22T13:43:20+01:00",
+   "empreinte": "2dee72a38e8e0a33",
+   "modifie_jusqu": "2027-01-02T12:42:15+01:00",
    "nouveau_jusqu": "2026-12-29T13:43:20+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [
      "Formation financée"
@@ -5703,11 +5703,11 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": true,
     "objectifs": [
-     "Se préparer",
      "Découverte secteur / métier",
+     "Se préparer",
      "Aides à l'emploi",
      "S'informer",
      "Insertion",
@@ -5724,7 +5724,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 0,
+    "sequence": 1,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Formation S'ENGAGER VERS L'EMPLOI avec TOUS ENSEMBLE Tourcoing",
@@ -6177,6 +6177,51 @@
     "ville": "Lille"
    }
   },
+  "mee:833540": {
+   "cycle": "",
+   "empreinte": "1995938d5ef5d97f",
+   "modifie_jusqu": "2026-12-26T12:42:15+01:00",
+   "nouveau_jusqu": "2027-01-02T12:42:15+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59000",
+    "cycle": "",
+    "debut": "2027-03-26T09:00:00+01:00",
+    "deroulement": "Présentation de l'accompagnement par un membre de l'équipe Nos Quartiers ont du Talent dans les locaux de France Travail Lille Grand Sud",
+    "description": "Âgé(e) de moins de 31 ans et diplômé(e) d'un Bac 3 minimum, l'accompagnement \"Nos Quartiers ont du talent\" est fait pour vous. Un cadre expérimenté vous accompagne gratuitement dans votre recherche d'emploi, dans la mise en lumière de vos compétences et dans le développement de votre réseau professionnel L'accompagnement sera adapté en fonction de vos besoins et vous pourrez participer aux événements mis en place par l'association (par exemple afterwork, forum, tables rondes...).",
+    "etablissement": "Agence LILLE GRAND SUD",
+    "fin": "2027-03-26T11:30:00+01:00",
+    "id_source": "833540",
+    "intervenants": [],
+    "latitude": 50.6148796081543,
+    "longitude": 3.0390660762786865,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Coaching"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 15,
+    "publics": [
+     "Cadres",
+     "Jeunes"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Rencontre NQT pour les moins de 31 ans diplômés bac3 minimum",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/833540",
+    "ville": "Lille"
+   }
+  },
   "mee:833613": {
    "cycle": "",
    "empreinte": "a672bfe08a2ac5b8",
@@ -6391,7 +6436,7 @@
      "Métiers du numérique et informatique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 6,
+    "places_prises": 7,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -6689,10 +6734,10 @@
   },
   "mee:834490": {
    "cycle": "",
-   "empreinte": "762309f34694acc7",
-   "modifie_jusqu": "2026-12-24T13:29:48+01:00",
+   "empreinte": "69ee5c765d47ff3f",
+   "modifie_jusqu": "2027-01-02T12:42:15+01:00",
    "nouveau_jusqu": "2026-12-31T13:29:48+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [
      "Opportunité d'emploi"
@@ -6711,11 +6756,11 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": true,
     "objectifs": [
-     "S'informer",
-     "Recrutement sans CV"
+     "Recrutement sans CV",
+     "S'informer"
     ],
     "operations": [
      "Méthode de Recrutement par Simulation"
@@ -6729,7 +6774,7 @@
      "Jeunes"
     ],
     "raisons": [],
-    "sequence": 0,
+    "sequence": 1,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Découvrir la méthode de recrutement par simulation (MRS) pour élargir vos opportunités d'emploi",
