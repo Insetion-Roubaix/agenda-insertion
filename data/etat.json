@@ -224,7 +224,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 34,
+    "places_prises": 36,
     "places_total": 60,
     "publics": [
      "Tout public"
@@ -664,7 +664,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 43,
+    "places_prises": 44,
     "places_total": 50,
     "publics": [
      "Tout public"
@@ -813,7 +813,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 18,
+    "places_prises": 19,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -1077,7 +1077,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 10,
+    "places_prises": 11,
     "places_total": 50,
     "publics": [
      "Tout public"
@@ -1301,14 +1301,14 @@
   },
   "mee:817630": {
    "cycle": "",
-   "empreinte": "b5336e552eb50c97",
-   "modifie_jusqu": "2027-01-02T12:42:15+01:00",
+   "empreinte": "b9b8dfeef3738bdf",
+   "modifie_jusqu": "2027-01-03T12:49:24+01:00",
    "nouveau_jusqu": "2026-12-09T08:33:04+01:00",
-   "sequence": 9,
+   "sequence": 10,
    "snapshot": {
     "benefices": [
-     "Candidater sans se déplacer",
-     "Opportunité d'emploi"
+     "Opportunité d'emploi",
+     "Candidater sans se déplacer"
     ],
     "code_postal": "59150",
     "cycle": "",
@@ -1342,7 +1342,7 @@
     "raisons": [
      "à distance uniquement"
     ],
-    "sequence": 9,
+    "sequence": 10,
     "source": "mee",
     "statut_tri": "ecarte",
     "titre": "ABONNEMENT AUX OFFRES : \"Pour que les offres d'emploi vous trouvent avant que vous ne les cherchiez\".",
@@ -1816,7 +1816,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 60,
+    "places_prises": 62,
     "places_total": 296,
     "publics": [
      "Débutant(e) accepté(e)",
@@ -2352,7 +2352,7 @@
      "Du Stade vers l'Emploi"
     ],
     "organisateur": "France Travail",
-    "places_prises": 18,
+    "places_prises": 19,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -2401,7 +2401,7 @@
      "Du Stade vers l'Emploi"
     ],
     "organisateur": "France Travail",
-    "places_prises": 8,
+    "places_prises": 9,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -2448,7 +2448,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 6,
+    "places_prises": 7,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -2618,10 +2618,10 @@
   },
   "mee:823395": {
    "cycle": "",
-   "empreinte": "ce3b8c166a57b6d8",
-   "modifie_jusqu": "2027-01-02T12:42:15+01:00",
+   "empreinte": "ad1d045001684ec5",
+   "modifie_jusqu": "2027-01-03T12:49:24+01:00",
    "nouveau_jusqu": "2026-12-17T08:00:08+01:00",
-   "sequence": 7,
+   "sequence": 8,
    "snapshot": {
     "benefices": [],
     "code_postal": "59100",
@@ -2641,8 +2641,8 @@
     "modifie": true,
     "nouveau": false,
     "objectifs": [
-     "Découverte secteur / métier",
      "Se préparer",
+     "Découverte secteur / métier",
      "S'informer",
      "Découverte formation"
     ],
@@ -2654,7 +2654,7 @@
      "Jeunes"
     ],
     "raisons": [],
-    "sequence": 7,
+    "sequence": 8,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Réunion d'information NQT",
@@ -3268,10 +3268,10 @@
   },
   "mee:826171": {
    "cycle": "",
-   "empreinte": "a96ac17c1d4197fb",
-   "modifie_jusqu": "2027-01-01T13:15:49+01:00",
+   "empreinte": "d3bb8db105edd1f4",
+   "modifie_jusqu": "2027-01-03T12:49:24+01:00",
    "nouveau_jusqu": "2026-12-21T23:42:57+01:00",
-   "sequence": 6,
+   "sequence": 7,
    "snapshot": {
     "benefices": [],
     "code_postal": "59110",
@@ -3291,8 +3291,8 @@
     "modifie": true,
     "nouveau": false,
     "objectifs": [
-     "S'informer",
-     "Recrutement sans CV"
+     "Recrutement sans CV",
+     "S'informer"
     ],
     "operations": [
      "Méthode de Recrutement par Simulation"
@@ -3305,7 +3305,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 6,
+    "sequence": 7,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Découvrir la méthode de recrutement par simulation (MRS) pour élargir vos opportunités d'emploi",
@@ -4342,7 +4342,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 18,
+    "places_prises": 19,
     "places_total": 30,
     "publics": [
      "Public insertion par activité économique",
@@ -4689,17 +4689,17 @@
   },
   "mee:829681": {
    "cycle": "",
-   "empreinte": "4b5f6efce93bceeb",
-   "modifie_jusqu": "2026-12-31T13:29:48+01:00",
+   "empreinte": "4431ff90745f5e29",
+   "modifie_jusqu": "2027-01-03T12:49:24+01:00",
    "nouveau_jusqu": "2026-12-24T12:41:54+01:00",
-   "sequence": 2,
+   "sequence": 3,
    "snapshot": {
     "benefices": [
      "Temps complet",
      "Formation assurée",
      "CDI",
-     "Opportunité d'emploi",
-     "Développement de compétences"
+     "Développement de compétences",
+     "Opportunité d'emploi"
     ],
     "code_postal": "59650",
     "cycle": "",
@@ -4724,13 +4724,13 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 19,
+    "places_prises": 21,
     "places_total": 30,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 2,
+    "sequence": 3,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "RECRUTEMENT OUVERTURE RESTAURANT LA CÔTE & L'ARÊTE LESQUIN",
@@ -5059,10 +5059,10 @@
   },
   "mee:830769": {
    "cycle": "",
-   "empreinte": "34a08287c0cfb9e7",
-   "modifie_jusqu": "2027-01-01T13:15:49+01:00",
+   "empreinte": "d9b33ad0ed305813",
+   "modifie_jusqu": "2027-01-03T12:49:24+01:00",
    "nouveau_jusqu": "2026-12-25T12:21:16+01:00",
-   "sequence": 4,
+   "sequence": 5,
    "snapshot": {
     "benefices": [
      "Développement de compétences"
@@ -5091,8 +5091,8 @@
      "Découverte formation"
     ],
     "operations": [
-     "#TousMobilisés",
      "#TousEnImmersion",
+     "#TousMobilisés",
      "1 jour, 1 formation"
     ],
     "organisateur": "France Travail",
@@ -5105,7 +5105,7 @@
      "Bénéficiaires RSA"
     ],
     "raisons": [],
-    "sequence": 4,
+    "sequence": 5,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Atelier IMMERSION FACILITEE",
@@ -5116,14 +5116,14 @@
   },
   "mee:830788": {
    "cycle": "",
-   "empreinte": "9012d9255b8c67c8",
-   "modifie_jusqu": "2027-01-02T12:42:15+01:00",
+   "empreinte": "5ba8bc9e8069b758",
+   "modifie_jusqu": "2027-01-03T12:49:24+01:00",
    "nouveau_jusqu": "2026-12-25T12:21:16+01:00",
-   "sequence": 4,
+   "sequence": 5,
    "snapshot": {
     "benefices": [
-     "Opportunité d'emploi",
-     "Candidater sans se déplacer"
+     "Candidater sans se déplacer",
+     "Opportunité d'emploi"
     ],
     "code_postal": "59000",
     "cycle": "",
@@ -5156,7 +5156,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 4,
+    "sequence": 5,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Mes évènements emploi, mes opportunités",
@@ -5544,10 +5544,10 @@
   },
   "mee:832114": {
    "cycle": "",
-   "empreinte": "69f574a0a74a85ca",
-   "modifie_jusqu": "2027-01-02T12:42:15+01:00",
+   "empreinte": "f9d19494110541c6",
+   "modifie_jusqu": "2027-01-03T12:49:24+01:00",
    "nouveau_jusqu": "2026-12-29T13:43:20+01:00",
-   "sequence": 3,
+   "sequence": 4,
    "snapshot": {
     "benefices": [],
     "code_postal": "59150",
@@ -5589,13 +5589,13 @@
      "Recrutement",
      "Découverte formation",
      "Coaching",
-     "Création d'entreprise",
-     "Marché du travail"
+     "Marché du travail",
+     "Création d'entreprise"
     ],
     "operations": [
      "Métiers du Prendre soin",
-     "Métiers du BTP",
      "Métiers du transport et de la logistique",
+     "Métiers du BTP",
      "TaskForceEntreprise",
      "Métiers de l Hôtellerie Restauration"
     ],
@@ -5606,7 +5606,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 3,
+    "sequence": 4,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Forum de l'Emploi Wattrelos",
@@ -5681,10 +5681,10 @@
   },
   "mee:832597": {
    "cycle": "",
-   "empreinte": "2dee72a38e8e0a33",
-   "modifie_jusqu": "2027-01-02T12:42:15+01:00",
+   "empreinte": "97ce7dafea3cfec9",
+   "modifie_jusqu": "2027-01-03T12:49:24+01:00",
    "nouveau_jusqu": "2026-12-29T13:43:20+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [
      "Formation financée"
@@ -5706,8 +5706,8 @@
     "modifie": true,
     "nouveau": true,
     "objectifs": [
-     "Découverte secteur / métier",
      "Se préparer",
+     "Découverte secteur / métier",
      "Aides à l'emploi",
      "S'informer",
      "Insertion",
@@ -5724,7 +5724,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Formation S'ENGAGER VERS L'EMPLOI avec TOUS ENSEMBLE Tourcoing",
@@ -5735,10 +5735,10 @@
   },
   "mee:832600": {
    "cycle": "",
-   "empreinte": "c9ab0ce5428ca4aa",
-   "modifie_jusqu": "2026-12-30T13:20:44+01:00",
+   "empreinte": "ee1062acd385e653",
+   "modifie_jusqu": "2027-01-03T12:49:24+01:00",
    "nouveau_jusqu": "2026-12-29T13:43:20+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [
      "Formation financée"
@@ -5760,8 +5760,8 @@
     "modifie": true,
     "nouveau": true,
     "objectifs": [
-     "Découverte secteur / métier",
      "Se préparer",
+     "Découverte secteur / métier",
      "Aides à l'emploi",
      "S'informer",
      "Insertion",
@@ -5778,7 +5778,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Formation S'ENGAGER VERS L'EMPLOI avec TOUS ENSEMBLE Tourcoing",
@@ -5821,7 +5821,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 3,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -6734,10 +6734,10 @@
   },
   "mee:834490": {
    "cycle": "",
-   "empreinte": "69ee5c765d47ff3f",
-   "modifie_jusqu": "2027-01-02T12:42:15+01:00",
+   "empreinte": "762309f34694acc7",
+   "modifie_jusqu": "2027-01-03T12:49:24+01:00",
    "nouveau_jusqu": "2026-12-31T13:29:48+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [
      "Opportunité d'emploi"
@@ -6759,8 +6759,8 @@
     "modifie": true,
     "nouveau": true,
     "objectifs": [
-     "Recrutement sans CV",
-     "S'informer"
+     "S'informer",
+     "Recrutement sans CV"
     ],
     "operations": [
      "Méthode de Recrutement par Simulation"
@@ -6774,7 +6774,7 @@
      "Jeunes"
     ],
     "raisons": [],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Découvrir la méthode de recrutement par simulation (MRS) pour élargir vos opportunités d'emploi",
