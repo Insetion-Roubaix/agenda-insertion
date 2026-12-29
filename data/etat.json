@@ -31,7 +31,7 @@
      "Métiers de la culture et du spectacle"
     ],
     "organisateur": "France Travail",
-    "places_prises": 61,
+    "places_prises": 59,
     "places_total": 100,
     "publics": [
      "Professionnels du spectacle"
@@ -95,58 +95,6 @@
     "type": "Réunion d'information",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/722793",
     "ville": "Lille"
-   }
-  },
-  "mee:765601": {
-   "cycle": "",
-   "empreinte": "79a16024f02c4731",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
-   "nouveau_jusqu": "2026-11-05T17:52:23+01:00",
-   "sequence": 1,
-   "snapshot": {
-    "benefices": [
-     "Se diplômer",
-     "Formation assurée",
-     "Contrat en alternance"
-    ],
-    "code_postal": "59650",
-    "cycle": "",
-    "debut": "2026-12-22T08:30:00+01:00",
-    "deroulement": "Présentation des formations en alternance : -Serrurerie métallerie -menuiserie -charpenterie -couverture -création et entretien d'aménagements paysagers -ébénisterie -maçonnerie -carrelage et mosaïque -électricité électrotechnique -génie climatique -Chaudronnerie",
-    "description": "Présentation des formations en alternance : -Serrurerie métallerie -menuiserie -charpenterie -couverture -création et entretien d'aménagements paysagers -ébénisterie -maçonnerie -carrelage et mosaïque -électricité électrotechnique -génie climatique -Chaudronnerie",
-    "etablissement": "Agence VILLENEUVE D'ASCQ",
-    "fin": "2026-12-22T11:30:00+01:00",
-    "id_source": "765601",
-    "intervenants": [
-     "ASSOCIATION OUVRIERE DES COMPAGNONS DU D"
-    ],
-    "latitude": 50.616355895996094,
-    "longitude": 3.1364529132843018,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": false,
-    "nouveau": false,
-    "objectifs": [
-     "Découverte secteur / métier",
-     "S'informer",
-     "Découverte formation"
-    ],
-    "operations": [],
-    "organisateur": "France Travail",
-    "places_prises": 23,
-    "places_total": 30,
-    "publics": [
-     "Tout public"
-    ],
-    "raisons": [],
-    "sequence": 1,
-    "source": "mee",
-    "statut_tri": "retenu",
-    "titre": "Venez découvrir les formations des Compagnons du Devoir de villeneuve d'ascq à la place des opportunités",
-    "type": "Réunion d'information",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/765601",
-    "ville": "Villeneuve-d'Ascq"
    }
   },
   "mee:779681": {
@@ -224,7 +172,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 36,
+    "places_prises": 42,
     "places_total": 60,
     "publics": [
      "Tout public"
@@ -270,7 +218,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 49,
+    "places_prises": 50,
     "places_total": 60,
     "publics": [
      "Tout public"
@@ -285,104 +233,12 @@
     "ville": "Tourcoing"
    }
   },
-  "mee:791875": {
-   "cycle": "",
-   "empreinte": "69a09587652c94e7",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
-   "nouveau_jusqu": "2026-11-05T17:52:23+01:00",
-   "sequence": 2,
-   "snapshot": {
-    "benefices": [],
-    "code_postal": "59150",
-    "cycle": "",
-    "debut": "2026-12-22T08:00:00+01:00",
-    "deroulement": "",
-    "description": "Plongez au coeur d'un atelier dynamique et interactif, spécialement conçu pour les personnes en situation de handicap. Animé par une équipe de conseillers de Cap Emploi et France Travail, cet événement vous invite à explorer, à travers un jeu thématique captivant, la question cruciale : \"Comment aborder son handicap ?\". Vous y découvrirez des stratégies pour identifier et formuler vos besoins en matière de compensation, tout en acquérant les notions clés pour les valoriser en entretien. Cet atelier est une opportunité unique pour transformer vos défis en atouts et ouvrir de nouvelles portes vers l'emploi\"",
-    "etablissement": "Agence WATTRELOS",
-    "fin": "2026-12-22T11:00:00+01:00",
-    "id_source": "791875",
-    "intervenants": [],
-    "latitude": 50.691585540771484,
-    "longitude": 3.2323689460754395,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": false,
-    "nouveau": false,
-    "objectifs": [
-     "Se préparer",
-     "S'informer"
-    ],
-    "operations": [
-     "HANDISCUTER",
-     "La semaine du handicap"
-    ],
-    "organisateur": "Cap Emploi",
-    "places_prises": 4,
-    "places_total": 10,
-    "publics": [
-     "Personnes en situation de handicap"
-    ],
-    "raisons": [],
-    "sequence": 2,
-    "source": "mee",
-    "statut_tri": "retenu",
-    "titre": "Atelier : Comment aborder son handicap ?",
-    "type": "Atelier",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/791875",
-    "ville": "Wattrelos"
-   }
-  },
-  "mee:803801": {
-   "cycle": "",
-   "empreinte": "3a12fc86757f9e59",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
-   "nouveau_jusqu": "2026-11-18T07:11:29+01:00",
-   "sequence": 2,
-   "snapshot": {
-    "benefices": [],
-    "code_postal": "59150",
-    "cycle": "",
-    "debut": "2026-12-21T13:30:00+01:00",
-    "deroulement": "L'atelier aura lieu de 14h30 à 15h15 : présentation des différents services et outils de France Travail dans le cadre de votre inscriptions et rappel sur les droits et devoirs. Vous repartirez outillé afin d'être le plus autonome possible dans votre recherche d'emploi. N'oubliez pas de venir avec un CV à jour s'il n'est pas déjà présent sur votre espace personnel, et muni de votre smartphone et vos identifiants personnels.",
-    "description": "Bienvenue chez France Travail ! Afin de vous accompagner dans vos premiers pas et vous familiariser avec vos démarches d'inscription, nous vous invitons à participer à notre atelier \"France Travail : Mode d'emploi\". Cet atelier vous permettra de : - Découvrir les différentes prestations de France Travail. - Comprendre le fonctionnement de votre espace personnel. - Apprendre à naviguer sur notre site et utiliser nos outils numériques. - Poser toutes vos questions et obtenir des réponses pratiques et personnalisées. Pensez à apporter vos identifiants et tout documents pertinents pour faciliter votre assimilation des informations.",
-    "etablissement": "Agence WATTRELOS",
-    "fin": "2026-12-21T15:15:00+01:00",
-    "id_source": "803801",
-    "intervenants": [],
-    "latitude": 50.691585540771484,
-    "longitude": 3.2323689460754395,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": false,
-    "nouveau": false,
-    "objectifs": [
-     "Aides à l'emploi"
-    ],
-    "operations": [],
-    "organisateur": "France Travail",
-    "places_prises": 22,
-    "places_total": 22,
-    "publics": [
-     "Tout public"
-    ],
-    "raisons": [],
-    "sequence": 2,
-    "source": "mee",
-    "statut_tri": "retenu",
-    "titre": "France travail mode d'emploi !",
-    "type": "Atelier",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/803801",
-    "ville": "Wattrelos"
-   }
-  },
   "mee:809695": {
    "cycle": "",
-   "empreinte": "e6ba83d366184a1e",
-   "modifie_jusqu": "2027-01-02T12:42:15+01:00",
+   "empreinte": "dffd45bcfcb92d42",
+   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
    "nouveau_jusqu": "2026-11-27T07:18:14+01:00",
-   "sequence": 15,
+   "sequence": 16,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -412,8 +268,8 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 89,
-    "places_total": 89,
+    "places_prises": 96,
+    "places_total": 96,
     "publics": [
      "Résidents en quartier prioritaire de la ville",
      "Public insertion par activité économique",
@@ -425,7 +281,7 @@
      "Bénéficiaires RSA"
     ],
     "raisons": [],
-    "sequence": 15,
+    "sequence": 16,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Recrutement Bâtiment, manutention et nettoyage spécial clauses sociales",
@@ -558,7 +414,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 2,
     "places_total": 6,
     "publics": [
      "Tout public"
@@ -599,7 +455,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Découverte secteur / métier",
@@ -611,7 +467,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 99,
+    "places_prises": 110,
     "places_total": 110,
     "publics": [
      "Tout public"
@@ -652,7 +508,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Découverte secteur / métier",
@@ -664,7 +520,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 44,
+    "places_prises": 47,
     "places_total": 50,
     "publics": [
      "Tout public"
@@ -705,7 +561,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Découverte secteur / métier",
@@ -717,7 +573,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 5,
     "places_total": 16,
     "publics": [
      "Tout public"
@@ -916,7 +772,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 2,
+    "places_prises": 3,
     "places_total": 30,
     "publics": [
      "Pas de diplôme exigé",
@@ -959,7 +815,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Découverte secteur / métier",
@@ -1012,7 +868,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Découverte secteur / métier",
@@ -1065,7 +921,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Découverte secteur / métier",
@@ -1334,7 +1190,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 29,
+    "places_prises": 28,
     "places_total": 40,
     "publics": [
      "Tout public"
@@ -1382,7 +1238,7 @@
      "Mobilisation 50 ans et plus"
     ],
     "organisateur": "France Travail",
-    "places_prises": 8,
+    "places_prises": 10,
     "places_total": 25,
     "publics": [
      "Séniors"
@@ -1816,7 +1672,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 62,
+    "places_prises": 71,
     "places_total": 296,
     "publics": [
      "Débutant(e) accepté(e)",
@@ -2219,14 +2075,14 @@
   },
   "mee:822382": {
    "cycle": "",
-   "empreinte": "a7d8ddbda387d534",
-   "modifie_jusqu": "2027-01-01T13:15:49+01:00",
+   "empreinte": "c3b0f230108b51be",
+   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
    "nouveau_jusqu": "2026-12-16T07:53:04+01:00",
-   "sequence": 6,
+   "sequence": 7,
    "snapshot": {
     "benefices": [
-     "Opportunité d'emploi",
-     "Candidater sans se déplacer"
+     "Candidater sans se déplacer",
+     "Opportunité d'emploi"
     ],
     "code_postal": "59150",
     "cycle": "",
@@ -2252,7 +2108,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 7,
+    "places_prises": 10,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -2260,7 +2116,7 @@
     "raisons": [
      "à distance uniquement"
     ],
-    "sequence": 6,
+    "sequence": 7,
     "source": "mee",
     "statut_tri": "ecarte",
     "titre": "Organisations des démarches : tout savoir pour mieux les renseigner !",
@@ -2320,10 +2176,10 @@
   },
   "mee:822611": {
    "cycle": "",
-   "empreinte": "d9702f34d30b194e",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
+   "empreinte": "96bf31729f56d628",
+   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
    "nouveau_jusqu": "2026-12-16T07:53:04+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
@@ -2343,7 +2199,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": false,
     "objectifs": [
      "Recrutement par le sport"
@@ -2352,16 +2208,16 @@
      "Du Stade vers l'Emploi"
     ],
     "organisateur": "France Travail",
-    "places_prises": 19,
-    "places_total": 25,
+    "places_prises": 27,
+    "places_total": 30,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "retenu",
-    "titre": "Réunion d'information SVE Basket : Et si votre prochain job se jouait sur le terrain ? Prêt(e) à changer les règles du jeu ?",
+    "titre": "Réunion d'information DSVE Basket : Et si votre prochain job se jouait sur le terrain ? Prêt(e) à changer les règles du jeu ?",
     "type": "Réunion d'information",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/822611",
     "ville": "Lille"
@@ -2369,10 +2225,10 @@
   },
   "mee:822612": {
    "cycle": "",
-   "empreinte": "b759d8a904fbcc14",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
+   "empreinte": "b0fdb3a877deee6e",
+   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
    "nouveau_jusqu": "2026-12-16T07:53:04+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
@@ -2392,7 +2248,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": false,
     "objectifs": [
      "Recrutement par le sport"
@@ -2401,16 +2257,16 @@
      "Du Stade vers l'Emploi"
     ],
     "organisateur": "France Travail",
-    "places_prises": 9,
-    "places_total": 25,
+    "places_prises": 14,
+    "places_total": 30,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "retenu",
-    "titre": "Réunion d'information SVE Basket : Et si votre prochain job se jouait sur le terrain ? Prêt(e) à changer les règles du jeu ?",
+    "titre": "Réunion d'information DSVE Basket : Et si votre prochain job se jouait sur le terrain ? Prêt(e) à changer les règles du jeu ?",
     "type": "Réunion d'information",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/822612",
     "ville": "Lille"
@@ -2448,7 +2304,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 7,
+    "places_prises": 9,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -2618,10 +2474,10 @@
   },
   "mee:823395": {
    "cycle": "",
-   "empreinte": "ad1d045001684ec5",
-   "modifie_jusqu": "2027-01-03T12:49:24+01:00",
+   "empreinte": "ce3b8c166a57b6d8",
+   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
    "nouveau_jusqu": "2026-12-17T08:00:08+01:00",
-   "sequence": 8,
+   "sequence": 9,
    "snapshot": {
     "benefices": [],
     "code_postal": "59100",
@@ -2641,8 +2497,8 @@
     "modifie": true,
     "nouveau": false,
     "objectifs": [
-     "Se préparer",
      "Découverte secteur / métier",
+     "Se préparer",
      "S'informer",
      "Découverte formation"
     ],
@@ -2654,7 +2510,7 @@
      "Jeunes"
     ],
     "raisons": [],
-    "sequence": 8,
+    "sequence": 9,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Réunion d'information NQT",
@@ -2786,7 +2642,7 @@
      "IA pour Tous"
     ],
     "organisateur": "France Travail",
-    "places_prises": 7,
+    "places_prises": 9,
     "places_total": 10,
     "publics": [
      "Débutant(e) accepté(e)"
@@ -2834,7 +2690,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 76,
+    "places_prises": 82,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -2941,7 +2797,7 @@
      "Mobilisation 50 ans et plus"
     ],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 5,
     "places_total": 40,
     "publics": [
      "Séniors"
@@ -3111,6 +2967,54 @@
     "ville": "Lille"
    }
   },
+  "mee:825827": {
+   "cycle": "",
+   "empreinte": "91c9eeeace8e798e",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Développement de compétences"
+    ],
+    "code_postal": "59650",
+    "cycle": "",
+    "debut": "2027-01-19T13:00:00+01:00",
+    "deroulement": "-Accueil et introduction : présentation des intervenants et du programme. -Les missions de l'Urssaf : rôle et actions de l'Urssaf pour les entrepreneurs. -Les formalités de création : étapes clés pour immatriculer votre entreprise. -Les statuts juridiques : comparatif des différents statuts (micro-entreprise, SARL, etc.). -Cotisations et contributions sociales : comment les calculer et les payer ? -L'Acre et les aides : présentation des dispositifs d'aide à la création. --Votre protection sociale : droits et obligations en tant qu'entrepreneur. --Offres de service et accompagnement : comment bénéficier des dispositifs Urssaf ? -Échanges et questions : réponses à vos interrogations.",
+    "description": "Découvrez lors de cet atelier les missions essentielles de l'Urssaf et les étapes clés pour créer votre entreprise en toute sérénité. Vous apprendrez tout sur : Les formalités de création : comment bien démarrer votre projet ? Les différents statuts juridiques : lequel choisir pour votre activité ? Les cotisations et contributions sociales : comment les calculer et les payer ? L'Acre : une aide précieuse pour réduire vos charges sociales. Votre protection sociale : ce à quoi vous avez droit en tant qu'entrepreneur. Les offres de service et dispositifs d'accompagnement proposés par l'Urssaf",
+    "etablissement": "Agence VILLENEUVE D'ASCQ",
+    "fin": "2027-01-19T16:00:00+01:00",
+    "id_source": "825827",
+    "intervenants": [],
+    "latitude": 50.61631774902344,
+    "longitude": 3.1393399238586426,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Création d'entreprise"
+    ],
+    "operations": [
+     "Les clés pour réussir"
+    ],
+    "organisateur": "France Travail",
+    "places_prises": 6,
+    "places_total": 30,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Tout comprendre : Urssaf, formalités, cotisations et protection sociale pour entrepreneurs.",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/825827",
+    "ville": "Villeneuve-d'Ascq"
+   }
+  },
   "mee:825921": {
    "cycle": "",
    "empreinte": "39fe3117d6dbd857",
@@ -3149,7 +3053,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 7,
+    "places_prises": 16,
     "places_total": 40,
     "publics": [
      "Tout public"
@@ -3201,7 +3105,7 @@
     ],
     "operations": [],
     "organisateur": "Conseil départemental du Nord (59)",
-    "places_prises": 11,
+    "places_prises": 12,
     "places_total": 20,
     "publics": [
      "Débutant(e) accepté(e)",
@@ -3220,10 +3124,10 @@
   },
   "mee:826148": {
    "cycle": "",
-   "empreinte": "e327ecaa0eced30e",
-   "modifie_jusqu": "2027-01-01T13:15:49+01:00",
+   "empreinte": "47fd9ad751aac1e3",
+   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
    "nouveau_jusqu": "2026-12-21T23:42:57+01:00",
-   "sequence": 7,
+   "sequence": 8,
    "snapshot": {
     "benefices": [],
     "code_postal": "59110",
@@ -3243,8 +3147,8 @@
     "modifie": true,
     "nouveau": false,
     "objectifs": [
-     "Recrutement sans CV",
-     "S'informer"
+     "S'informer",
+     "Recrutement sans CV"
     ],
     "operations": [
      "Méthode de Recrutement par Simulation"
@@ -3257,7 +3161,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 7,
+    "sequence": 8,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Découvrir la méthode de recrutement par simulation (MRS) pour élargir vos opportunités d'emploi",
@@ -3268,10 +3172,10 @@
   },
   "mee:826171": {
    "cycle": "",
-   "empreinte": "d3bb8db105edd1f4",
-   "modifie_jusqu": "2027-01-03T12:49:24+01:00",
+   "empreinte": "a96ac17c1d4197fb",
+   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
    "nouveau_jusqu": "2026-12-21T23:42:57+01:00",
-   "sequence": 7,
+   "sequence": 8,
    "snapshot": {
     "benefices": [],
     "code_postal": "59110",
@@ -3291,8 +3195,8 @@
     "modifie": true,
     "nouveau": false,
     "objectifs": [
-     "Recrutement sans CV",
-     "S'informer"
+     "S'informer",
+     "Recrutement sans CV"
     ],
     "operations": [
      "Méthode de Recrutement par Simulation"
@@ -3305,7 +3209,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 7,
+    "sequence": 8,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Découvrir la méthode de recrutement par simulation (MRS) pour élargir vos opportunités d'emploi",
@@ -3345,7 +3249,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 1,
     "places_total": 60,
     "publics": [
      "Tout public"
@@ -3358,63 +3262,6 @@
     "type": "Réunion d'information",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/826382",
     "ville": "Villeneuve-d'Ascq"
-   }
-  },
-  "mee:826527": {
-   "cycle": "",
-   "empreinte": "25612bd0fab185e8",
-   "modifie_jusqu": "2026-12-27T11:51:40+01:00",
-   "nouveau_jusqu": "2026-12-21T23:42:57+01:00",
-   "sequence": 4,
-   "snapshot": {
-    "benefices": [
-     "Développement de compétences"
-    ],
-    "code_postal": "59000",
-    "cycle": "",
-    "debut": "2026-12-21T13:00:00+01:00",
-    "deroulement": "Présentation des dispositifs et des outils permettant de rechercher et de mettre en place une période d'immersion en entreprise. Échanges autour des expériences et des opportunités offertes par l'immersion pour mieux définir son projet professionnel et faciliter son insertion sur le marché du travail.",
-    "description": "Découvrez l'immersion professionnelle : un véritable atout pour votre parcours ! Vous souhaitez découvrir un métier, explorer un nouveau secteur d'activité ou confirmer votre projet professionnel ? Participez à cet événement pour découvrir comment trouver une période d'immersion professionnelle, identifier les opportunités et connaître les démarches pour la mettre en place. Ce temps d'échange sera également l'occasion de réfléchir aux nombreux bénéfices de l'immersion : développer de nouvelles compétences, découvrir la réalité d'un métier, gagner en expérience, élargir son réseau professionnel et affiner son projet. Un moment pour s'informer, échanger et envisager l'immersion comme un véritable tremplin vers votre avenir professionnel !",
-    "etablissement": "Agence LILLE GRAND SUD",
-    "fin": "2026-12-21T15:30:00+01:00",
-    "id_source": "826527",
-    "intervenants": [],
-    "latitude": 50.6148796081543,
-    "longitude": 3.0390660762786865,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": true,
-    "nouveau": true,
-    "objectifs": [
-     "Découverte secteur / métier",
-     "Aides à l'emploi",
-     "S'informer",
-     "Stratégie et techniques de recherches d'emploi",
-     "Découverte formation"
-    ],
-    "operations": [
-     "#TousMobilisés",
-     "#TousEnImmersion",
-     "1 jour, 1 formation"
-    ],
-    "organisateur": "France Travail",
-    "places_prises": 79,
-    "places_total": 90,
-    "publics": [
-     "Pas de diplôme exigé",
-     "Débutant(e) accepté(e)",
-     "Tout public",
-     "Bénéficiaires RSA"
-    ],
-    "raisons": [],
-    "sequence": 4,
-    "source": "mee",
-    "statut_tri": "retenu",
-    "titre": "Atelier IMMERSION FACILITEE",
-    "type": "Atelier",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/826527",
-    "ville": "Lille"
    }
   },
   "mee:827025": {
@@ -3491,7 +3338,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Recrutement"
@@ -3543,7 +3390,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Recrutement"
@@ -3552,7 +3399,7 @@
      "Métiers du Prendre soin"
     ],
     "organisateur": "France Travail",
-    "places_prises": 3,
+    "places_prises": 5,
     "places_total": 9,
     "publics": [
      "Tout public"
@@ -3653,7 +3500,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 2,
+    "places_prises": 4,
     "places_total": 30,
     "publics": [
      "Cadres"
@@ -3670,10 +3517,10 @@
   },
   "mee:827585": {
    "cycle": "",
-   "empreinte": "c8057e5032f6c7c1",
-   "modifie_jusqu": "2027-01-01T13:15:49+01:00",
+   "empreinte": "3970304070876a18",
+   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
    "nouveau_jusqu": "2026-12-23T02:14:05+01:00",
-   "sequence": 5,
+   "sequence": 6,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -3681,8 +3528,8 @@
      "Temps partiel",
      "Contrat saisonnier",
      "CDI",
-     "Candidater sans se déplacer",
-     "Opportunité d'emploi"
+     "Opportunité d'emploi",
+     "Candidater sans se déplacer"
     ],
     "code_postal": "59110",
     "cycle": "",
@@ -3712,7 +3559,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 8,
+    "places_prises": 10,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -3720,7 +3567,7 @@
     "raisons": [
      "à distance uniquement"
     ],
-    "sequence": 5,
+    "sequence": 6,
     "source": "mee",
     "statut_tri": "ecarte",
     "titre": "Vous voulez travailler en Europe ? Venez découvrir le portail EURES",
@@ -3899,7 +3746,7 @@
      "en physique"
     ],
     "modifie": true,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "S'informer"
     ],
@@ -3907,7 +3754,7 @@
      "#TousEnImmersion"
     ],
     "organisateur": "France Travail",
-    "places_prises": 2,
+    "places_prises": 5,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -3952,7 +3799,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 5,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -4089,7 +3936,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 26,
+    "places_prises": 32,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -4108,10 +3955,10 @@
   },
   "mee:827936": {
    "cycle": "",
-   "empreinte": "b543921852e4a3e2",
-   "modifie_jusqu": "2027-01-02T12:42:15+01:00",
+   "empreinte": "9e3a52bdbee114cc",
+   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
    "nouveau_jusqu": "2026-12-23T02:14:05+01:00",
-   "sequence": 8,
+   "sequence": 9,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur"
@@ -4133,8 +3980,8 @@
     "modifie": true,
     "nouveau": false,
     "objectifs": [
-     "Se préparer",
      "Découverte secteur / métier",
+     "Se préparer",
      "Aides à l'emploi",
      "S'informer"
     ],
@@ -4148,7 +3995,7 @@
      "Jeunes"
     ],
     "raisons": [],
-    "sequence": 8,
+    "sequence": 9,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "NQT : Nos quartiers ont du talent !!",
@@ -4261,10 +4108,10 @@
   },
   "mee:828310": {
    "cycle": "",
-   "empreinte": "dcd95222382cbc71",
-   "modifie_jusqu": "2026-12-25T12:21:16+01:00",
+   "empreinte": "0a4aab6db37148ae",
+   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
    "nouveau_jusqu": "2026-12-23T16:59:29+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -4286,7 +4133,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": false,
     "objectifs": [
      "Insertion",
@@ -4294,13 +4141,13 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 17,
-    "places_total": 17,
+    "places_prises": 20,
+    "places_total": 20,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Votre opportunité d'emploi dans le bâtiment et le nettoyage vous attend avec la structure Insertim",
@@ -4342,7 +4189,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 19,
+    "places_prises": 25,
     "places_total": 30,
     "publics": [
      "Public insertion par activité économique",
@@ -4412,10 +4259,10 @@
   },
   "mee:829184": {
    "cycle": "",
-   "empreinte": "8b2763ae8676534f",
-   "modifie_jusqu": "2026-12-16T16:59:29+01:00",
+   "empreinte": "5e519ce0addb172b",
+   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
    "nouveau_jusqu": "2026-12-23T16:59:29+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [
      "Rencontre recruteur",
@@ -4435,7 +4282,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": false,
     "objectifs": [
      "Recrutement par le sport"
@@ -4444,16 +4291,16 @@
      "Du Stade vers l'Emploi"
     ],
     "organisateur": "France Travail",
-    "places_prises": 0,
-    "places_total": 25,
+    "places_prises": 5,
+    "places_total": 30,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 0,
+    "sequence": 1,
     "source": "mee",
     "statut_tri": "retenu",
-    "titre": "Réunion d'information SVE Basket : Et si votre prochain job se jouait sur le terrain ? Prêt(e) à changer les règles du jeu ?",
+    "titre": "Réunion d'information DSVE Basket : Et si votre prochain job se jouait sur le terrain ? Prêt(e) à changer les règles du jeu ?",
     "type": "Réunion d'information",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/829184",
     "ville": "Lille"
@@ -4536,7 +4383,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 2,
+    "places_prises": 5,
     "places_total": 6,
     "publics": [
      "Tout public"
@@ -4582,7 +4429,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 6,
     "places_total": 6,
     "publics": [
      "Tout public"
@@ -4601,10 +4448,10 @@
   },
   "mee:829658": {
    "cycle": "",
-   "empreinte": "c1ef78f44b6b4215",
-   "modifie_jusqu": "2026-12-17T12:41:54+01:00",
+   "empreinte": "67fa3bdb5fb51f70",
+   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
    "nouveau_jusqu": "2026-12-24T12:41:54+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [],
     "code_postal": "59110",
@@ -4621,7 +4468,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": false,
     "objectifs": [
      "Aides à l'emploi"
@@ -4629,12 +4476,12 @@
     "operations": [],
     "organisateur": "France Travail",
     "places_prises": 1,
-    "places_total": 6,
+    "places_total": 3,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 0,
+    "sequence": 1,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Pix emploi la madeleine",
@@ -4689,17 +4536,17 @@
   },
   "mee:829681": {
    "cycle": "",
-   "empreinte": "4431ff90745f5e29",
-   "modifie_jusqu": "2027-01-03T12:49:24+01:00",
+   "empreinte": "4b5f6efce93bceeb",
+   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
    "nouveau_jusqu": "2026-12-24T12:41:54+01:00",
-   "sequence": 3,
+   "sequence": 4,
    "snapshot": {
     "benefices": [
      "Temps complet",
      "Formation assurée",
      "CDI",
-     "Développement de compétences",
-     "Opportunité d'emploi"
+     "Opportunité d'emploi",
+     "Développement de compétences"
     ],
     "code_postal": "59650",
     "cycle": "",
@@ -4724,13 +4571,13 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 21,
+    "places_prises": 25,
     "places_total": 30,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 3,
+    "sequence": 4,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "RECRUTEMENT OUVERTURE RESTAURANT LA CÔTE & L'ARÊTE LESQUIN",
@@ -4741,10 +4588,10 @@
   },
   "mee:830069": {
    "cycle": "",
-   "empreinte": "40d5a1f256e1dc5f",
-   "modifie_jusqu": "2026-12-18T12:21:16+01:00",
+   "empreinte": "4f84167b00e14d2a",
+   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
    "nouveau_jusqu": "2026-12-25T12:21:16+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [],
     "code_postal": "59000",
@@ -4761,20 +4608,20 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": false,
     "objectifs": [
      "S'informer"
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 10,
-    "places_total": 50,
+    "places_prises": 50,
+    "places_total": 52,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 0,
+    "sequence": 1,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Atelier \"Premier Repères\" : tout savoir sur votre parcours à France Travail",
@@ -4816,7 +4663,7 @@
      "HANDISCUTER"
     ],
     "organisateur": "France Travail",
-    "places_prises": 8,
+    "places_prises": 10,
     "places_total": 15,
     "publics": [
      "Personnes en situation de handicap"
@@ -4860,7 +4707,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 6,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -5150,7 +4997,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 3,
+    "places_prises": 4,
     "places_total": 40,
     "publics": [
      "Tout public"
@@ -5194,7 +5041,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 11,
     "places_total": 25,
     "publics": [
      "Séniors"
@@ -5209,12 +5056,56 @@
     "ville": "La Madeleine"
    }
   },
+  "mee:831543": {
+   "cycle": "",
+   "empreinte": "156342c819a4ccd0",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59800",
+    "cycle": "",
+    "debut": "2027-01-18T08:00:00+01:00",
+    "deroulement": "",
+    "description": "Découvrez les outils qui peuvent faciliter vos démarches et votre parcours professionnel en France : Trade Emploi, Trouver un emploi en France, les cours de français langue étrangère (FLE) et l'accompagnement proposé par nos structures partenaires. Nous présenterons également votre espace personnel France Travail, l'actualisation, l'organisation de vos démarches, ainsi que les outils France Travail.",
+    "etablissement": "Agence LILLE VAUCANSON",
+    "fin": "2027-01-18T10:30:00+01:00",
+    "id_source": "831543",
+    "intervenants": [],
+    "latitude": 50.629539489746094,
+    "longitude": 3.0941009521484375,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "S'informer"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 2,
+    "places_total": 30,
+    "publics": [
+     "Etrangers Primo Arrivants"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Comprendre les services de France Travail pour mieux avancer",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/831543",
+    "ville": "Lille"
+   }
+  },
   "mee:831744": {
    "cycle": "",
-   "empreinte": "d1218587107c4a6a",
-   "modifie_jusqu": "2026-12-29T13:43:20+01:00",
+   "empreinte": "5c74c39fb8bb1ea7",
+   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
    "nouveau_jusqu": "2026-12-28T14:00:12+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [],
     "code_postal": "59160",
@@ -5232,16 +5123,16 @@
      "en physique"
     ],
     "modifie": true,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
-     "S'informer",
-     "Recrutement sans CV"
+     "Recrutement sans CV",
+     "S'informer"
     ],
     "operations": [
      "Méthode de Recrutement par Simulation"
     ],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 1,
     "places_total": 15,
     "publics": [
      "Pas de diplôme exigé",
@@ -5249,7 +5140,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Découvrir la méthode de recrutement par simulation (MRS) pour élargir vos opportunités d'emploi",
@@ -5281,7 +5172,7 @@
      "en physique"
     ],
     "modifie": true,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Recrutement sans CV",
      "S'informer"
@@ -5330,7 +5221,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "S'informer",
      "Découverte formation",
@@ -5338,7 +5229,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 9,
+    "places_prises": 12,
     "places_total": 40,
     "publics": [
      "Tout public"
@@ -5375,8 +5266,8 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
-    "nouveau": true,
+    "modifie": false,
+    "nouveau": false,
     "objectifs": [
      "Recrutement"
     ],
@@ -5384,7 +5275,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 8,
+    "places_prises": 11,
     "places_total": 20,
     "publics": [
      "Femmes – mixité professionnelle"
@@ -5424,7 +5315,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "S'informer"
     ],
@@ -5521,13 +5412,13 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Découverte formation"
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 8,
+    "places_prises": 16,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -5581,7 +5472,7 @@
      "en physique"
     ],
     "modifie": true,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Découverte secteur / métier",
      "Aides à l'emploi",
@@ -5600,7 +5491,7 @@
      "Métiers de l Hôtellerie Restauration"
     ],
     "organisateur": "France Travail",
-    "places_prises": 6,
+    "places_prises": 12,
     "places_total": 600,
     "publics": [
      "Tout public"
@@ -5648,7 +5539,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Recrutement",
      "Marché du travail"
@@ -5704,7 +5595,7 @@
      "en physique"
     ],
     "modifie": true,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Se préparer",
      "Découverte secteur / métier",
@@ -5717,7 +5608,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 2,
     "places_total": 20,
     "publics": [
      "Pas de diplôme exigé",
@@ -5758,7 +5649,7 @@
      "en physique"
     ],
     "modifie": true,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Se préparer",
      "Découverte secteur / métier",
@@ -5814,7 +5705,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "S'informer",
      "Découverte formation"
@@ -5866,13 +5757,13 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Découverte formation"
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 2,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -5916,7 +5807,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Découverte formation"
     ],
@@ -5972,7 +5863,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 6,
+    "places_prises": 9,
     "places_total": 9,
     "publics": [
      "Tout public"
@@ -5987,12 +5878,61 @@
     "ville": "Lille"
    }
   },
-  "mee:833484": {
+  "mee:833477": {
    "cycle": "",
-   "empreinte": "6d1e753db2c28ba6",
-   "modifie_jusqu": "2026-12-23T13:20:44+01:00",
-   "nouveau_jusqu": "2026-12-30T13:20:44+01:00",
+   "empreinte": "89f53039a64d8fb6",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
    "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Développement de compétences"
+    ],
+    "code_postal": "59800",
+    "cycle": "",
+    "debut": "2027-01-14T09:00:00+01:00",
+    "deroulement": "Comprendre les attentes du recruteur lors d'un job dating Identifier les informations essentielles à présenter Construire une présentation claire en quelques minutes Valoriser son parcours, ses compétences et sa motivation Adopter la bonne posture face au recruteur Repérer les erreurs à éviter Temps d'échange et réponses aux questions",
+    "description": "Lors d'un job dating, vous disposez de quelques minutes pour donner envie au recruteur d'en savoir plus sur vous. Cette visioconférence vous permettra de préparer une présentation courte, claire et convaincante. Vous découvrirez comment parler de votre parcours, mettre en avant vos compétences et expliquer votre motivation sans réciter votre CV. Le lien de connexion sera envoyé par e-mail le matin de la visioconférence. Pensez à vérifier vos courriers indésirables.",
+    "etablissement": "Agence LILLE VAUCANSON",
+    "fin": "2027-01-14T12:00:00+01:00",
+    "id_source": "833477",
+    "intervenants": [],
+    "latitude": 50.629539489746094,
+    "longitude": 3.0941009521484375,
+    "modalites": [
+     "à distance"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Aides à l'emploi",
+     "Coaching"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 15,
+    "places_total": 150,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [
+     "à distance uniquement"
+    ],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "ecarte",
+    "titre": "Réussir son job dating : convaincre un recruteur en 5 minutes",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/833477",
+    "ville": "Lille"
+   }
+  },
+  "mee:833484": {
+   "cycle": "annule",
+   "empreinte": "6d1e753db2c28ba6",
+   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
+   "nouveau_jusqu": "2026-12-30T13:20:44+01:00",
+   "sequence": 1,
    "snapshot": {
     "benefices": [],
     "code_postal": "59110",
@@ -6060,7 +6000,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 4,
     "places_total": 15,
     "publics": [
      "Cadres",
@@ -6436,7 +6376,7 @@
      "Métiers du numérique et informatique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 7,
+    "places_prises": 19,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -6535,7 +6475,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 15,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -6629,7 +6569,7 @@
     ],
     "operations": [],
     "organisateur": "La Halle de l'emploi",
-    "places_prises": 0,
+    "places_prises": 3,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -6734,10 +6674,10 @@
   },
   "mee:834490": {
    "cycle": "",
-   "empreinte": "762309f34694acc7",
-   "modifie_jusqu": "2027-01-03T12:49:24+01:00",
+   "empreinte": "69ee5c765d47ff3f",
+   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
    "nouveau_jusqu": "2026-12-31T13:29:48+01:00",
-   "sequence": 2,
+   "sequence": 3,
    "snapshot": {
     "benefices": [
      "Opportunité d'emploi"
@@ -6759,8 +6699,8 @@
     "modifie": true,
     "nouveau": true,
     "objectifs": [
-     "S'informer",
-     "Recrutement sans CV"
+     "Recrutement sans CV",
+     "S'informer"
     ],
     "operations": [
      "Méthode de Recrutement par Simulation"
@@ -6774,7 +6714,7 @@
      "Jeunes"
     ],
     "raisons": [],
-    "sequence": 2,
+    "sequence": 3,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Découvrir la méthode de recrutement par simulation (MRS) pour élargir vos opportunités d'emploi",
@@ -6857,7 +6797,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 2,
     "places_total": 15,
     "publics": [
      "Jeunes"
@@ -6953,7 +6893,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 2,
     "places_total": 220,
     "publics": [
      "Bénéficiaires RSA"
@@ -6966,6 +6906,1207 @@
     "type": "Job dating",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/835387",
     "ville": "Lille"
+   }
+  },
+  "mee:835657": {
+   "cycle": "",
+   "empreinte": "7e95d395e1fd49bb",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59110",
+    "cycle": "",
+    "debut": "2027-01-11T12:30:00+01:00",
+    "deroulement": "rendez-vous de 45 min afin de compléter la demande d'inscription ou la mise à jour du profil de compétences",
+    "description": "rendez-vous inscription en ligne ou la mise à jour du profil de compétences, en accompagnement avec les volontaires en service civique. Réservé aux demandeurs d'emploi de l'agence de La Madeleine.",
+    "etablissement": "Agence LA MADELEINE",
+    "fin": "2027-01-11T15:45:00+01:00",
+    "id_source": "835657",
+    "intervenants": [],
+    "latitude": 50.64491271972656,
+    "longitude": 3.072129964828491,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Se préparer"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 1,
+    "places_total": 6,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [
+     "à regarder : reserve aux"
+    ],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "a_verifier",
+    "titre": "rendez-vous inscription en ligne ou la mise à jour du profil de compétences",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/835657",
+    "ville": "La Madeleine"
+   }
+  },
+  "mee:835658": {
+   "cycle": "",
+   "empreinte": "beab2682298436ee",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59110",
+    "cycle": "",
+    "debut": "2027-01-12T12:30:00+01:00",
+    "deroulement": "Accompagné.e.s de nos agents, venez effectuer votre test PIX emploi.",
+    "description": "Venez compléter votre PIX emploi pour les chercheurs d'emploi de La Madeleine",
+    "etablissement": "Agence LA MADELEINE",
+    "fin": "2027-01-12T15:45:00+01:00",
+    "id_source": "835658",
+    "intervenants": [],
+    "latitude": 50.645626068115234,
+    "longitude": 3.07265305519104,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Aides à l'emploi"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 1,
+    "places_total": 6,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Pix emploi la madeleine",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/835658",
+    "ville": "La Madeleine"
+   }
+  },
+  "mee:835662": {
+   "cycle": "",
+   "empreinte": "c287bd8a695ec0e3",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59110",
+    "cycle": "",
+    "debut": "2027-01-13T12:30:00+01:00",
+    "deroulement": "Accompagné.e.s de nos agents, venez effectuer votre test PIX emploi.",
+    "description": "Venez compléter votre PIX emploi pour les chercheurs d'emploi de La Madeleine",
+    "etablissement": "Agence LA MADELEINE",
+    "fin": "2027-01-13T15:45:00+01:00",
+    "id_source": "835662",
+    "intervenants": [],
+    "latitude": 50.645626068115234,
+    "longitude": 3.07265305519104,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Aides à l'emploi"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 6,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Pix emploi la madeleine",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/835662",
+    "ville": "La Madeleine"
+   }
+  },
+  "mee:835665": {
+   "cycle": "",
+   "empreinte": "9c572d83be2679b6",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59110",
+    "cycle": "",
+    "debut": "2027-01-14T12:30:00+01:00",
+    "deroulement": "rendez-vous de 45 min afin de compléter la demande d'inscription ou la mise à jour du profil de compétences",
+    "description": "rendez-vous inscription en ligne ou la mise à jour du profil de compétences, en accompagnement avec les volontaires en service civique. Réservé aux demandeurs d'emploi de l'agence de La Madeleine.",
+    "etablissement": "Agence LA MADELEINE",
+    "fin": "2027-01-14T15:45:00+01:00",
+    "id_source": "835665",
+    "intervenants": [],
+    "latitude": 50.64491271972656,
+    "longitude": 3.072129964828491,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Se préparer"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 6,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [
+     "à regarder : reserve aux"
+    ],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "a_verifier",
+    "titre": "rendez-vous inscription en ligne ou la mise à jour du profil de compétences",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/835665",
+    "ville": "La Madeleine"
+   }
+  },
+  "mee:835668": {
+   "cycle": "",
+   "empreinte": "7b3d9a0cdcdb7436",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59110",
+    "cycle": "",
+    "debut": "2027-01-18T12:30:00+01:00",
+    "deroulement": "rendez-vous de 45 min afin de compléter la demande d'inscription ou la mise à jour du profil de compétences",
+    "description": "rendez-vous inscription en ligne ou la mise à jour du profil de compétences, en accompagnement avec les volontaires en service civique. Réservé aux demandeurs d'emploi de l'agence de La Madeleine.",
+    "etablissement": "Agence LA MADELEINE",
+    "fin": "2027-01-18T15:45:00+01:00",
+    "id_source": "835668",
+    "intervenants": [],
+    "latitude": 50.64491271972656,
+    "longitude": 3.072129964828491,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Se préparer"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 6,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [
+     "à regarder : reserve aux"
+    ],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "a_verifier",
+    "titre": "rendez-vous inscription en ligne ou la mise à jour du profil de compétences",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/835668",
+    "ville": "La Madeleine"
+   }
+  },
+  "mee:835670": {
+   "cycle": "",
+   "empreinte": "fa6f06c48660fc0d",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59110",
+    "cycle": "",
+    "debut": "2027-01-19T12:30:00+01:00",
+    "deroulement": "Accompagné.e.s de nos agents, venez effectuer votre test PIX emploi.",
+    "description": "Venez compléter votre PIX emploi pour les chercheurs d'emploi de La Madeleine",
+    "etablissement": "Agence LA MADELEINE",
+    "fin": "2027-01-19T15:45:00+01:00",
+    "id_source": "835670",
+    "intervenants": [],
+    "latitude": 50.645626068115234,
+    "longitude": 3.07265305519104,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Aides à l'emploi"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 6,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Pix emploi la madeleine",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/835670",
+    "ville": "La Madeleine"
+   }
+  },
+  "mee:835671": {
+   "cycle": "",
+   "empreinte": "e1f273ac3ca2c9c2",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59110",
+    "cycle": "",
+    "debut": "2027-01-20T12:30:00+01:00",
+    "deroulement": "Accompagné.e.s de nos agents, venez effectuer votre test PIX emploi.",
+    "description": "Venez compléter votre PIX emploi pour les chercheurs d'emploi de La Madeleine",
+    "etablissement": "Agence LA MADELEINE",
+    "fin": "2027-01-20T15:45:00+01:00",
+    "id_source": "835671",
+    "intervenants": [],
+    "latitude": 50.645626068115234,
+    "longitude": 3.07265305519104,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Aides à l'emploi"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 6,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Pix emploi la madeleine",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/835671",
+    "ville": "La Madeleine"
+   }
+  },
+  "mee:835673": {
+   "cycle": "",
+   "empreinte": "5eca3cf854a2ada3",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59110",
+    "cycle": "",
+    "debut": "2027-01-21T12:30:00+01:00",
+    "deroulement": "rendez-vous de 45 min afin de compléter la demande d'inscription ou la mise à jour du profil de compétences",
+    "description": "rendez-vous inscription en ligne ou la mise à jour du profil de compétences, en accompagnement avec les volontaires en service civique. Réservé aux demandeurs d'emploi de l'agence de La Madeleine.",
+    "etablissement": "Agence LA MADELEINE",
+    "fin": "2027-01-21T15:45:00+01:00",
+    "id_source": "835673",
+    "intervenants": [],
+    "latitude": 50.64491271972656,
+    "longitude": 3.072129964828491,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Se préparer"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 3,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [
+     "à regarder : reserve aux"
+    ],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "a_verifier",
+    "titre": "rendez-vous inscription en ligne ou la mise à jour du profil de compétences",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/835673",
+    "ville": "La Madeleine"
+   }
+  },
+  "mee:835677": {
+   "cycle": "",
+   "empreinte": "1399c3ac98a5815f",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59110",
+    "cycle": "",
+    "debut": "2027-01-25T12:30:00+01:00",
+    "deroulement": "rendez-vous de 45 min afin de compléter la demande d'inscription ou la mise à jour du profil de compétences",
+    "description": "rendez-vous inscription en ligne ou la mise à jour du profil de compétences, en accompagnement avec les volontaires en service civique. Réservé aux demandeurs d'emploi de l'agence de La Madeleine.",
+    "etablissement": "Agence LA MADELEINE",
+    "fin": "2027-01-25T15:45:00+01:00",
+    "id_source": "835677",
+    "intervenants": [],
+    "latitude": 50.64491271972656,
+    "longitude": 3.072129964828491,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Se préparer"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 6,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [
+     "à regarder : reserve aux"
+    ],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "a_verifier",
+    "titre": "rendez-vous inscription en ligne ou la mise à jour du profil de compétences",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/835677",
+    "ville": "La Madeleine"
+   }
+  },
+  "mee:835679": {
+   "cycle": "",
+   "empreinte": "211d750beca6ecfe",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59110",
+    "cycle": "",
+    "debut": "2027-01-26T12:30:00+01:00",
+    "deroulement": "Accompagné.e.s de nos agents, venez effectuer votre test PIX emploi.",
+    "description": "Venez compléter votre PIX emploi pour les chercheurs d'emploi de La Madeleine",
+    "etablissement": "Agence LA MADELEINE",
+    "fin": "2027-01-26T15:45:00+01:00",
+    "id_source": "835679",
+    "intervenants": [],
+    "latitude": 50.645626068115234,
+    "longitude": 3.07265305519104,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Aides à l'emploi"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 1,
+    "places_total": 6,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Pix emploi la madeleine",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/835679",
+    "ville": "La Madeleine"
+   }
+  },
+  "mee:835683": {
+   "cycle": "",
+   "empreinte": "85b74ac197c6415d",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59110",
+    "cycle": "",
+    "debut": "2027-01-27T12:30:00+01:00",
+    "deroulement": "Accompagné.e.s de nos agents, venez effectuer votre test PIX emploi.",
+    "description": "Venez compléter votre PIX emploi pour les chercheurs d'emploi de La Madeleine",
+    "etablissement": "Agence LA MADELEINE",
+    "fin": "2027-01-27T15:45:00+01:00",
+    "id_source": "835683",
+    "intervenants": [],
+    "latitude": 50.645626068115234,
+    "longitude": 3.07265305519104,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Aides à l'emploi"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 6,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Pix emploi la madeleine",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/835683",
+    "ville": "La Madeleine"
+   }
+  },
+  "mee:835688": {
+   "cycle": "",
+   "empreinte": "b070105ff0fb4e00",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59110",
+    "cycle": "",
+    "debut": "2027-01-28T12:30:00+01:00",
+    "deroulement": "rendez-vous de 45 min afin de compléter la demande d'inscription ou la mise à jour du profil de compétences",
+    "description": "rendez-vous inscription en ligne ou la mise à jour du profil de compétences, en accompagnement avec les volontaires en service civique. Réservé aux demandeurs d'emploi de l'agence de La Madeleine.",
+    "etablissement": "Agence LA MADELEINE",
+    "fin": "2027-01-28T15:45:00+01:00",
+    "id_source": "835688",
+    "intervenants": [],
+    "latitude": 50.64491271972656,
+    "longitude": 3.072129964828491,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Se préparer"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 6,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [
+     "à regarder : reserve aux"
+    ],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "a_verifier",
+    "titre": "rendez-vous inscription en ligne ou la mise à jour du profil de compétences",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/835688",
+    "ville": "La Madeleine"
+   }
+  },
+  "mee:835749": {
+   "cycle": "",
+   "empreinte": "9ff1bbaff3f1ffe8",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59160",
+    "cycle": "",
+    "debut": "2027-01-27T08:30:00+01:00",
+    "deroulement": "Réunion d'information collective en présentiel de 2h",
+    "description": "Vous avez 50 ans et plus. Faites le point sur votre situation , votre parcours et vos besoins. Prenez conscience de votre expérience et de vos compétences, pour valoriser vos atouts auprès des entreprises. Découvrez: - Les informations sur le marché du travail local ( Les entreprises et les secteurs qui recrutent, ls métiers porteurs). - Les services et les outils pour les 50 ans et plus. - Les dispositifs pour booster votre recherche d'emploi.",
+    "etablissement": "Agence LOMME",
+    "fin": "2027-01-27T11:30:00+01:00",
+    "id_source": "835749",
+    "intervenants": [],
+    "latitude": 50.64501190185547,
+    "longitude": 2.9975790977478027,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "S'informer",
+     "Marché du travail"
+    ],
+    "operations": [
+     "Mobilisation 50 ans et plus"
+    ],
+    "organisateur": "France Travail",
+    "places_prises": 2,
+    "places_total": 10,
+    "publics": [
+     "Séniors"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "atelier SENIOR 360",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/835749",
+    "ville": "Lille"
+   }
+  },
+  "mee:835758": {
+   "cycle": "",
+   "empreinte": "9b8f29e3f030c5a8",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59100",
+    "cycle": "",
+    "debut": "2027-01-27T13:00:00+01:00",
+    "deroulement": "",
+    "description": "Tu viens d'obtenir ton diplôme, tu es jeunes diplômé et tu te demandes par où commencer ? Ce webinaire est fait pour toi. Proposé en partenariat avec France Travail et animé par Parkour59, il te présente Cyclo Impact, un parcours gratuit d'accompagnement vers l'emploi: visite d'entreprises, rencontres avec des professionnels, socio-sport pour développer tes compétences, entretiens et suivi individuel. Tu repars avec des pistes concrètes pour valoriser ton diplôme, découvrir les secteurs qui recrutent et décrocher un premier poste. Un temps d'échange en direct te permettra de poser toutes tes questions. Gratuit, en ligne, sans prérequis. Rejoins-nous le mercredi 27 janvier à 14h en visio. Projet cofinancé par le Fonds social européen.",
+    "etablissement": "Agence ROUBAIX LES PRES",
+    "fin": "2027-01-27T15:00:00+01:00",
+    "id_source": "835758",
+    "intervenants": [
+     "PARKOUR 59"
+    ],
+    "latitude": 50.68491744995117,
+    "longitude": 3.1933209896087646,
+    "modalites": [
+     "à distance"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Se préparer",
+     "Aides à l'emploi",
+     "Insertion",
+     "Stratégie et techniques de recherches d'emploi",
+     "Marché du travail"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 200,
+    "publics": [
+     "Jeunes"
+    ],
+    "raisons": [
+     "à distance uniquement"
+    ],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "ecarte",
+    "titre": "Diplômé(e)e, et maintenant ? Décroche ton premier job avec Cyclo Impact !",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/835758",
+    "ville": "Roubaix"
+   }
+  },
+  "mee:836052": {
+   "cycle": "",
+   "empreinte": "ce1c53b28e72dff9",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59800",
+    "cycle": "",
+    "debut": "2027-01-19T09:00:00+01:00",
+    "deroulement": "Atelier collectif.",
+    "description": "Venez participer à un atelier dédié aux techniques de recherche d'emploi. Objectifs de l'atelier : - Apprendre à préparer une candidature efficace (CV, lettre de motivation) - Découvrir les outils et sites pour rechercher un emploi - Savoir répondre aux offres et faire des candidatures spontanées - Organiser et suivre ses démarches - Échanger des conseils pratiques Atelier interactif avec des temps pratiques pour vous aider concrètement dans vos démarches.",
+    "etablissement": "Agence LILLE VAUCANSON",
+    "fin": "2027-01-19T12:00:00+01:00",
+    "id_source": "836052",
+    "intervenants": [],
+    "latitude": 50.629539489746094,
+    "longitude": 3.0941009521484375,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Se préparer",
+     "Aides à l'emploi",
+     "S'informer",
+     "Stratégie et techniques de recherches d'emploi"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 30,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [
+     "à regarder : reserve au"
+    ],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "a_verifier",
+    "titre": "Atelier techniques de recherche d'emploi (réservé au public de l'agence Lille Vaucanson)",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/836052",
+    "ville": "Lille"
+   }
+  },
+  "mee:836057": {
+   "cycle": "",
+   "empreinte": "8db553fde97abf73",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59800",
+    "cycle": "",
+    "debut": "2027-01-11T08:00:00+01:00",
+    "deroulement": "Vous vous présentez auprès des agences intérimaires présentes. Merci de vous munir d'un ou plusieurs cv à jour.",
+    "description": "Un événement recrutement dédié à l'intérim ! À cette occasion, 3 agences intérimaires seront présentes pour rencontrer directement les candidats : Staffmatch Transport / Logistique / Tertiaire Staffmatch Hôtellerie Restauration / Vente Adequat Les besoins couvrent des postes variés : Logistique - Agent de tri colis H/F - Préparateur de commandes H/F caces 1 - Cariste H/F avec caces 1-3-5 - Equipier de collecte H/F Transport - Chauffeur véhicule léger H/F Tertiaire - Enquêteur H/F - Opérateur de saisie Hôtellerie / restauration - Femme et valet de chambre - Réceptionniste H/F Point important : Les candidats doivent impérativement venir avec plusieurs CV imprimés, afin de pouvoir les transmettre aux différentes agences présentes.",
+    "etablissement": "Agence LILLE VAUCANSON",
+    "fin": "2027-01-11T12:00:00+01:00",
+    "id_source": "836057",
+    "intervenants": [
+     "ADEQUAT 404",
+     "STAFFMATCH FRANCE 4"
+    ],
+    "latitude": 50.62953567504883,
+    "longitude": 3.0940968990325928,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Recrutement"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 9,
+    "places_total": 80,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "LUNDIS DE L'INTERIM multisecteurs",
+    "type": "Job dating",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/836057",
+    "ville": "Lille"
+   }
+  },
+  "mee:836071": {
+   "cycle": "",
+   "empreinte": "9518e8402439537e",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59800",
+    "cycle": "",
+    "debut": "2027-02-18T09:00:00+01:00",
+    "deroulement": "Atelier collectif.",
+    "description": "Venez participer à un atelier dédié aux techniques de recherche d'emploi. Objectifs de l'atelier : - Apprendre à préparer une candidature efficace (CV, lettre de motivation) - Découvrir les outils et sites pour rechercher un emploi - Savoir répondre aux offres et faire des candidatures spontanées - Organiser et suivre ses démarches - Échanger des conseils pratiques Atelier interactif avec des temps pratiques pour vous aider concrètement dans vos démarches.",
+    "etablissement": "Agence LILLE VAUCANSON",
+    "fin": "2027-02-18T12:00:00+01:00",
+    "id_source": "836071",
+    "intervenants": [],
+    "latitude": 50.629539489746094,
+    "longitude": 3.0941009521484375,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Aides à l'emploi",
+     "S'informer",
+     "Stratégie et techniques de recherches d'emploi"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 30,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [
+     "à regarder : reserve au"
+    ],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "a_verifier",
+    "titre": "Atelier techniques de recherche d'emploi (réservé au public de l'agence de Lille Vaucanson)",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/836071",
+    "ville": "Lille"
+   }
+  },
+  "mee:836078": {
+   "cycle": "",
+   "empreinte": "d54e558216ab6ac0",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Opportunité d'emploi"
+    ],
+    "code_postal": "59800",
+    "cycle": "",
+    "debut": "2027-02-01T09:00:00+01:00",
+    "deroulement": "Présentation rapide de la visioconférence Présentation des principaux événements emploi à venir sur la métropole lilloise Focus sur les forums, job datings et recrutements Présentation des secteurs et entreprises concernés Informations pratiques : dates, lieux, profils recherchés et modalités d'inscription Présentation de Mes Événements Emploi pour retrouver les événements et s'inscrire",
+    "description": "Vous êtes à la recherche d'un emploi et souhaitez connaître les opportunités à venir sur la métropole lilloise ? Cette visioconférence vous permettra de découvrir une sélection d'événements de recrutement, forums, job datings, rencontres employeurs et secteurs qui recrutent prochainement. L'objectif est de vous aider à identifier rapidement les événements qui peuvent correspondre à votre recherche et à vous positionner sur les opportunités présentées.",
+    "etablissement": "Agence LILLE VAUCANSON",
+    "fin": "2027-02-01T11:00:00+01:00",
+    "id_source": "836078",
+    "intervenants": [],
+    "latitude": 50.629539489746094,
+    "longitude": 3.0941009521484375,
+    "modalites": [
+     "à distance"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "S'informer",
+     "Recrutement"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 200,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [
+     "à distance uniquement"
+    ],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "ecarte",
+    "titre": "Opportunités emploi (Bassin Lillois)",
+    "type": "Conférence",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/836078",
+    "ville": "Lille"
+   }
+  },
+  "mee:836102": {
+   "cycle": "",
+   "empreinte": "35c35f67572e3cab",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59800",
+    "cycle": "",
+    "debut": "2027-01-21T09:30:00+01:00",
+    "deroulement": "Atelier collectif",
+    "description": "Envie de gagner en autonomie et de simplifier vos démarches ? Venez découvrir et prendre en main l'outil Organisation des démarches et PIX lors d'un atelier dynamique et participatif ! Au programme : des démonstrations, des mises en pratique et des exercices concrets pour apprendre à organiser, ajouter et valoriser vos démarches directement sur votre espace personnel France Travail. L'objectif : repartir avec de nouvelles compétences, des astuces pratiques et être plus autonome dans vos démarches !",
+    "etablissement": "Agence LILLE VAUCANSON",
+    "fin": "2027-01-21T11:30:00+01:00",
+    "id_source": "836102",
+    "intervenants": [],
+    "latitude": 50.629539489746094,
+    "longitude": 3.0941009521484375,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "S'informer"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 30,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Comment bien renseigner vos démarches sur votre espace France Travail ?",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/836102",
+    "ville": "Lille"
+   }
+  },
+  "mee:836124": {
+   "cycle": "",
+   "empreinte": "79fe9b9b6c448e6d",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59800",
+    "cycle": "",
+    "debut": "2027-02-25T09:00:00+01:00",
+    "deroulement": "Atelier collectif",
+    "description": "Envie de gagner en autonomie et de simplifier vos démarches ? Venez découvrir et prendre en main l'outil Organisation des démarches et PIX lors d'un atelier dynamique et participatif ! Au programme : des démonstrations, des mises en pratique et des exercices concrets pour apprendre à organiser, ajouter et valoriser vos démarches directement sur votre espace personnel France Travail. L'objectif : repartir avec de nouvelles compétences, des astuces pratiques et être plus autonome dans vos démarches !",
+    "etablissement": "Agence LILLE VAUCANSON",
+    "fin": "2027-02-25T11:00:00+01:00",
+    "id_source": "836124",
+    "intervenants": [],
+    "latitude": 50.629539489746094,
+    "longitude": 3.0941009521484375,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "S'informer"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 30,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Comment bien renseigner vos démarches sur votre espace France Travail ?",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/836124",
+    "ville": "Lille"
+   }
+  },
+  "mee:836358": {
+   "cycle": "",
+   "empreinte": "6085063a0eefbd21",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59000",
+    "cycle": "",
+    "debut": "2027-01-21T13:00:00+01:00",
+    "deroulement": "",
+    "description": "Atelier \"Premières Repères\" : tout savoir sur votre parcours à France Travail Participez à notre atelier de présentation conçu pour vous accompagner dans vos premiers pas en tant que demandeur d'emploi. Découvrez tout ce qu'il faut savoir sur : l'inscription, les démarches, l'accompagnement, l'indemnisation, des conseils pratiques. Nous vous donnerons les clés pour aborder vos démarches avec sérénité tout au long de votre parcours.",
+    "etablissement": "Agence LILLE GRAND SUD",
+    "fin": "2027-01-21T15:00:00+01:00",
+    "id_source": "836358",
+    "intervenants": [],
+    "latitude": 50.6148796081543,
+    "longitude": 3.0390660762786865,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "S'informer"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 3,
+    "places_total": 50,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Atelier \"Premier Repères\" : tout savoir sur votre parcours à France Travail",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/836358",
+    "ville": "Lille"
+   }
+  },
+  "mee:836498": {
+   "cycle": "",
+   "empreinte": "860d07070fb06912",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59100",
+    "cycle": "",
+    "debut": "2027-01-07T08:00:00+01:00",
+    "deroulement": "L'évènement aura lieu au 103 Boulevard de Metz à Roubaix (à l'angle de la rue Voltaire). Le centre est accessible en bus via la L8 et le CIT5 Merci de vous présenter avec : - une pièce d'identité ; - un CV à jour.",
+    "description": "Participez à notre réunion d'information au sein des locaux de l'AREP FRESC. L'objectif de cette rencontre est de vous présenter notre offre de formation et de lancer les recrutements pour les prochaines sessions. Lors de cette rencontre, vous pourrez en apprendre davantage sur nos formations accessibles dans le cadre du SFER, en financement privé et en contrat de professionnalisation. Nos équipes seront également présentes pour répondre à vos questions et vous accompagner dans votre projet professionnel. Cette réunion est ouverte à toute personne sans prérequis. Ne tardez pas à vous inscrire : les prochaines formations débuteront dès le 7 septembre ! Nous vous attendons nombreux.",
+    "etablissement": "Agence ROUBAIX CENTRE",
+    "fin": "2027-01-07T11:00:00+01:00",
+    "id_source": "836498",
+    "intervenants": [],
+    "latitude": 50.70450973510742,
+    "longitude": 3.1803390979766846,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Découverte secteur / métier",
+     "S'informer",
+     "Découverte formation"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 1,
+    "places_total": 25,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Découvrez les opportunités de formation de l'AREP FRESC",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/836498",
+    "ville": "Roubaix"
+   }
+  },
+  "mee:836505": {
+   "cycle": "",
+   "empreinte": "4b083b2f4f1a410a",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59100",
+    "cycle": "",
+    "debut": "2027-01-14T08:00:00+01:00",
+    "deroulement": "L'évènement aura lieu au 103 Boulevard de Metz à Roubaix (à l'angle de la rue Voltaire). Le centre est accessible en bus via la L8 et le CIT5 Merci de vous présenter avec : - une pièce d'identité ; - un CV à jour.",
+    "description": "Participez à notre réunion d'information au sein des locaux de l'AREP FRESC. L'objectif de cette rencontre est de vous présenter notre offre de formation et de lancer les recrutements pour les prochaines sessions. Lors de cette rencontre, vous pourrez en apprendre davantage sur nos formations accessibles dans le cadre du SFER, en financement privé et en contrat de professionnalisation. Nos équipes seront également présentes pour répondre à vos questions et vous accompagner dans votre projet professionnel. Cette réunion est ouverte à toute personne sans prérequis. Ne tardez pas à vous inscrire : les prochaines formations débuteront dès le 7 septembre ! Nous vous attendons nombreux.",
+    "etablissement": "Agence ROUBAIX CENTRE",
+    "fin": "2027-01-14T11:00:00+01:00",
+    "id_source": "836505",
+    "intervenants": [],
+    "latitude": 50.70450973510742,
+    "longitude": 3.1803390979766846,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Découverte secteur / métier",
+     "S'informer",
+     "Découverte formation"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 25,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Découvrez les opportunités de formation de l'AREP FRESC",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/836505",
+    "ville": "Roubaix"
+   }
+  },
+  "mee:836510": {
+   "cycle": "",
+   "empreinte": "222161d498d33caf",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59100",
+    "cycle": "",
+    "debut": "2027-01-21T08:00:00+01:00",
+    "deroulement": "L'évènement aura lieu au 103 Boulevard de Metz à Roubaix (à l'angle de la rue Voltaire). Le centre est accessible en bus via la L8 et le CIT5 Merci de vous présenter avec : - une pièce d'identité ; - un CV à jour.",
+    "description": "Participez à notre réunion d'information au sein des locaux de l'AREP FRESC. L'objectif de cette rencontre est de vous présenter notre offre de formation et de lancer les recrutements pour les prochaines sessions. Lors de cette rencontre, vous pourrez en apprendre davantage sur nos formations accessibles dans le cadre du SFER, en financement privé et en contrat de professionnalisation. Nos équipes seront également présentes pour répondre à vos questions et vous accompagner dans votre projet professionnel. Cette réunion est ouverte à toute personne sans prérequis. Ne tardez pas à vous inscrire : les prochaines formations débuteront dès le 7 septembre ! Nous vous attendons nombreux.",
+    "etablissement": "Agence ROUBAIX CENTRE",
+    "fin": "2027-01-21T11:00:00+01:00",
+    "id_source": "836510",
+    "intervenants": [],
+    "latitude": 50.70450973510742,
+    "longitude": 3.1803390979766846,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Découverte secteur / métier",
+     "S'informer",
+     "Découverte formation"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 25,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Découvrez les opportunités de formation de l'AREP FRESC",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/836510",
+    "ville": "Roubaix"
+   }
+  },
+  "mee:836514": {
+   "cycle": "",
+   "empreinte": "a98e634a9ef9c4e9",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59100",
+    "cycle": "",
+    "debut": "2027-01-28T08:00:00+01:00",
+    "deroulement": "L'évènement aura lieu au 103 Boulevard de Metz à Roubaix (à l'angle de la rue Voltaire). Le centre est accessible en bus via la L8 et le CIT5 Merci de vous présenter avec : - une pièce d'identité ; - un CV à jour.",
+    "description": "Participez à notre réunion d'information au sein des locaux de l'AREP FRESC. L'objectif de cette rencontre est de vous présenter notre offre de formation et de lancer les recrutements pour les prochaines sessions. Lors de cette rencontre, vous pourrez en apprendre davantage sur nos formations accessibles dans le cadre du SFER, en financement privé et en contrat de professionnalisation. Nos équipes seront également présentes pour répondre à vos questions et vous accompagner dans votre projet professionnel. Cette réunion est ouverte à toute personne sans prérequis. Ne tardez pas à vous inscrire : les prochaines formations débuteront dès le 7 septembre ! Nous vous attendons nombreux.",
+    "etablissement": "Agence ROUBAIX CENTRE",
+    "fin": "2027-01-28T11:00:00+01:00",
+    "id_source": "836514",
+    "intervenants": [],
+    "latitude": 50.70450973510742,
+    "longitude": 3.1803390979766846,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Découverte secteur / métier",
+     "S'informer",
+     "Découverte formation"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 25,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Découvrez les opportunités de formation de l'AREP FRESC",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/836514",
+    "ville": "Roubaix"
+   }
+  },
+  "mee:836884": {
+   "cycle": "",
+   "empreinte": "2c0a06cb0517fd63",
+   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "CDD",
+     "Temps complet",
+     "Temps partiel",
+     "CDI"
+    ],
+    "code_postal": "59100",
+    "cycle": "",
+    "debut": "2027-01-19T12:30:00+01:00",
+    "deroulement": "Parcourez différents kiosques thématiques pour faire le point sur votre situation et obtenir des réponses à vos questions. Au programme : Diagnostic socioprofessionnel Point sur votre offre raisonnable d'emploi (ORE) Découverte des ateliers et prestations disponibles Découvrir les opportunités d'emploi Et bien d'autres sujets selon vos besoins ! Un parcours qui vous permettra d'échanger avec nos conseillers et nos partenaires, d'identifier vos besoins et de repartir avec des conseils et des solutions adaptés à votre situation.",
+    "description": "Un événement pour relancer votre parcours vers l'emploi ! Venez rencontrer nos conseillers pour faire le point sur votre situation professionnelle, échanger sur vos besoins et découvrir les solutions qui peuvent vous aider à avancer. Au fil d'un parcours personnalisé, vous pourrez : Gagner du temps dans vos démarches, Identifier des solutions concrètes et adaptées à votre situation, Bénéficier de conseils pour avancer dans votre projet professionnel, Repartir avec de nouvelles pistes et un plan d'action pour booster votre recherche d'emploi ! Des temps d'échanges pour faire le point, trouver des réponses et surtout passer à l'action !",
+    "etablissement": "Agence ROUBAIX CENTRE",
+    "fin": "2027-01-19T14:30:00+01:00",
+    "id_source": "836884",
+    "intervenants": [],
+    "latitude": 50.69267654418945,
+    "longitude": 3.1800930500030518,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Aides à l'emploi",
+     "S'informer",
+     "Insertion",
+     "Création d'entreprise",
+     "Marché du travail"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 25,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "PARI ROUBAIX",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/836884",
+    "ville": "Roubaix"
    }
   }
  },
