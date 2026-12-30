@@ -48,55 +48,6 @@
     "ville": "La Madeleine"
    }
   },
-  "mee:722793": {
-   "cycle": "",
-   "empreinte": "ca793dcfa70dcb28",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
-   "nouveau_jusqu": "2026-12-01T07:09:59+01:00",
-   "sequence": 1,
-   "snapshot": {
-    "benefices": [
-     "Opportunité d'emploi"
-    ],
-    "code_postal": "59000",
-    "cycle": "",
-    "debut": "2026-12-22T13:00:00+01:00",
-    "deroulement": "Présentation de l'association et inscription pour des RdV individuels.",
-    "description": "Vous avez entre 18 et 33 ans ? Vous êtes né ou vos parents sont nés hors de l'Union Européenne ? Rejoignez l'association Duo For a Job et bénéficiez d'un programme de coaching gratuit et personnalisé. Un mentor vous accompagnera dans votre projet professionnel, vous faisant profiter de son expérience, son réseau, ses compétences dans votre domaine d'activité.",
-    "etablissement": "Agence LILLE PORT FLUVIAL",
-    "fin": "2026-12-22T16:30:00+01:00",
-    "id_source": "722793",
-    "intervenants": [],
-    "latitude": 50.62360763549805,
-    "longitude": 3.032625913619995,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": false,
-    "nouveau": false,
-    "objectifs": [
-     "Aides à l'emploi",
-     "Insertion"
-    ],
-    "operations": [],
-    "organisateur": "France Travail",
-    "places_prises": 7,
-    "places_total": 10,
-    "publics": [
-     "Pas de diplôme exigé",
-     "Débutant(e) accepté(e)",
-     "Jeunes"
-    ],
-    "raisons": [],
-    "sequence": 1,
-    "source": "mee",
-    "statut_tri": "retenu",
-    "titre": "DUO FOR A JOB Mentorat",
-    "type": "Réunion d'information",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/722793",
-    "ville": "Lille"
-   }
-  },
   "mee:779681": {
    "cycle": "",
    "empreinte": "fe33bf52e9fffa75",
@@ -172,7 +123,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 42,
+    "places_prises": 43,
     "places_total": 60,
     "publics": [
      "Tout public"
@@ -218,7 +169,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 50,
+    "places_prises": 52,
     "places_total": 60,
     "publics": [
      "Tout public"
@@ -234,11 +185,11 @@
    }
   },
   "mee:809695": {
-   "cycle": "",
+   "cycle": "annule",
    "empreinte": "dffd45bcfcb92d42",
-   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
+   "modifie_jusqu": "2027-01-06T13:51:59+01:00",
    "nouveau_jusqu": "2026-11-27T07:18:14+01:00",
-   "sequence": 16,
+   "sequence": 17,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -339,50 +290,6 @@
     "type": "Réunion d'information",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/809896",
     "ville": "Villeneuve-d'Ascq"
-   }
-  },
-  "mee:810405": {
-   "cycle": "",
-   "empreinte": "698348987a377836",
-   "modifie_jusqu": "2026-12-18T22:59:17+01:00",
-   "nouveau_jusqu": "2026-11-28T07:06:20+01:00",
-   "sequence": 1,
-   "snapshot": {
-    "benefices": [],
-    "code_postal": "59110",
-    "cycle": "",
-    "debut": "2026-12-22T12:30:00+01:00",
-    "deroulement": "Accompagné.e.s de nos agents, venez effectuer votre test PIX emploi.",
-    "description": "Venez compléter votre PIX emploi pour les chercheurs d'emploi de La Madeleine",
-    "etablissement": "Agence LA MADELEINE",
-    "fin": "2026-12-22T15:45:00+01:00",
-    "id_source": "810405",
-    "intervenants": [],
-    "latitude": 50.645626068115234,
-    "longitude": 3.07265305519104,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": false,
-    "nouveau": false,
-    "objectifs": [
-     "Aides à l'emploi"
-    ],
-    "operations": [],
-    "organisateur": "France Travail",
-    "places_prises": 3,
-    "places_total": 6,
-    "publics": [
-     "Tout public"
-    ],
-    "raisons": [],
-    "sequence": 1,
-    "source": "mee",
-    "statut_tri": "retenu",
-    "titre": "Pix emploi La madeleine",
-    "type": "Atelier",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/810405",
-    "ville": "La Madeleine"
    }
   },
   "mee:810407": {
@@ -520,7 +427,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 47,
+    "places_prises": 50,
     "places_total": 50,
     "publics": [
      "Tout public"
@@ -573,7 +480,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 5,
+    "places_prises": 6,
     "places_total": 16,
     "publics": [
      "Tout public"
@@ -586,52 +493,6 @@
     "type": "Forum",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/810531",
     "ville": "Lille"
-   }
-  },
-  "mee:812005": {
-   "cycle": "annule",
-   "empreinte": "8e446c20fe2ac516",
-   "modifie_jusqu": "2026-12-03T07:09:06+01:00",
-   "nouveau_jusqu": "2026-12-01T07:09:59+01:00",
-   "sequence": 1,
-   "snapshot": {
-    "benefices": [],
-    "code_postal": "59250",
-    "cycle": "",
-    "debut": "2026-12-22T15:00:00+01:00",
-    "deroulement": "Nous vous informerons sur votre contrat d'engagement, sur les démarches à réaliser et sur les outils que vous pourrez utiliser dans le cadre de votre projet professionnel. Atelier collectif de présentation d'une heure.",
-    "description": "Toutes les informations indispensables concernant le suivi de votre accompagnement liées la signature de votre contrat d'engagement.",
-    "etablissement": "Agence HALLUIN",
-    "fin": "2026-12-22T16:15:00+01:00",
-    "id_source": "812005",
-    "intervenants": [],
-    "latitude": 50.76945495605469,
-    "longitude": 3.1241960525512695,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": false,
-    "nouveau": true,
-    "objectifs": [
-     "S'informer"
-    ],
-    "operations": [],
-    "organisateur": "France Travail",
-    "places_prises": 0,
-    "places_total": 20,
-    "publics": [
-     "Tout public"
-    ],
-    "raisons": [
-     "ville écartée : Halluin"
-    ],
-    "sequence": 0,
-    "source": "mee",
-    "statut_tri": "ecarte",
-    "titre": "Atelier \"Dynamiser mon parcours\"",
-    "type": "Réunion d'information",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/812005",
-    "ville": "Halluin"
    }
   },
   "mee:812265": {
@@ -933,7 +794,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 11,
+    "places_prises": 17,
     "places_total": 50,
     "publics": [
      "Tout public"
@@ -950,14 +811,14 @@
   },
   "mee:814191": {
    "cycle": "",
-   "empreinte": "c3cbe5eb2192edf7",
-   "modifie_jusqu": "2026-12-31T13:29:48+01:00",
+   "empreinte": "15f4cd24e2d57e44",
+   "modifie_jusqu": "2027-01-06T13:51:59+01:00",
    "nouveau_jusqu": "2026-12-03T07:09:06+01:00",
-   "sequence": 10,
+   "sequence": 11,
    "snapshot": {
     "benefices": [
-     "Développement de compétences",
-     "Opportunité d'emploi"
+     "Opportunité d'emploi",
+     "Développement de compétences"
     ],
     "code_postal": "59650",
     "cycle": "",
@@ -990,7 +851,7 @@
      "Jeunes"
     ],
     "raisons": [],
-    "sequence": 10,
+    "sequence": 11,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "NQT : un accompagnement vers l'emploi des jeunes diplômés à partir de bac 3",
@@ -1001,10 +862,10 @@
   },
   "mee:815939": {
    "cycle": "",
-   "empreinte": "75c2505e290a6274",
-   "modifie_jusqu": "2026-12-30T13:20:44+01:00",
+   "empreinte": "a6c4a4d991493241",
+   "modifie_jusqu": "2027-01-06T13:51:59+01:00",
    "nouveau_jusqu": "2026-12-05T07:12:23+01:00",
-   "sequence": 11,
+   "sequence": 12,
    "snapshot": {
     "benefices": [
      "Temps complet",
@@ -1039,12 +900,12 @@
     ],
     "organisateur": "France Travail",
     "places_prises": 30,
-    "places_total": 30,
+    "places_total": 32,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 11,
+    "sequence": 12,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "RECRUTEMENT OUVERTURE RESTAURANT LA CÔTE & L'ARÊTE LESQUIN",
@@ -1088,7 +949,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 2,
+    "places_prises": 3,
     "places_total": 15,
     "publics": [
      "Tout public"
@@ -1190,7 +1051,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 28,
+    "places_prises": 36,
     "places_total": 40,
     "publics": [
      "Tout public"
@@ -1238,7 +1099,7 @@
      "Mobilisation 50 ans et plus"
     ],
     "organisateur": "France Travail",
-    "places_prises": 10,
+    "places_prises": 11,
     "places_total": 25,
     "publics": [
      "Séniors"
@@ -1672,7 +1533,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 71,
+    "places_prises": 74,
     "places_total": 296,
     "publics": [
      "Débutant(e) accepté(e)",
@@ -2006,7 +1867,7 @@
      "HANDISCUTER"
     ],
     "organisateur": "France Travail",
-    "places_prises": 8,
+    "places_prises": 7,
     "places_total": 20,
     "publics": [
      "Personnes en situation de handicap"
@@ -2208,7 +2069,7 @@
      "Du Stade vers l'Emploi"
     ],
     "organisateur": "France Travail",
-    "places_prises": 27,
+    "places_prises": 28,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -2257,7 +2118,7 @@
      "Du Stade vers l'Emploi"
     ],
     "organisateur": "France Travail",
-    "places_prises": 14,
+    "places_prises": 15,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -2304,7 +2165,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 9,
+    "places_prises": 10,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -2368,61 +2229,6 @@
     "type": "Réunion d'information",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/822800",
     "ville": "La Madeleine"
-   }
-  },
-  "mee:823079": {
-   "cycle": "",
-   "empreinte": "0816a4163d33bc3f",
-   "modifie_jusqu": "2026-12-29T13:43:20+01:00",
-   "nouveau_jusqu": "2026-12-17T08:00:08+01:00",
-   "sequence": 7,
-   "snapshot": {
-    "benefices": [
-     "CDD",
-     "Temps complet",
-     "Rencontre recruteur",
-     "CDI",
-     "Opportunité d'emploi"
-    ],
-    "code_postal": "59150",
-    "cycle": "",
-    "debut": "2026-12-22T13:30:00+01:00",
-    "deroulement": "Entretien individuel avec l'employeur. Merci de vous rendre disponible l'après-midi, des 14H30 et de venir avec un cv actualisé.",
-    "description": "Vous possédez une expérience en service en salle et Bar vous êtes mobile dans vos déplacements et vous êtes intéressé (e) pour évoluer au sein d'un nouveau restaurant sur le secteur. Vous avez une autorisation de travail en Belgique, impérativement ! Estaimpuis est une ville Frontalière à Wattrelos- Roubaix - Tourcoing Nous vous invitons à un événement de recrutement sur les postes de Serveur en salle / Barman- Barmaid.",
-    "etablissement": "Agence WATTRELOS",
-    "fin": "2026-12-22T16:00:00+01:00",
-    "id_source": "823079",
-    "intervenants": [],
-    "latitude": 50.691585540771484,
-    "longitude": 3.2323689460754395,
-    "modalites": [
-     "en physique"
-    ],
-    "modifie": true,
-    "nouveau": false,
-    "objectifs": [
-     "Recrutement"
-    ],
-    "operations": [
-     "Vos futurs collaborateurs",
-     "#TousMobilisés",
-     "Métiers de l Hôtellerie Restauration",
-     "Opération Transfrontalier"
-    ],
-    "organisateur": "France Travail",
-    "places_prises": 11,
-    "places_total": 20,
-    "publics": [
-     "Tout public"
-    ],
-    "raisons": [],
-    "sequence": 7,
-    "source": "mee",
-    "statut_tri": "retenu",
-    "titre": "Rejoignez le restaurant CHEZ HAYET - Transfrontalier : Votre prochaine opportunité dans la restauration aux postes de Service / Bar (H/F)",
-    "type": "Job dating",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/823079",
-    "ville": "Wattrelos"
    }
   },
   "mee:823161": {
@@ -2504,7 +2310,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 5,
     "places_total": 20,
     "publics": [
      "Jeunes"
@@ -2594,7 +2400,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 8,
+    "places_prises": 9,
     "places_total": 15,
     "publics": [
      "Tout public"
@@ -2690,7 +2496,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 82,
+    "places_prises": 85,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -3053,7 +2859,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 16,
+    "places_prises": 18,
     "places_total": 40,
     "publics": [
      "Tout public"
@@ -3105,7 +2911,7 @@
     ],
     "operations": [],
     "organisateur": "Conseil départemental du Nord (59)",
-    "places_prises": 12,
+    "places_prises": 13,
     "places_total": 20,
     "publics": [
      "Débutant(e) accepté(e)",
@@ -3124,10 +2930,10 @@
   },
   "mee:826148": {
    "cycle": "",
-   "empreinte": "47fd9ad751aac1e3",
-   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
+   "empreinte": "e327ecaa0eced30e",
+   "modifie_jusqu": "2027-01-06T13:51:59+01:00",
    "nouveau_jusqu": "2026-12-21T23:42:57+01:00",
-   "sequence": 8,
+   "sequence": 9,
    "snapshot": {
     "benefices": [],
     "code_postal": "59110",
@@ -3147,21 +2953,21 @@
     "modifie": true,
     "nouveau": false,
     "objectifs": [
-     "S'informer",
-     "Recrutement sans CV"
+     "Recrutement sans CV",
+     "S'informer"
     ],
     "operations": [
      "Méthode de Recrutement par Simulation"
     ],
     "organisateur": "France Travail",
-    "places_prises": 5,
+    "places_prises": 7,
     "places_total": 20,
     "publics": [
      "Pas de diplôme exigé",
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 8,
+    "sequence": 9,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Découvrir la méthode de recrutement par simulation (MRS) pour élargir vos opportunités d'emploi",
@@ -3172,10 +2978,10 @@
   },
   "mee:826171": {
    "cycle": "",
-   "empreinte": "a96ac17c1d4197fb",
-   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
+   "empreinte": "d3bb8db105edd1f4",
+   "modifie_jusqu": "2027-01-06T13:51:59+01:00",
    "nouveau_jusqu": "2026-12-21T23:42:57+01:00",
-   "sequence": 8,
+   "sequence": 9,
    "snapshot": {
     "benefices": [],
     "code_postal": "59110",
@@ -3195,8 +3001,8 @@
     "modifie": true,
     "nouveau": false,
     "objectifs": [
-     "S'informer",
-     "Recrutement sans CV"
+     "Recrutement sans CV",
+     "S'informer"
     ],
     "operations": [
      "Méthode de Recrutement par Simulation"
@@ -3209,7 +3015,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 8,
+    "sequence": 9,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Découvrir la méthode de recrutement par simulation (MRS) pour élargir vos opportunités d'emploi",
@@ -3297,7 +3103,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 7,
+    "places_prises": 8,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -3449,7 +3255,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 2,
     "places_total": 9,
     "publics": [
      "Tout public"
@@ -3500,7 +3306,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 6,
     "places_total": 30,
     "publics": [
      "Cadres"
@@ -3517,10 +3323,10 @@
   },
   "mee:827585": {
    "cycle": "",
-   "empreinte": "3970304070876a18",
-   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
+   "empreinte": "c8057e5032f6c7c1",
+   "modifie_jusqu": "2027-01-06T13:51:59+01:00",
    "nouveau_jusqu": "2026-12-23T02:14:05+01:00",
-   "sequence": 6,
+   "sequence": 7,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -3528,8 +3334,8 @@
      "Temps partiel",
      "Contrat saisonnier",
      "CDI",
-     "Opportunité d'emploi",
-     "Candidater sans se déplacer"
+     "Candidater sans se déplacer",
+     "Opportunité d'emploi"
     ],
     "code_postal": "59110",
     "cycle": "",
@@ -3567,7 +3373,7 @@
     "raisons": [
      "à distance uniquement"
     ],
-    "sequence": 6,
+    "sequence": 7,
     "source": "mee",
     "statut_tri": "ecarte",
     "titre": "Vous voulez travailler en Europe ? Venez découvrir le portail EURES",
@@ -3745,7 +3551,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "S'informer"
@@ -3754,7 +3560,7 @@
      "#TousEnImmersion"
     ],
     "organisateur": "France Travail",
-    "places_prises": 5,
+    "places_prises": 6,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -3799,7 +3605,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 5,
+    "places_prises": 6,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -3936,7 +3742,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 32,
+    "places_prises": 186,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -4189,7 +3995,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 25,
+    "places_prises": 26,
     "places_total": 30,
     "publics": [
      "Public insertion par activité économique",
@@ -4234,7 +4040,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Recrutement",
@@ -4338,7 +4144,7 @@
      "Mobilisation 50 ans et plus"
     ],
     "organisateur": "France Travail",
-    "places_prises": 4,
+    "places_prises": 6,
     "places_total": 30,
     "publics": [
      "Séniors",
@@ -4475,7 +4281,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 3,
     "places_total": 3,
     "publics": [
      "Tout public"
@@ -4571,7 +4377,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 25,
+    "places_prises": 28,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -4615,7 +4421,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 50,
+    "places_prises": 49,
     "places_total": 52,
     "publics": [
      "Tout public"
@@ -5041,7 +4847,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 11,
+    "places_prises": 13,
     "places_total": 25,
     "publics": [
      "Séniors"
@@ -5229,7 +5035,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 12,
+    "places_prises": 13,
     "places_total": 40,
     "publics": [
      "Tout public"
@@ -5418,7 +5224,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 16,
+    "places_prises": 18,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -5435,10 +5241,10 @@
   },
   "mee:832114": {
    "cycle": "",
-   "empreinte": "f9d19494110541c6",
-   "modifie_jusqu": "2027-01-03T12:49:24+01:00",
+   "empreinte": "69f574a0a74a85ca",
+   "modifie_jusqu": "2027-01-06T13:51:59+01:00",
    "nouveau_jusqu": "2026-12-29T13:43:20+01:00",
-   "sequence": 4,
+   "sequence": 5,
    "snapshot": {
     "benefices": [],
     "code_postal": "59150",
@@ -5480,13 +5286,13 @@
      "Recrutement",
      "Découverte formation",
      "Coaching",
-     "Marché du travail",
-     "Création d'entreprise"
+     "Création d'entreprise",
+     "Marché du travail"
     ],
     "operations": [
      "Métiers du Prendre soin",
-     "Métiers du transport et de la logistique",
      "Métiers du BTP",
+     "Métiers du transport et de la logistique",
      "TaskForceEntreprise",
      "Métiers de l Hôtellerie Restauration"
     ],
@@ -5497,7 +5303,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 4,
+    "sequence": 5,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Forum de l'Emploi Wattrelos",
@@ -5712,7 +5518,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 3,
+    "places_prises": 5,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -5857,7 +5663,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Recrutement"
     ],
@@ -5880,10 +5686,10 @@
   },
   "mee:833477": {
    "cycle": "",
-   "empreinte": "89f53039a64d8fb6",
-   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "empreinte": "60fee1ce0c50e1a8",
+   "modifie_jusqu": "2027-01-06T13:51:59+01:00",
    "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [
      "Développement de compétences"
@@ -5902,7 +5708,7 @@
     "modalites": [
      "à distance"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": true,
     "objectifs": [
      "Aides à l'emploi",
@@ -5910,7 +5716,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 15,
+    "places_prises": 18,
     "places_total": 150,
     "publics": [
      "Tout public"
@@ -5918,11 +5724,11 @@
     "raisons": [
      "à distance uniquement"
     ],
-    "sequence": 0,
+    "sequence": 1,
     "source": "mee",
     "statut_tri": "ecarte",
     "titre": "Réussir son job dating : convaincre un recruteur en 5 minutes",
-    "type": "Atelier",
+    "type": "Conférence",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/833477",
     "ville": "Lille"
    }
@@ -5994,7 +5800,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Coaching"
     ],
@@ -6046,7 +5852,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Recrutement"
     ],
@@ -6095,7 +5901,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Coaching"
     ],
@@ -6185,7 +5991,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Se préparer",
      "S'informer"
@@ -6233,7 +6039,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Recrutement"
     ],
@@ -6279,7 +6085,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Aides à l'emploi"
     ],
@@ -6323,7 +6129,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Aides à l'emploi"
     ],
@@ -6367,7 +6173,7 @@
      "à distance"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Se préparer",
      "Les outils du numérique"
@@ -6376,7 +6182,7 @@
      "Métiers du numérique et informatique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 19,
+    "places_prises": 26,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -6420,13 +6226,13 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Recrutement"
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 2,
     "places_total": 15,
     "publics": [
      "Tout public"
@@ -6469,13 +6275,13 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Recrutement"
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 15,
+    "places_prises": 16,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -6563,13 +6369,13 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "S'informer"
     ],
     "operations": [],
     "organisateur": "La Halle de l'emploi",
-    "places_prises": 3,
+    "places_prises": 4,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -6607,13 +6413,13 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Découverte formation"
     ],
     "operations": [],
     "organisateur": "La Halle de l'emploi",
-    "places_prises": 0,
+    "places_prises": 1,
     "places_total": 15,
     "publics": [
      "Tout public"
@@ -6651,7 +6457,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Découverte formation"
     ],
@@ -6893,7 +6699,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 2,
+    "places_prises": 6,
     "places_total": 220,
     "publics": [
      "Bénéficiaires RSA"
@@ -6983,7 +6789,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 2,
     "places_total": 6,
     "publics": [
      "Tout public"
@@ -7449,11 +7255,11 @@
    }
   },
   "mee:835749": {
-   "cycle": "",
+   "cycle": "annule",
    "empreinte": "9ff1bbaff3f1ffe8",
-   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "modifie_jusqu": "2027-01-06T13:51:59+01:00",
    "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [],
     "code_postal": "59160",
@@ -7579,7 +7385,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 1,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -7598,10 +7404,10 @@
   },
   "mee:836057": {
    "cycle": "",
-   "empreinte": "8db553fde97abf73",
-   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "empreinte": "a4dbc5a5181735b9",
+   "modifie_jusqu": "2027-01-06T13:51:59+01:00",
    "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [],
     "code_postal": "59800",
@@ -7621,20 +7427,20 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": true,
     "objectifs": [
      "Recrutement"
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 9,
-    "places_total": 80,
+    "places_prises": 28,
+    "places_total": 90,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 0,
+    "sequence": 1,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "LUNDIS DE L'INTERIM multisecteurs",
@@ -7903,7 +7709,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 3,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -7949,7 +7755,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 1,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -8056,12 +7862,63 @@
     "ville": "Roubaix"
    }
   },
+  "mee:836687": {
+   "cycle": "",
+   "empreinte": "ab0aae4a89c5d55e",
+   "modifie_jusqu": "2026-12-30T13:51:59+01:00",
+   "nouveau_jusqu": "2027-01-06T13:51:59+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Opportunité d'emploi"
+    ],
+    "code_postal": "59170",
+    "cycle": "",
+    "debut": "2027-01-11T08:30:00+01:00",
+    "deroulement": "Le Bar à opportunités se déroulera en agence France Travail le lundi 11 janvier 2027. Ne manquez pas cette occasion unique de booster votre recherche d'emploi et venez nous rencontrer entre 9h30 et 10h30. Pour plus d'informations, n'hésitez pas à contacter votre agence France Travail locale.",
+    "description": "C'est la rentrée ! Vous êtes à la recherche d'opportunités d'emploi et prêt à explorer de nouvelles pistes ? France Travail vous invite à participer à au Bar à Opportunités, un événement dédié à vous aider à découvrir le marché du travail local et les pistes d'emploi possibles. Au programme : Consultation d'offres d'emploi : Accédez à une sélection d'offres d'emploi locales, régionales et nationales, CDI, CDD et intérim. Événements à venir : Découvrez les événements organisés par France Travail et ses partenaires. Accompagnement personnalisé : Nos conseillers seront présents pour vous guider et vous aider à postuler, vous informer sur les dispositifs de France Travail (immersion, recrutement par simulation, formation avant embauche, méthodes de recrutement innovantes) et Outils de recherche d'emploi",
+    "etablissement": "Agence CROIX",
+    "fin": "2027-01-11T10:30:00+01:00",
+    "id_source": "836687",
+    "intervenants": [],
+    "latitude": 50.678443908691406,
+    "longitude": 3.139163017272949,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Découverte secteur / métier",
+     "S'informer",
+     "Recrutement",
+     "Marché du travail"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 15,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [
+     "type non souhaité : Permanence"
+    ],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "ecarte",
+    "titre": "Avec le Bar à Opportunités, France Travail vous invite à découvrir des opportunités d'emploi et à élargir vos perspectives professionnelles",
+    "type": "Permanence",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/836687",
+    "ville": "Croix"
+   }
+  },
   "mee:836884": {
    "cycle": "",
-   "empreinte": "2c0a06cb0517fd63",
-   "modifie_jusqu": "2026-12-29T14:34:12+01:00",
+   "empreinte": "3c537c97b95e5d67",
+   "modifie_jusqu": "2027-01-06T13:51:59+01:00",
    "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -8072,11 +7929,64 @@
     "code_postal": "59100",
     "cycle": "",
     "debut": "2027-01-19T12:30:00+01:00",
-    "deroulement": "Parcourez différents kiosques thématiques pour faire le point sur votre situation et obtenir des réponses à vos questions. Au programme : Diagnostic socioprofessionnel Point sur votre offre raisonnable d'emploi (ORE) Découverte des ateliers et prestations disponibles Découvrir les opportunités d'emploi Et bien d'autres sujets selon vos besoins ! Un parcours qui vous permettra d'échanger avec nos conseillers et nos partenaires, d'identifier vos besoins et de repartir avec des conseils et des solutions adaptés à votre situation.",
-    "description": "Un événement pour relancer votre parcours vers l'emploi ! Venez rencontrer nos conseillers pour faire le point sur votre situation professionnelle, échanger sur vos besoins et découvrir les solutions qui peuvent vous aider à avancer. Au fil d'un parcours personnalisé, vous pourrez : Gagner du temps dans vos démarches, Identifier des solutions concrètes et adaptées à votre situation, Bénéficier de conseils pour avancer dans votre projet professionnel, Repartir avec de nouvelles pistes et un plan d'action pour booster votre recherche d'emploi ! Des temps d'échanges pour faire le point, trouver des réponses et surtout passer à l'action !",
+    "deroulement": "Venez suivre un parcours composé de plusieurs étapes pour mieux comprendre votre situation professionnelle et obtenir des réponses à vos questions. À chaque étape, vous pourrez rencontrer des conseillers et des partenaires autour de différentes thématiques : Diagnostic socioprofessionnel Point sur votre offre raisonnable d'emploi (ORE) Découverte des ateliers et prestations disponibles Exploration des opportunités d'emploi Et bien d'autres sujets selon vos besoins ! Ce parcours vous permettra d'échanger avec nos conseillers et partenaires, d'identifier vos besoins, de découvrir les solutions qui s'offrent à vous et de repartir avec des conseils concrets pour avancer dans votre parcours professionnel.",
+    "description": "n événement pour relancer votre parcours vers l'emploi ! Venez rencontrer nos conseillers et partenaires pour échanger sur votre situation, identifier vos besoins et découvrir les solutions qui peuvent vous aider à avancer. Au fil de ce parcours, vous pourrez : Gagner du temps dans vos démarches, Trouver des réponses à vos questions, Découvrir des solutions concrètes et adaptées à vos besoins, Identifier de nouvelles pistes pour faire avancer votre projet professionnel. Des temps d'échanges pour faire le point, trouver des réponses et surtout passer à l'action !",
     "etablissement": "Agence ROUBAIX CENTRE",
     "fin": "2027-01-19T14:30:00+01:00",
     "id_source": "836884",
+    "intervenants": [],
+    "latitude": 50.69267654418945,
+    "longitude": 3.1800930500030518,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": true,
+    "nouveau": true,
+    "objectifs": [
+     "Aides à l'emploi",
+     "S'informer",
+     "Insertion",
+     "Création d'entreprise",
+     "Marché du travail"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 1,
+    "places_total": 30,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 1,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "PARI ROUBAIX - Un parcours, des réponses, des solutions pour votre avenir professionnel",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/836884",
+    "ville": "Roubaix"
+   }
+  },
+  "mee:836915": {
+   "cycle": "",
+   "empreinte": "87e6070243f4969f",
+   "modifie_jusqu": "2026-12-30T13:51:59+01:00",
+   "nouveau_jusqu": "2027-01-06T13:51:59+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "CDD",
+     "Temps complet",
+     "Temps partiel",
+     "CDI"
+    ],
+    "code_postal": "59100",
+    "cycle": "",
+    "debut": "2027-01-19T13:00:00+01:00",
+    "deroulement": "Venez suivre un parcours composé de plusieurs étapes pour mieux comprendre votre situation professionnelle et obtenir des réponses à vos questions. À chaque étape, vous pourrez rencontrer des conseillers et des partenaires autour de différentes thématiques : Diagnostic socioprofessionnel Point sur votre offre raisonnable d'emploi (ORE) Découverte des ateliers et prestations disponibles Exploration des opportunités d'emploi Et bien d'autres sujets selon vos besoins ! Ce parcours vous permettra d'échanger avec nos conseillers et partenaires, d'identifier vos besoins, de découvrir les solutions qui s'offrent à vous et de repartir avec des conseils concrets pour avancer dans votre parcours professionnel.",
+    "description": "Un événement pour relancer votre parcours vers l'emploi ! Venez rencontrer nos conseillers et partenaires pour échanger sur votre situation, identifier vos besoins et découvrir les solutions qui peuvent vous aider à avancer. Au fil de ce parcours, vous pourrez : Gagner du temps dans vos démarches, Trouver des réponses à vos questions, Découvrir des solutions concrètes et adaptées à vos besoins, Identifier de nouvelles pistes pour faire avancer votre projet professionnel. Des temps d'échanges pour faire le point, trouver des réponses et surtout passer à l'action !",
+    "etablissement": "Agence ROUBAIX CENTRE",
+    "fin": "2027-01-19T15:00:00+01:00",
+    "id_source": "836915",
     "intervenants": [],
     "latitude": 50.69267654418945,
     "longitude": 3.1800930500030518,
@@ -8095,6 +8005,362 @@
     "operations": [],
     "organisateur": "France Travail",
     "places_prises": 0,
+    "places_total": 30,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "PARI ROUBAIX - Un parcours, des réponses, des solutions pour votre avenir professionnel",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/836915",
+    "ville": "Roubaix"
+   }
+  },
+  "mee:836968": {
+   "cycle": "",
+   "empreinte": "51a9506324149f17",
+   "modifie_jusqu": "2026-12-30T13:51:59+01:00",
+   "nouveau_jusqu": "2027-01-06T13:51:59+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "CDD",
+     "Temps complet",
+     "Temps partiel",
+     "CDI"
+    ],
+    "code_postal": "59100",
+    "cycle": "",
+    "debut": "2027-01-19T13:30:00+01:00",
+    "deroulement": "Venez suivre un parcours composé de plusieurs étapes pour mieux comprendre votre situation professionnelle et obtenir des réponses à vos questions. À chaque étape, vous pourrez rencontrer des conseillers et des partenaires autour de différentes thématiques : Diagnostic socioprofessionnel Point sur votre offre raisonnable d'emploi (ORE) Découverte des ateliers et prestations disponibles Exploration des opportunités d'emploi Et bien d'autres sujets selon vos besoins ! Ce parcours vous permettra d'échanger avec nos conseillers et partenaires, d'identifier vos besoins, de découvrir les solutions qui s'offrent à vous et de repartir avec des conseils concrets pour avancer dans votre parcours professionnel.",
+    "description": "Un événement pour relancer votre parcours vers l'emploi ! Venez rencontrer nos conseillers et partenaires pour échanger sur votre situation, identifier vos besoins et découvrir les solutions qui peuvent vous aider à avancer. Au fil de ce parcours, vous pourrez : Gagner du temps dans vos démarches, Trouver des réponses à vos questions, Découvrir des solutions concrètes et adaptées à vos besoins, Identifier de nouvelles pistes pour faire avancer votre projet professionnel. Des temps d'échanges pour faire le point, trouver des réponses et surtout passer à l'action !",
+    "etablissement": "Agence ROUBAIX CENTRE",
+    "fin": "2027-01-19T15:30:00+01:00",
+    "id_source": "836968",
+    "intervenants": [],
+    "latitude": 50.69267654418945,
+    "longitude": 3.1800930500030518,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Aides à l'emploi",
+     "S'informer",
+     "Insertion",
+     "Création d'entreprise",
+     "Marché du travail"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 30,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "PARI ROUBAIX - Un parcours, des réponses, des solutions pour votre avenir professionnel",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/836968",
+    "ville": "Roubaix"
+   }
+  },
+  "mee:836971": {
+   "cycle": "",
+   "empreinte": "ccc11ac2a4910472",
+   "modifie_jusqu": "2026-12-30T13:51:59+01:00",
+   "nouveau_jusqu": "2027-01-06T13:51:59+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "CDD",
+     "Temps complet",
+     "Temps partiel",
+     "CDI"
+    ],
+    "code_postal": "59100",
+    "cycle": "",
+    "debut": "2027-01-19T14:00:00+01:00",
+    "deroulement": "Venez suivre un parcours composé de plusieurs étapes pour mieux comprendre votre situation professionnelle et obtenir des réponses à vos questions. À chaque étape, vous pourrez rencontrer des conseillers et des partenaires autour de différentes thématiques : Diagnostic socioprofessionnel Point sur votre offre raisonnable d'emploi (ORE) Découverte des ateliers et prestations disponibles Exploration des opportunités d'emploi Et bien d'autres sujets selon vos besoins ! Ce parcours vous permettra d'échanger avec nos conseillers et partenaires, d'identifier vos besoins, de découvrir les solutions qui s'offrent à vous et de repartir avec des conseils concrets pour avancer dans votre parcours professionnel.",
+    "description": "Un événement pour relancer votre parcours vers l'emploi ! Venez rencontrer nos conseillers et partenaires pour échanger sur votre situation, identifier vos besoins et découvrir les solutions qui peuvent vous aider à avancer. Au fil de ce parcours, vous pourrez : Gagner du temps dans vos démarches, Trouver des réponses à vos questions, Découvrir des solutions concrètes et adaptées à vos besoins, Identifier de nouvelles pistes pour faire avancer votre projet professionnel. Des temps d'échanges pour faire le point, trouver des réponses et surtout passer à l'action !",
+    "etablissement": "Agence ROUBAIX CENTRE",
+    "fin": "2027-01-19T16:00:00+01:00",
+    "id_source": "836971",
+    "intervenants": [],
+    "latitude": 50.69267654418945,
+    "longitude": 3.1800930500030518,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Aides à l'emploi",
+     "S'informer",
+     "Insertion",
+     "Marché du travail",
+     "Création d'entreprise"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 30,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "PARI ROUBAIX - Un parcours, des réponses, des solutions pour votre avenir professionnel",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/836971",
+    "ville": "Roubaix"
+   }
+  },
+  "mee:836972": {
+   "cycle": "",
+   "empreinte": "fcb830bd5f9db268",
+   "modifie_jusqu": "2026-12-30T13:51:59+01:00",
+   "nouveau_jusqu": "2027-01-06T13:51:59+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "CDD",
+     "Temps complet",
+     "Temps partiel",
+     "CDI"
+    ],
+    "code_postal": "59100",
+    "cycle": "",
+    "debut": "2027-01-19T14:30:00+01:00",
+    "deroulement": "Venez suivre un parcours composé de plusieurs étapes pour mieux comprendre votre situation professionnelle et obtenir des réponses à vos questions. À chaque étape, vous pourrez rencontrer des conseillers et des partenaires autour de différentes thématiques : Diagnostic socioprofessionnel Point sur votre offre raisonnable d'emploi (ORE) Découverte des ateliers et prestations disponibles Exploration des opportunités d'emploi Et bien d'autres sujets selon vos besoins ! Ce parcours vous permettra d'échanger avec nos conseillers et partenaires, d'identifier vos besoins, de découvrir les solutions qui s'offrent à vous et de repartir avec des conseils concrets pour avancer dans votre parcours professionnel.",
+    "description": "Un événement pour relancer votre parcours vers l'emploi ! Venez rencontrer nos conseillers et partenaires pour échanger sur votre situation, identifier vos besoins et découvrir les solutions qui peuvent vous aider à avancer. Au fil de ce parcours, vous pourrez : Gagner du temps dans vos démarches, Trouver des réponses à vos questions, Découvrir des solutions concrètes et adaptées à vos besoins, Identifier de nouvelles pistes pour faire avancer votre projet professionnel. Des temps d'échanges pour faire le point, trouver des réponses et surtout passer à l'action !",
+    "etablissement": "Agence ROUBAIX CENTRE",
+    "fin": "2027-01-19T16:30:00+01:00",
+    "id_source": "836972",
+    "intervenants": [],
+    "latitude": 50.69267654418945,
+    "longitude": 3.1800930500030518,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Aides à l'emploi",
+     "S'informer",
+     "Insertion",
+     "Marché du travail",
+     "Création d'entreprise"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 30,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "PARI ROUBAIX - Un parcours, des réponses, des solutions pour votre avenir professionnel",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/836972",
+    "ville": "Roubaix"
+   }
+  },
+  "mee:837120": {
+   "cycle": "",
+   "empreinte": "82f1ca46c35f2448",
+   "modifie_jusqu": "2026-12-30T13:51:59+01:00",
+   "nouveau_jusqu": "2027-01-06T13:51:59+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [],
+    "code_postal": "59800",
+    "cycle": "",
+    "debut": "2027-02-09T09:00:00+01:00",
+    "deroulement": "",
+    "description": "Cet événement a pour objectif de vous présenter les différents accompagnements que nous proposons pour vous aider dans votre recherche d'emploi. Au programme : Techniques de recherche d'emploi : apprenez à optimiser vos démarches. 5 minutes pour convaincre : des méthodes pour capter l'attention des recruteurs. Préparer son pitch : comment bien se présenter lors d'un entretien d'embauche. Atelier CV : optimisez votre CV pour vous démarquer. Cet événement collectif est conçu pour vous donner les clés concrètes pour faciliter votre insertion professionnelle.",
+    "etablissement": "Agence LILLE VAUCANSON",
+    "fin": "2027-02-09T11:00:00+01:00",
+    "id_source": "837120",
+    "intervenants": [],
+    "latitude": 50.63003921508789,
+    "longitude": 3.093467950820923,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Se préparer",
+     "Aides à l'emploi",
+     "S'informer"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 20,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [
+     "à regarder : reserve au"
+    ],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "a_verifier",
+    "titre": "Découvrez comment France Travail peut vous accompagner dans votre recherche d'emploi ! (réservé au public de l'agence de Lille Vaucanson)",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/837120",
+    "ville": "Lille"
+   }
+  },
+  "mee:837188": {
+   "cycle": "",
+   "empreinte": "288e3eca3ec9f463",
+   "modifie_jusqu": "2026-12-30T13:51:59+01:00",
+   "nouveau_jusqu": "2027-01-06T13:51:59+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Opportunité d'emploi"
+    ],
+    "code_postal": "59100",
+    "cycle": "",
+    "debut": "2027-01-05T13:30:00+01:00",
+    "deroulement": "",
+    "description": "Bar à opportunités à destination des jeunes suivis en CEJ et AIJ au sein de l'agence France Travail ROUBAIX CENTRE.",
+    "etablissement": "Agence ROUBAIX CENTRE",
+    "fin": "2027-01-05T16:00:00+01:00",
+    "id_source": "837188",
+    "intervenants": [],
+    "latitude": 50.69267654418945,
+    "longitude": 3.1800930500030518,
+    "modalites": [
+     "à distance"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "S'informer",
+     "Recrutement",
+     "Marché du travail"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 62,
+    "places_total": 150,
+    "publics": [
+     "Jeunes"
+    ],
+    "raisons": [
+     "à distance uniquement"
+    ],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "ecarte",
+    "titre": "Opportunités de la semaine : Jeunes CEJ/AIJ",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/837188",
+    "ville": "Roubaix"
+   }
+  },
+  "mee:837190": {
+   "cycle": "",
+   "empreinte": "082339db6de303b6",
+   "modifie_jusqu": "2026-12-30T13:51:59+01:00",
+   "nouveau_jusqu": "2027-01-06T13:51:59+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Opportunité d'emploi"
+    ],
+    "code_postal": "59100",
+    "cycle": "",
+    "debut": "2027-01-12T13:30:00+01:00",
+    "deroulement": "",
+    "description": "Bar à opportunités à destination des jeunes suivis en CEJ et AIJ au sein de l'agence France Travail ROUBAIX CENTRE.",
+    "etablissement": "Agence ROUBAIX CENTRE",
+    "fin": "2027-01-12T16:00:00+01:00",
+    "id_source": "837190",
+    "intervenants": [],
+    "latitude": 50.69267654418945,
+    "longitude": 3.1800930500030518,
+    "modalites": [
+     "à distance"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "S'informer",
+     "Recrutement",
+     "Marché du travail"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 63,
+    "places_total": 150,
+    "publics": [
+     "Jeunes"
+    ],
+    "raisons": [
+     "à distance uniquement"
+    ],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "ecarte",
+    "titre": "Opportunités de la semaine : Jeunes CEJ/AIJ",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/837190",
+    "ville": "Roubaix"
+   }
+  },
+  "mee:837226": {
+   "cycle": "",
+   "empreinte": "895ea72aaa348b62",
+   "modifie_jusqu": "2026-12-30T13:51:59+01:00",
+   "nouveau_jusqu": "2027-01-06T13:51:59+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Temps complet",
+     "CDI"
+    ],
+    "code_postal": "59650",
+    "cycle": "",
+    "debut": "2027-01-11T12:30:00+01:00",
+    "deroulement": "Recrutement Agent ou agente de sécurité incendie SSIAP 1 (H/F) pour VECCIA SECURITE VILLENEUVE D ASCQ liste des pièces à ramener : attestation carte pro CNAPS PI recto / verso (ou carte de séjour) Carte VITALE attestations de droits CPAM Diplôme SSIAP 1 valide (recyclage) MAC CQP SST valide Justificatif de domicile RIB",
+    "description": "Recrutement Agent ou agente de sécurité incendie SSIAP 1 (H/F) pour VECCIA SECURITE VILLENEUVE D ASCQ Réunion d'information collective et entretien individuel liste des pièces à ramener : attestation carte pro CNAPS PI recto / verso (ou carte de séjour) Carte VITALE attestations de droits CPAM Diplôme SSIAP 1 valide (recyclage) MAC CQP SST valide Justificatif de domicile RIB",
+    "etablissement": "Agence VILLENEUVE D'ASCQ",
+    "fin": "2027-01-11T15:00:00+01:00",
+    "id_source": "837226",
+    "intervenants": [
+     "VECCIA SECURITE"
+    ],
+    "latitude": 50.639591217041016,
+    "longitude": 3.1484479904174805,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Recrutement"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 2,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -8103,10 +8369,59 @@
     "sequence": 0,
     "source": "mee",
     "statut_tri": "retenu",
-    "titre": "PARI ROUBAIX",
-    "type": "Atelier",
-    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/836884",
-    "ville": "Roubaix"
+    "titre": "Recrutement Agent ou agente de sécurité incendie SSIAP 1 (H/F) pour VECCIA SECURITE VILLENEUVE D ASCQ",
+    "type": "Job dating",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/837226",
+    "ville": "Villeneuve-d'Ascq"
+   }
+  },
+  "mee:837232": {
+   "cycle": "",
+   "empreinte": "9b0c60b7083a62ce",
+   "modifie_jusqu": "2026-12-30T13:51:59+01:00",
+   "nouveau_jusqu": "2027-01-06T13:51:59+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Temps complet",
+     "CDI"
+    ],
+    "code_postal": "59650",
+    "cycle": "",
+    "debut": "2027-01-11T14:00:00+01:00",
+    "deroulement": "Réunion d'information collective et entretien individuel liste des pièces à ramener : justificatif de domicile SST à jour PI recto/verso ou carte de séjour permis de conduire carte vital et attestation des droits",
+    "description": "Réunion d'information collective et entretien individuel liste des pièces à ramener : justificatif de domicile SST à jour PI recto/verso ou carte de séjour permis de conduire carte vital et attestation des droits",
+    "etablissement": "Agence VILLENEUVE D'ASCQ",
+    "fin": "2027-01-11T16:30:00+01:00",
+    "id_source": "837232",
+    "intervenants": [
+     "VECCIA SECURITE"
+    ],
+    "latitude": 50.639591217041016,
+    "longitude": 3.1484479904174805,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Recrutement"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 1,
+    "places_total": 15,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "Recrutement Agent incendie SSIAP 2 (H/F) TEMPS PARTIEL pour VECCIA SECURITE VILLENEUVE D ASCQ",
+    "type": "Job dating",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/837232",
+    "ville": "Villeneuve-d'Ascq"
    }
   }
  },
