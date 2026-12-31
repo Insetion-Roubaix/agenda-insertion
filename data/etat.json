@@ -123,7 +123,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 43,
+    "places_prises": 45,
     "places_total": 60,
     "publics": [
      "Tout public"
@@ -169,7 +169,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 52,
+    "places_prises": 53,
     "places_total": 60,
     "publics": [
      "Tout public"
@@ -480,7 +480,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 6,
+    "places_prises": 8,
     "places_total": 16,
     "publics": [
      "Tout public"
@@ -523,14 +523,14 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Recrutement"
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 19,
+    "places_prises": 20,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -633,7 +633,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 3,
+    "places_prises": 4,
     "places_total": 30,
     "publics": [
      "Pas de diplôme exigé",
@@ -794,7 +794,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 17,
+    "places_prises": 22,
     "places_total": 50,
     "publics": [
      "Tout public"
@@ -811,14 +811,14 @@
   },
   "mee:814191": {
    "cycle": "",
-   "empreinte": "15f4cd24e2d57e44",
-   "modifie_jusqu": "2027-01-06T13:51:59+01:00",
+   "empreinte": "c3cbe5eb2192edf7",
+   "modifie_jusqu": "2027-01-07T14:08:46+01:00",
    "nouveau_jusqu": "2026-12-03T07:09:06+01:00",
-   "sequence": 11,
+   "sequence": 12,
    "snapshot": {
     "benefices": [
-     "Opportunité d'emploi",
-     "Développement de compétences"
+     "Développement de compétences",
+     "Opportunité d'emploi"
     ],
     "code_postal": "59650",
     "cycle": "",
@@ -851,7 +851,7 @@
      "Jeunes"
     ],
     "raisons": [],
-    "sequence": 11,
+    "sequence": 12,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "NQT : un accompagnement vers l'emploi des jeunes diplômés à partir de bac 3",
@@ -899,7 +899,7 @@
      "Métiers de l Hôtellerie Restauration"
     ],
     "organisateur": "France Travail",
-    "places_prises": 30,
+    "places_prises": 31,
     "places_total": 32,
     "publics": [
      "Tout public"
@@ -992,7 +992,7 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": true,
+    "modifie": false,
     "nouveau": false,
     "objectifs": [
      "Recrutement"
@@ -1018,14 +1018,14 @@
   },
   "mee:817630": {
    "cycle": "",
-   "empreinte": "b9b8dfeef3738bdf",
-   "modifie_jusqu": "2027-01-03T12:49:24+01:00",
+   "empreinte": "b5336e552eb50c97",
+   "modifie_jusqu": "2027-01-07T14:08:46+01:00",
    "nouveau_jusqu": "2026-12-09T08:33:04+01:00",
-   "sequence": 10,
+   "sequence": 11,
    "snapshot": {
     "benefices": [
-     "Opportunité d'emploi",
-     "Candidater sans se déplacer"
+     "Candidater sans se déplacer",
+     "Opportunité d'emploi"
     ],
     "code_postal": "59150",
     "cycle": "",
@@ -1051,7 +1051,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 36,
+    "places_prises": 40,
     "places_total": 40,
     "publics": [
      "Tout public"
@@ -1059,7 +1059,7 @@
     "raisons": [
      "à distance uniquement"
     ],
-    "sequence": 10,
+    "sequence": 11,
     "source": "mee",
     "statut_tri": "ecarte",
     "titre": "ABONNEMENT AUX OFFRES : \"Pour que les offres d'emploi vous trouvent avant que vous ne les cherchiez\".",
@@ -1290,7 +1290,7 @@
      "Métiers de la culture et du spectacle"
     ],
     "organisateur": "France Travail",
-    "places_prises": 16,
+    "places_prises": 17,
     "places_total": 30,
     "publics": [
      "Professionnels du spectacle"
@@ -1533,7 +1533,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 74,
+    "places_prises": 77,
     "places_total": 296,
     "publics": [
      "Débutant(e) accepté(e)",
@@ -2069,7 +2069,7 @@
      "Du Stade vers l'Emploi"
     ],
     "organisateur": "France Travail",
-    "places_prises": 28,
+    "places_prises": 29,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -2118,7 +2118,7 @@
      "Du Stade vers l'Emploi"
     ],
     "organisateur": "France Travail",
-    "places_prises": 15,
+    "places_prises": 14,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -2165,7 +2165,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 10,
+    "places_prises": 11,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -2496,7 +2496,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 85,
+    "places_prises": 87,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -2552,7 +2552,7 @@
      "Métiers du Prendre soin"
     ],
     "organisateur": "France Travail",
-    "places_prises": 14,
+    "places_prises": 17,
     "places_total": 70,
     "publics": [
      "Tout public"
@@ -2707,7 +2707,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 16,
+    "places_prises": 18,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -2806,7 +2806,7 @@
      "Les clés pour réussir"
     ],
     "organisateur": "France Travail",
-    "places_prises": 6,
+    "places_prises": 8,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -2911,7 +2911,7 @@
     ],
     "operations": [],
     "organisateur": "Conseil départemental du Nord (59)",
-    "places_prises": 13,
+    "places_prises": 20,
     "places_total": 20,
     "publics": [
      "Débutant(e) accepté(e)",
@@ -2930,10 +2930,10 @@
   },
   "mee:826148": {
    "cycle": "",
-   "empreinte": "e327ecaa0eced30e",
-   "modifie_jusqu": "2027-01-06T13:51:59+01:00",
+   "empreinte": "47fd9ad751aac1e3",
+   "modifie_jusqu": "2027-01-07T14:08:46+01:00",
    "nouveau_jusqu": "2026-12-21T23:42:57+01:00",
-   "sequence": 9,
+   "sequence": 10,
    "snapshot": {
     "benefices": [],
     "code_postal": "59110",
@@ -2953,8 +2953,8 @@
     "modifie": true,
     "nouveau": false,
     "objectifs": [
-     "Recrutement sans CV",
-     "S'informer"
+     "S'informer",
+     "Recrutement sans CV"
     ],
     "operations": [
      "Méthode de Recrutement par Simulation"
@@ -2967,7 +2967,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 9,
+    "sequence": 10,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Découvrir la méthode de recrutement par simulation (MRS) pour élargir vos opportunités d'emploi",
@@ -2978,10 +2978,10 @@
   },
   "mee:826171": {
    "cycle": "",
-   "empreinte": "d3bb8db105edd1f4",
-   "modifie_jusqu": "2027-01-06T13:51:59+01:00",
+   "empreinte": "a96ac17c1d4197fb",
+   "modifie_jusqu": "2027-01-07T14:08:46+01:00",
    "nouveau_jusqu": "2026-12-21T23:42:57+01:00",
-   "sequence": 9,
+   "sequence": 10,
    "snapshot": {
     "benefices": [],
     "code_postal": "59110",
@@ -3001,8 +3001,8 @@
     "modifie": true,
     "nouveau": false,
     "objectifs": [
-     "Recrutement sans CV",
-     "S'informer"
+     "S'informer",
+     "Recrutement sans CV"
     ],
     "operations": [
      "Méthode de Recrutement par Simulation"
@@ -3015,7 +3015,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 9,
+    "sequence": 10,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Découvrir la méthode de recrutement par simulation (MRS) pour élargir vos opportunités d'emploi",
@@ -3103,7 +3103,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 8,
+    "places_prises": 14,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -3274,10 +3274,10 @@
   },
   "mee:827537": {
    "cycle": "",
-   "empreinte": "56698b8be606d035",
-   "modifie_jusqu": "2027-01-01T13:15:49+01:00",
+   "empreinte": "a5d6546bcf1e6f37",
+   "modifie_jusqu": "2027-01-07T14:08:46+01:00",
    "nouveau_jusqu": "2026-12-23T02:14:05+01:00",
-   "sequence": 5,
+   "sequence": 6,
    "snapshot": {
     "benefices": [],
     "code_postal": "59800",
@@ -3301,8 +3301,8 @@
      "Aides à l'emploi",
      "S'informer",
      "Recrutement",
-     "Marché du travail",
-     "Création d'entreprise"
+     "Création d'entreprise",
+     "Marché du travail"
     ],
     "operations": [],
     "organisateur": "France Travail",
@@ -3312,7 +3312,7 @@
      "Cadres"
     ],
     "raisons": [],
-    "sequence": 5,
+    "sequence": 6,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "RIC TREMPLIN CADRES",
@@ -3560,7 +3560,7 @@
      "#TousEnImmersion"
     ],
     "organisateur": "France Travail",
-    "places_prises": 6,
+    "places_prises": 7,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -3650,7 +3650,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 7,
+    "places_prises": 8,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -3742,7 +3742,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 186,
+    "places_prises": 180,
     "places_total": 200,
     "publics": [
      "Tout public"
@@ -3914,10 +3914,10 @@
   },
   "mee:828310": {
    "cycle": "",
-   "empreinte": "0a4aab6db37148ae",
-   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
+   "empreinte": "b1a817577d992fc0",
+   "modifie_jusqu": "2027-01-07T14:08:46+01:00",
    "nouveau_jusqu": "2026-12-23T16:59:29+01:00",
-   "sequence": 2,
+   "sequence": 3,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -3947,13 +3947,13 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 20,
-    "places_total": 20,
+    "places_prises": 21,
+    "places_total": 21,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 2,
+    "sequence": 3,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Votre opportunité d'emploi dans le bâtiment et le nettoyage vous attend avec la structure Insertim",
@@ -3995,7 +3995,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 26,
+    "places_prises": 30,
     "places_total": 30,
     "publics": [
      "Public insertion par activité économique",
@@ -4144,7 +4144,7 @@
      "Mobilisation 50 ans et plus"
     ],
     "organisateur": "France Travail",
-    "places_prises": 6,
+    "places_prises": 7,
     "places_total": 30,
     "publics": [
      "Séniors",
@@ -4281,7 +4281,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 3,
+    "places_prises": 2,
     "places_total": 3,
     "publics": [
      "Tout public"
@@ -4377,7 +4377,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 28,
+    "places_prises": 30,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -4421,7 +4421,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 49,
+    "places_prises": 51,
     "places_total": 52,
     "publics": [
      "Tout public"
@@ -4695,7 +4695,7 @@
      "#TousMobilisés"
     ],
     "organisateur": "France Travail",
-    "places_prises": 2,
+    "places_prises": 3,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -4769,14 +4769,14 @@
   },
   "mee:830788": {
    "cycle": "",
-   "empreinte": "5ba8bc9e8069b758",
-   "modifie_jusqu": "2027-01-03T12:49:24+01:00",
+   "empreinte": "9012d9255b8c67c8",
+   "modifie_jusqu": "2027-01-07T14:08:46+01:00",
    "nouveau_jusqu": "2026-12-25T12:21:16+01:00",
-   "sequence": 5,
+   "sequence": 6,
    "snapshot": {
     "benefices": [
-     "Candidater sans se déplacer",
-     "Opportunité d'emploi"
+     "Opportunité d'emploi",
+     "Candidater sans se déplacer"
     ],
     "code_postal": "59000",
     "cycle": "",
@@ -4809,7 +4809,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 5,
+    "sequence": 6,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Mes évènements emploi, mes opportunités",
@@ -4891,7 +4891,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 2,
+    "places_prises": 3,
     "places_total": 30,
     "publics": [
      "Etrangers Primo Arrivants"
@@ -4908,10 +4908,10 @@
   },
   "mee:831744": {
    "cycle": "",
-   "empreinte": "5c74c39fb8bb1ea7",
-   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
+   "empreinte": "d1218587107c4a6a",
+   "modifie_jusqu": "2027-01-07T14:08:46+01:00",
    "nouveau_jusqu": "2026-12-28T14:00:12+01:00",
-   "sequence": 2,
+   "sequence": 3,
    "snapshot": {
     "benefices": [],
     "code_postal": "59160",
@@ -4931,8 +4931,8 @@
     "modifie": true,
     "nouveau": false,
     "objectifs": [
-     "Recrutement sans CV",
-     "S'informer"
+     "S'informer",
+     "Recrutement sans CV"
     ],
     "operations": [
      "Méthode de Recrutement par Simulation"
@@ -4946,7 +4946,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 2,
+    "sequence": 3,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Découvrir la méthode de recrutement par simulation (MRS) pour élargir vos opportunités d'emploi",
@@ -4957,10 +4957,10 @@
   },
   "mee:831751": {
    "cycle": "",
-   "empreinte": "a9e1c9421468b2d7",
-   "modifie_jusqu": "2027-01-01T13:15:49+01:00",
+   "empreinte": "c6850ce9fd0a50fa",
+   "modifie_jusqu": "2027-01-07T14:08:46+01:00",
    "nouveau_jusqu": "2026-12-28T14:00:12+01:00",
-   "sequence": 2,
+   "sequence": 3,
    "snapshot": {
     "benefices": [],
     "code_postal": "59160",
@@ -4980,8 +4980,8 @@
     "modifie": true,
     "nouveau": false,
     "objectifs": [
-     "Recrutement sans CV",
-     "S'informer"
+     "S'informer",
+     "Recrutement sans CV"
     ],
     "operations": [
      "Méthode de Recrutement par Simulation"
@@ -4995,7 +4995,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 2,
+    "sequence": 3,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Découvrir la méthode de recrutement par simulation (MRS) pour élargir vos opportunités d'emploi",
@@ -5081,7 +5081,7 @@
      "Métiers du transport et de la logistique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 11,
+    "places_prises": 13,
     "places_total": 20,
     "publics": [
      "Femmes – mixité professionnelle"
@@ -5224,7 +5224,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 18,
+    "places_prises": 19,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -5241,10 +5241,10 @@
   },
   "mee:832114": {
    "cycle": "",
-   "empreinte": "69f574a0a74a85ca",
-   "modifie_jusqu": "2027-01-06T13:51:59+01:00",
+   "empreinte": "bf1dd37babc792aa",
+   "modifie_jusqu": "2027-01-07T14:08:46+01:00",
    "nouveau_jusqu": "2026-12-29T13:43:20+01:00",
-   "sequence": 5,
+   "sequence": 6,
    "snapshot": {
     "benefices": [],
     "code_postal": "59150",
@@ -5286,8 +5286,8 @@
      "Recrutement",
      "Découverte formation",
      "Coaching",
-     "Création d'entreprise",
-     "Marché du travail"
+     "Marché du travail",
+     "Création d'entreprise"
     ],
     "operations": [
      "Métiers du Prendre soin",
@@ -5297,13 +5297,13 @@
      "Métiers de l Hôtellerie Restauration"
     ],
     "organisateur": "France Travail",
-    "places_prises": 12,
+    "places_prises": 15,
     "places_total": 600,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 5,
+    "sequence": 6,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Forum de l'Emploi Wattrelos",
@@ -5378,10 +5378,10 @@
   },
   "mee:832597": {
    "cycle": "",
-   "empreinte": "97ce7dafea3cfec9",
-   "modifie_jusqu": "2027-01-03T12:49:24+01:00",
+   "empreinte": "2dee72a38e8e0a33",
+   "modifie_jusqu": "2027-01-07T14:08:46+01:00",
    "nouveau_jusqu": "2026-12-29T13:43:20+01:00",
-   "sequence": 2,
+   "sequence": 3,
    "snapshot": {
     "benefices": [
      "Formation financée"
@@ -5403,8 +5403,8 @@
     "modifie": true,
     "nouveau": false,
     "objectifs": [
-     "Se préparer",
      "Découverte secteur / métier",
+     "Se préparer",
      "Aides à l'emploi",
      "S'informer",
      "Insertion",
@@ -5421,7 +5421,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 2,
+    "sequence": 3,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Formation S'ENGAGER VERS L'EMPLOI avec TOUS ENSEMBLE Tourcoing",
@@ -5432,10 +5432,10 @@
   },
   "mee:832600": {
    "cycle": "",
-   "empreinte": "ee1062acd385e653",
-   "modifie_jusqu": "2027-01-03T12:49:24+01:00",
+   "empreinte": "c9ab0ce5428ca4aa",
+   "modifie_jusqu": "2027-01-07T14:08:46+01:00",
    "nouveau_jusqu": "2026-12-29T13:43:20+01:00",
-   "sequence": 2,
+   "sequence": 3,
    "snapshot": {
     "benefices": [
      "Formation financée"
@@ -5457,8 +5457,8 @@
     "modifie": true,
     "nouveau": false,
     "objectifs": [
-     "Se préparer",
      "Découverte secteur / métier",
+     "Se préparer",
      "Aides à l'emploi",
      "S'informer",
      "Insertion",
@@ -5475,7 +5475,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 2,
+    "sequence": 3,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Formation S'ENGAGER VERS L'EMPLOI avec TOUS ENSEMBLE Tourcoing",
@@ -5716,7 +5716,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 18,
+    "places_prises": 19,
     "places_total": 150,
     "publics": [
      "Tout public"
@@ -6152,10 +6152,10 @@
   },
   "mee:833987": {
    "cycle": "",
-   "empreinte": "b3f94d85ff7879a3",
-   "modifie_jusqu": "2026-12-23T13:20:44+01:00",
+   "empreinte": "2aeee0a3ea32dde4",
+   "modifie_jusqu": "2027-01-07T14:08:46+01:00",
    "nouveau_jusqu": "2026-12-30T13:20:44+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [],
     "code_postal": "59650",
@@ -6172,7 +6172,7 @@
     "modalites": [
      "à distance"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": false,
     "objectifs": [
      "Se préparer",
@@ -6182,15 +6182,15 @@
      "Métiers du numérique et informatique"
     ],
     "organisateur": "France Travail",
-    "places_prises": 26,
-    "places_total": 30,
+    "places_prises": 30,
+    "places_total": 50,
     "publics": [
      "Tout public"
     ],
     "raisons": [
      "à distance uniquement"
     ],
-    "sequence": 0,
+    "sequence": 1,
     "source": "mee",
     "statut_tri": "ecarte",
     "titre": "Webconférence : Optimiser et référencer son profil Linkedin",
@@ -6281,7 +6281,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 16,
+    "places_prises": 14,
     "places_total": 20,
     "publics": [
      "Tout public"
@@ -6480,10 +6480,10 @@
   },
   "mee:834490": {
    "cycle": "",
-   "empreinte": "69ee5c765d47ff3f",
-   "modifie_jusqu": "2027-01-05T14:34:12+01:00",
+   "empreinte": "762309f34694acc7",
+   "modifie_jusqu": "2027-01-07T14:08:46+01:00",
    "nouveau_jusqu": "2026-12-31T13:29:48+01:00",
-   "sequence": 3,
+   "sequence": 4,
    "snapshot": {
     "benefices": [
      "Opportunité d'emploi"
@@ -6503,10 +6503,10 @@
      "en physique"
     ],
     "modifie": true,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
-     "Recrutement sans CV",
-     "S'informer"
+     "S'informer",
+     "Recrutement sans CV"
     ],
     "operations": [
      "Méthode de Recrutement par Simulation"
@@ -6520,7 +6520,7 @@
      "Jeunes"
     ],
     "raisons": [],
-    "sequence": 3,
+    "sequence": 4,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "Découvrir la méthode de recrutement par simulation (MRS) pour élargir vos opportunités d'emploi",
@@ -6552,7 +6552,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Marché du travail"
     ],
@@ -6597,7 +6597,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Insertion"
     ],
@@ -6643,7 +6643,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "S'informer"
     ],
@@ -6693,7 +6693,7 @@
      "en physique"
     ],
     "modifie": false,
-    "nouveau": true,
+    "nouveau": false,
     "objectifs": [
      "Recrutement"
     ],
@@ -7385,7 +7385,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 2,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -7404,10 +7404,10 @@
   },
   "mee:836057": {
    "cycle": "",
-   "empreinte": "a4dbc5a5181735b9",
-   "modifie_jusqu": "2027-01-06T13:51:59+01:00",
+   "empreinte": "619eaccb7afac6e3",
+   "modifie_jusqu": "2027-01-07T14:08:46+01:00",
    "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [],
     "code_postal": "59800",
@@ -7420,7 +7420,8 @@
     "id_source": "836057",
     "intervenants": [
      "ADEQUAT 404",
-     "STAFFMATCH FRANCE 4"
+     "STAFFMATCH FRANCE 4",
+     "ACTUA"
     ],
     "latitude": 50.62953567504883,
     "longitude": 3.0940968990325928,
@@ -7434,13 +7435,13 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 28,
-    "places_total": 90,
+    "places_prises": 41,
+    "places_total": 80,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "LUNDIS DE L'INTERIM multisecteurs",
@@ -7575,7 +7576,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 1,
     "places_total": 30,
     "publics": [
      "Tout public"
@@ -7896,7 +7897,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 0,
+    "places_prises": 1,
     "places_total": 15,
     "publics": [
      "Tout public"
@@ -7915,10 +7916,10 @@
   },
   "mee:836884": {
    "cycle": "",
-   "empreinte": "3c537c97b95e5d67",
-   "modifie_jusqu": "2027-01-06T13:51:59+01:00",
+   "empreinte": "ad158f5f029974de",
+   "modifie_jusqu": "2027-01-07T14:08:46+01:00",
    "nouveau_jusqu": "2027-01-05T14:34:12+01:00",
-   "sequence": 1,
+   "sequence": 2,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -7946,18 +7947,18 @@
      "Aides à l'emploi",
      "S'informer",
      "Insertion",
-     "Création d'entreprise",
-     "Marché du travail"
+     "Marché du travail",
+     "Création d'entreprise"
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 21,
     "places_total": 30,
     "publics": [
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 1,
+    "sequence": 2,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "PARI ROUBAIX - Un parcours, des réponses, des solutions pour votre avenir professionnel",
@@ -8021,10 +8022,10 @@
   },
   "mee:836968": {
    "cycle": "",
-   "empreinte": "51a9506324149f17",
-   "modifie_jusqu": "2026-12-30T13:51:59+01:00",
+   "empreinte": "2e29863647c17cec",
+   "modifie_jusqu": "2027-01-07T14:08:46+01:00",
    "nouveau_jusqu": "2027-01-06T13:51:59+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -8046,14 +8047,14 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": true,
     "objectifs": [
      "Aides à l'emploi",
      "S'informer",
      "Insertion",
-     "Création d'entreprise",
-     "Marché du travail"
+     "Marché du travail",
+     "Création d'entreprise"
     ],
     "operations": [],
     "organisateur": "France Travail",
@@ -8063,7 +8064,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 0,
+    "sequence": 1,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "PARI ROUBAIX - Un parcours, des réponses, des solutions pour votre avenir professionnel",
@@ -8074,10 +8075,10 @@
   },
   "mee:836971": {
    "cycle": "",
-   "empreinte": "ccc11ac2a4910472",
-   "modifie_jusqu": "2026-12-30T13:51:59+01:00",
+   "empreinte": "f26bad36360c0767",
+   "modifie_jusqu": "2027-01-07T14:08:46+01:00",
    "nouveau_jusqu": "2027-01-06T13:51:59+01:00",
-   "sequence": 0,
+   "sequence": 1,
    "snapshot": {
     "benefices": [
      "CDD",
@@ -8099,14 +8100,14 @@
     "modalites": [
      "en physique"
     ],
-    "modifie": false,
+    "modifie": true,
     "nouveau": true,
     "objectifs": [
      "Aides à l'emploi",
      "S'informer",
      "Insertion",
-     "Marché du travail",
-     "Création d'entreprise"
+     "Création d'entreprise",
+     "Marché du travail"
     ],
     "operations": [],
     "organisateur": "France Travail",
@@ -8116,7 +8117,7 @@
      "Tout public"
     ],
     "raisons": [],
-    "sequence": 0,
+    "sequence": 1,
     "source": "mee",
     "statut_tri": "retenu",
     "titre": "PARI ROUBAIX - Un parcours, des réponses, des solutions pour votre avenir professionnel",
@@ -8259,7 +8260,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 62,
+    "places_prises": 64,
     "places_total": 150,
     "publics": [
      "Jeunes"
@@ -8309,7 +8310,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 63,
+    "places_prises": 64,
     "places_total": 150,
     "publics": [
      "Jeunes"
@@ -8360,7 +8361,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 2,
+    "places_prises": 11,
     "places_total": 25,
     "publics": [
      "Tout public"
@@ -8409,7 +8410,7 @@
     ],
     "operations": [],
     "organisateur": "France Travail",
-    "places_prises": 1,
+    "places_prises": 4,
     "places_total": 15,
     "publics": [
      "Tout public"
@@ -8421,6 +8422,205 @@
     "titre": "Recrutement Agent incendie SSIAP 2 (H/F) TEMPS PARTIEL pour VECCIA SECURITE VILLENEUVE D ASCQ",
     "type": "Job dating",
     "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/837232",
+    "ville": "Villeneuve-d'Ascq"
+   }
+  },
+  "mee:837863": {
+   "cycle": "",
+   "empreinte": "ce052fa50af74c43",
+   "modifie_jusqu": "2026-12-31T14:08:46+01:00",
+   "nouveau_jusqu": "2027-01-07T14:08:46+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Opportunité d'emploi"
+    ],
+    "code_postal": "59800",
+    "cycle": "",
+    "debut": "2027-02-03T13:00:00+01:00",
+    "deroulement": "La réunion se déroule dans les locaux de la mission locale.",
+    "description": "Venez rencontrer le PLIE (Plan Local pour l'Insertion et l'Emploi) et découvrez leur accompagnement et les possibilités qui s'offre à vous. Uniquement pour les personnes inscrites à l'Agence de France Travail de Lille Port fluvial et non bénéficiaire du RSA.",
+    "etablissement": "Agence LILLE PORT FLUVIAL",
+    "fin": "2027-02-03T16:00:00+01:00",
+    "id_source": "837863",
+    "intervenants": [],
+    "latitude": 50.63011169433594,
+    "longitude": 3.0748300552368164,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "S'informer"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 30,
+    "publics": [
+     "Tout public"
+    ],
+    "raisons": [
+     "à regarder : uniquement, personnes inscrites"
+    ],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "a_verifier",
+    "titre": "Réunion d'information en vue de l'intégration en accompagnement avec le PLIE",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/837863",
+    "ville": "Lille"
+   }
+  },
+  "mee:837893": {
+   "cycle": "",
+   "empreinte": "08c0e4101907e364",
+   "modifie_jusqu": "2026-12-31T14:08:46+01:00",
+   "nouveau_jusqu": "2027-01-07T14:08:46+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Développement de compétences"
+    ],
+    "code_postal": "59000",
+    "cycle": "",
+    "debut": "2027-01-05T08:00:00+01:00",
+    "deroulement": "Au programme : Découverte du réseau Ilévia : bus , métro, tramway , V' Lille Apprentissage des outils pratiques pour organiser ses trajets Présentation des tarifs solidaires, aides et abonnements adaptés à chaque situation Conseils pour gagner en autonomie dans ses déplacements",
+    "description": "Mieux comprendre, utiliser et profiter du réseau Ilévia ! Se déplacer facilement, c' est essentiel pour accéder à l'emploi, à la formation ou à ses démarches du quotidien . Cet atelier mobilité, animé par Ilévia, a pour objectif de mieux connaître le réseau de transport pour en tirer pleinement parti .",
+    "etablissement": "Agence LILLE GRAND SUD",
+    "fin": "2027-01-05T11:30:00+01:00",
+    "id_source": "837893",
+    "intervenants": [],
+    "latitude": 50.61337661743164,
+    "longitude": 3.0389840602874756,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "S'informer"
+    ],
+    "operations": [],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 25,
+    "publics": [
+     "Tout public",
+     "Bénéficiaires RSA"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "ATELIER MOBILITE avec ILEVIA",
+    "type": "Atelier",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/837893",
+    "ville": "Lille"
+   }
+  },
+  "mee:837898": {
+   "cycle": "",
+   "empreinte": "c753d7f5e9f355d7",
+   "modifie_jusqu": "2026-12-31T14:08:46+01:00",
+   "nouveau_jusqu": "2027-01-07T14:08:46+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Formation financée",
+     "CDI"
+    ],
+    "code_postal": "59493",
+    "cycle": "",
+    "debut": "2027-01-15T08:00:00+01:00",
+    "deroulement": "Accueil à 9H Vidéo de présentation du site Présentation RH avec intervention d'un salarié Tests Entretiens avec le comité de Direction Avant d'intégrer la formation, vous devrez passer des tests, puis vous effectuerez une journée d'immersion chez Armatis le 25 janvier 2027. Prévoir la matinée Veuillez vous munir de votre CV.",
+    "description": "Armatis recrute via une formation avant l'embauche (POEI) qui se déroulera du 10 février au 23 avril 2027 . La formation se déroulera du 10/02/2027 au 02/04/2027 chez TMK Performances et du 05 avril 2027 au 23 avril 2027 chez Armatis. L'objectif de la formation est d'acquérir les compétences nécessaires au métier de conseiller clientèle à distance. A la suite de la formation une embauche en CDI à temps plein est prévue au sein de l'entreprise Armatis. Vous devez être inscrit.e en tant que demandeur d'emploi pour bénéficier de la POEI. Cette formation s'adresse aux personnes qui n'ont pas d'expérience en tant que conseiller clientèle à distance et qui ne possèdent pas de formation dans ce domaine. Ce poste n'est pas 100% en télétravail. Lieu de travail : Villeneuve d'Ascq. Amplitude Horaire lors de l'embauche en CDI : 8H à 20H du lundi au vendredi et un samedi sur deux.",
+    "etablissement": "Agence VILLENEUVE D'ASCQ",
+    "fin": "2027-01-15T12:00:00+01:00",
+    "id_source": "837898",
+    "intervenants": [
+     "ARMATIS VILLENEUVE D'ASCQ"
+    ],
+    "latitude": 50.601806640625,
+    "longitude": 3.1385140419006348,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Recrutement"
+    ],
+    "operations": [
+     "#TousMobilisés"
+    ],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 40,
+    "publics": [
+     "Débutant(e) accepté(e)",
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "POEI Conseiller clientèle à distance H/F Armatis",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/837898",
+    "ville": "Villeneuve-d'Ascq"
+   }
+  },
+  "mee:837912": {
+   "cycle": "",
+   "empreinte": "4171e7aea3ce18a8",
+   "modifie_jusqu": "2026-12-31T14:08:46+01:00",
+   "nouveau_jusqu": "2027-01-07T14:08:46+01:00",
+   "sequence": 0,
+   "snapshot": {
+    "benefices": [
+     "Formation financée",
+     "CDI"
+    ],
+    "code_postal": "59493",
+    "cycle": "",
+    "debut": "2027-01-15T13:00:00+01:00",
+    "deroulement": "Accueil à 14h Vidéo de présentation du site Présentation RH avec intervention d'un salarié Tests Entretiens avec le comité de Direction Avant d'intégrer la formation, vous devrez passer des tests, puis vous effectuerez une journée d'immersion chez Armatis le 25 janvier 2027. Prévoir l'après-midi Veuillez vous munir de votre CV.",
+    "description": "Armatis recrute via une formation avant l'embauche (POEI) qui se déroulera du 10 février au 23 avril 2027 . La formation se déroulera du 10/02/2027 au 02/04/2027 chez TMK Performances et du 05 avril 2027 au 23 avril 2027 chez Armatis. L'objectif de la formation est d'acquérir les compétences nécessaires au métier de conseiller clientèle à distance. A la suite de la formation une embauche en CDI à temps plein est prévue au sein de l'entreprise Armatis. Vous devez être inscrit.e en tant que demandeur d'emploi pour bénéficier de la POEI. Cette formation s'adresse aux personnes qui n'ont pas d'expérience en tant que conseiller clientèle à distance et qui ne possèdent pas de formation dans ce domaine. Ce poste n'est pas 100% en télétravail. Lieu de travail : Villeneuve d'Ascq. Amplitude Horaire lors de l'embauche en CDI : 8H à 20H du lundi au vendredi et un samedi sur deux.",
+    "etablissement": "Agence VILLENEUVE D'ASCQ",
+    "fin": "2027-01-15T17:00:00+01:00",
+    "id_source": "837912",
+    "intervenants": [
+     "ARMATIS VILLENEUVE D'ASCQ"
+    ],
+    "latitude": 50.601806640625,
+    "longitude": 3.1385140419006348,
+    "modalites": [
+     "en physique"
+    ],
+    "modifie": false,
+    "nouveau": true,
+    "objectifs": [
+     "Recrutement"
+    ],
+    "operations": [
+     "#TousMobilisés"
+    ],
+    "organisateur": "France Travail",
+    "places_prises": 0,
+    "places_total": 40,
+    "publics": [
+     "Débutant(e) accepté(e)",
+     "Tout public"
+    ],
+    "raisons": [],
+    "sequence": 0,
+    "source": "mee",
+    "statut_tri": "retenu",
+    "titre": "POEI Conseiller clientèle à distance H/F Armatis",
+    "type": "Réunion d'information",
+    "url": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/837912",
     "ville": "Villeneuve-d'Ascq"
    }
   }
